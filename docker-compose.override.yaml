@@ -1,0 +1,29 @@
+services:
+  rails:
+    ports: !override
+      - "3000:3000"
+
+  vite:
+    image: chatwoot/chatwoot:latest
+    env_file: .env
+    volumes:
+      - .:/app
+    command: bin/vite dev
+    ports:
+      - "3036:3036"
+
+  postgres:
+    ports: !override
+      - "15432:5432"
+    environment:
+      - POSTGRES_PASSWORD=postgres
+
+  redis:
+    ports: !override
+      - "16379:6379"
+
+  mailhog:
+    image: mailhog/mailhog
+    ports:
+      - "11025:1025"
+      - "18025:8025"

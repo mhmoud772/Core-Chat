@@ -1,0 +1,25 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon: Speech bubble with connection nodes -->
+  <g transform="translate(20, 20)">
+    <!-- Main speech bubble -->
+    <path d="M120 10C64.77 10 20 48.58 20 96C20 122.8 33.6 147 56.4 163L46 210L96 182C103.6 183.6 111.6 184.4 120 184.4C175.23 184.4 220 145.82 220 98.22C220 50.62 175.23 10 120 10Z" fill="#3B82F6"/>
+    <!-- Connection node 1 (top-right) -->
+    <circle cx="180" cy="40" r="12" fill="#3B82F6"/>
+    <circle cx="180" cy="40" r="6" fill="#0F172A"/>
+    <!-- Connection node 2 (bottom-right) -->
+    <circle cx="200" cy="70" r="8" fill="#3B82F6"/>
+    <circle cx="200" cy="70" r="4" fill="#0F172A"/>
+    <!-- Connection lines -->
+    <line x1="170" y1="50" x2="180" y2="40" stroke="#3B82F6" stroke-width="2"/>
+    <line x1="185" y1="50" x2="200" y2="70" stroke="#3B82F6" stroke-width="2"/>
+    <!-- Inner chat dots -->
+    <circle cx="90" cy="95" r="10" fill="#0F172A"/>
+    <circle cx="120" cy="95" r="10" fill="#0F172A"/>
+    <circle cx="150" cy="95" r="10" fill="#0F172A"/>
+  </g>
+
+  <!-- Text: NexaDesk -->
+  <text x="280" y="190" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="120" font-weight="700" fill="#3B82F6">
+    Nexa<tspan fill="#E2E8F0">Desk</tspan>
+  </text>
+</svg>

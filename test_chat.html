@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متجري التجريبي - اختبار المحادثة</title>
+    <style>
+        body { font-family: Tahoma, Arial, sans-serif; background-color: #f3f4f6; text-align: center; padding-top: 100px; }
+        .card { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: inline-block; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>أهلاً بك في متجري التجريبي 👋</h1>
+        <p>انظر إلى الزاوية السفلية لتجد أيقونة المحادثة المباشرة، جرب إرسال رسالة الآن!</p>
+    </div>
+
+    <!-- كود Chatwoot -->
+    <script>
+      (function(d,t) {
+        // قمت بتغيير 0.0.0.0 إلى localhost ليعمل بشكل أفضل على جهازك
+        var BASE_URL="http://localhost:3000";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '1kYLMA3t3CZqYzKoFTZmWwvg',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+</body>
+</html>
