@@ -573,7 +573,7 @@ export default {
 
 .login-input:focus {
   outline: none;
-  border-color: #1e40af;
+  border-color: #000080;
   box-shadow:
     0 0 0 3px rgba(30, 64, 175, 0.12),
     0 0 16px -4px rgba(30, 64, 175, 0.1);
@@ -599,7 +599,7 @@ export default {
 
 /* ── Submit button ── */
 .login-btn {
-  background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+  background: linear-gradient(135deg, #000080 0%, #2563eb 100%);
   box-shadow:
     0 4px 16px -2px rgba(30, 64, 175, 0.35),
     0 0 0 1px rgba(255, 255, 255, 0.1) inset;

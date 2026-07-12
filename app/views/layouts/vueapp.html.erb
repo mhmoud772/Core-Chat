@@ -9,9 +9,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <% if @global_config['DISPLAY_MANIFEST'] %>
-      <meta name="msapplication-TileColor" content="#1E40AF">
+      <meta name="msapplication-TileColor" content="#000080">
       <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
-      <meta name="theme-color" content="#1E40AF">
+      <meta name="theme-color" content="#000080">
       <meta name="description" content="<%= @global_config['INSTALLATION_NAME'] %> — a customer support solution that helps companies engage customers over Messenger, Twitter, Telegram, WeChat, Whatsapp. Connect your channels and converse with your customers from a single place. Easily add new agents to your system and have them own and resolve conversations with customers. Get real-time reports to measure your team's performance, canned responses to easily respond to frequently asked questions and private notes for agents to collaborate.">
       <% if ENV['IOS_APP_IDENTIFIER'].present? %>
         <meta name="apple-itunes-app" content='app-id=<%= ENV['IOS_APP_IDENTIFIER'] %>'>
