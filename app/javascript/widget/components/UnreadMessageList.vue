@@ -25,6 +25,7 @@ export default {
     ...mapGetters({
       unreadMessageCount: 'conversation/getUnreadMessageCount',
       widgetColor: 'appConfig/getWidgetColor',
+      locale: 'appConfig/getLocale',
     }),
     sender() {
       const [firstMessage] = this.messages;
@@ -32,6 +33,9 @@ export default {
     },
     isBackgroundLighter() {
       return isWidgetColorLighter(this.widgetColor);
+    },
+    isRTL() {
+      return ['ar', 'fa', 'he', 'ur'].includes(this.locale);
     },
   },
   methods: {
@@ -56,7 +60,7 @@ export default {
 </script>
 
 <template>
-  <div class="unread-wrap" dir="ltr">
+  <div class="unread-wrap" :dir="isRTL ? 'rtl' : 'ltr'">
     <div class="close-unread-wrap">
       <button class="button small close-unread-button" @click="closeFullView">
         <span class="flex items-center">
@@ -93,7 +97,11 @@ export default {
             color: widgetColor,
           }"
         >
-          <FluentIcon class="mr-2" size="16" icon="arrow-right" />
+          <FluentIcon
+            class="ltr:mr-2 rtl:ml-2"
+            size="16"
+            :icon="isRTL ? 'arrow-left' : 'arrow-right'"
+          />
           {{ $t('UNREAD_VIEW.VIEW_MESSAGES_BUTTON') }}
         </span>
       </button>
@@ -119,7 +127,7 @@ export default {
 
   .clear-button {
     transition: all 0.3s cubic-bezier(0.17, 0.67, 0.83, 0.67);
-    @apply bg-transparent text-n-brand border-none border-0 font-semibold text-base ml-1 py-0 pl-0 pr-2.5 hover:brightness-75 hover:translate-x-1;
+    @apply bg-transparent text-n-brand border-none border-0 font-semibold text-base ltr:ml-1 rtl:mr-1 py-0 ltr:pl-0 rtl:pr-0 ltr:pr-2.5 rtl:pl-2.5 hover:brightness-75 ltr:hover:translate-x-1 rtl:hover:-translate-x-1;
   }
 
   .close-unread-button {

@@ -18,55 +18,105 @@
 #available at https://guides.rubyonrails.org/i18n.html.
 ar:
   hello: 'مرحباً بالعالم'
+  activerecord:
+    models:
+      account:
+        one: حساب
+        other: الحسابات
+      user:
+        one: مستخدم
+        other: المستخدمون
+      agent_bot:
+        one: وكيل آلي
+        other: الوكلاء الآليون
+      platform_app:
+        one: تطبيق منصة
+        other: تطبيقات المنصة
+      account_user:
+        one: مستخدم حساب
+        other: مستخدمو الحساب
+      access_token:
+        one: رمز الوصول
+        other: رموز الوصول
+      installation_config:
+        one: إعداد التثبيت
+        other: إعدادات التثبيت
+      platform_banner:
+        one: إعلان المنصة
+        other: إعلانات المنصة
+    attributes:
+      user:
+        id: المعرّف
+        name: الاسم
+        email: البريد الإلكتروني
+        type: النوع
+        display_name: اسم العرض
+        avatar_url: رابط الصورة الرمزية
+        unconfirmed_email: البريد غير المُؤكَّد
+        created_at: تاريخ الإنشاء
+        updated_at: تاريخ التحديث
+        confirmed_at: تاريخ التأكيد
+      account:
+        id: المعرّف
+        name: الاسم
+        created_at: تاريخ الإنشاء
+        updated_at: تاريخ التحديث
+      account_user:
+        account_id: الحساب
+        user_id: المستخدم
+        inviter_id: الداعي
+        role: الدور
+      access_token:
+        token: الرمز
   inbox:
     reauthorization:
-      success: 'Channel reauthorized successfully'
-      not_required: 'Reauthorization is not required for this inbox'
-      invalid_channel: 'Invalid channel type for reauthorization'
+      success: 'تمت إعادة تفويض القناة بنجاح'
+      not_required: 'لا حاجة لإعادة التفويض لهذه صندوق الوارد'
+      invalid_channel: 'نوع القناة غير صالح لإعادة التفويض'
   auth:
     saml:
       invalid_email: 'الرجاء إدخال عنوان بريد إلكتروني صحيح'
-      authentication_failed: 'Authentication failed. Please check your credentials and try again.'
+      authentication_failed: 'فشلت المصادقة. يرجى التحقق من بيانات الاعتماد الخاصة بك وحاول مرة أخرى.'
   messages:
-    reset_password: Request for password reset is successful. A email with instructions will be sent to your email if it exists.
-    reset_password_saml_user: This account uses SAML authentication. Password reset is not available. Please contact your administrator.
-    login_saml_user: This account uses SAML authentication. Please sign in through your organization's SAML provider.
-    saml_not_available: SAML authentication is not available in this installation.
+    reset_password: تمت عملية طلب إعادة تعيين كلمة المرور بنجاح. سيتم إرسال بريد إلكتروني بالتعليمات إلى بريدك الإلكتروني إذا كان موجوداً.
+    reset_password_saml_user: يستخدم هذا الحساب مصادقة SAML. إعادة تعيين كلمة المرور غير متاحة. يرجى الاتصال بالمسؤول الخاص بك.
+    login_saml_user: يستخدم هذا الحساب مصادقة SAML. يرجى تسجيل الدخول عبر مزود SAML الخاص بمؤسستك.
+    saml_not_available: مصادقة SAML غير متاحة في هذا التثبيت.
     inbox_deletetion_response: سيتم معالجة طلب حذف صندوق الوارد الخاص بك في بعض الوقت.
   errors:
     account:
       reporting_timezone:
-        invalid: is not a valid timezone
+        invalid: ليست منطقة زمنية صالحة
       support_email:
-        invalid: is not a valid email address
+        invalid: ليس عنوان بريد إلكتروني صالحاً
     validations:
       presence: يجب ألا يكون فارغاً
     webhook:
       invalid: أحداث غير صالحة
     signup:
       disposable_email: نحن لا نسمح باسخدام عناوين البريد الإلكتروني المؤقتة
-      blocked_domain: This domain is not allowed. If you believe this is a mistake, please contact support.
+      blocked_domain: هذا النطاق غير مسموح به. إذا كنت تعتقد أن هذا خطأ، يرجى الاتصال بالدعم الفني.
       invalid_email: لقد قمت بإدخال عنوان بريد إلكتروني غير صالح
       email_already_exists: 'لقد قمت بالفعل بتسجيل حساب سابقاً بالعنوان %{email}'
       invalid_params: 'غير صالح، الرجاء التحقق من خانات التسجيل وحاول مرة أخرى'
       failed: فشلت عملية التسجيل
     voice:
-      call_already_accepted: '%{agent_name} is already handling the call.'
+      call_already_accepted: '%{agent_name} يتعامل بالفعل مع المكالمة.'
     assignment_policy:
-      not_found: Assignment policy not found
+      not_found: لم يتم العثور على سياسة التعيين
     attachments:
-      invalid: Invalid attachment
+      invalid: مرفق غير صالح
     upload:
-      missing_input: 'No file or URL provided'
-      invalid_url: 'Invalid URL provided'
-      fetch_failed: 'Failed to fetch file from URL'
-      fetch_failed_with_message: 'Failed to fetch file from URL: %{message}'
-      file_too_large: 'File exceeds the maximum allowed size'
-      unsupported_content_type: 'File type not supported (only images and videos are allowed)'
-      unexpected: 'An unexpected error occurred'
+      missing_input: 'لم يتم تقديم ملف أو رابط'
+      invalid_url: 'رابط غير صالح'
+      fetch_failed: 'فشل في جلب الملف من الرابط'
+      fetch_failed_with_message: 'فشل في جلب الملف من الرابط: %{message}'
+      file_too_large: 'الملف يتجاوز الحد الأقصى المسموح به'
+      unsupported_content_type: 'نوع الملف غير مدعوم (الصور والفيديو فقط مسموح بها)'
+      unexpected: 'حدث خطأ غير متوقع'
     saml:
-      feature_not_enabled: SAML feature not enabled for this account
-      sso_not_enabled: SAML SSO is not enabled for this installation
+      feature_not_enabled: ميزة SAML غير ممكّنة لهذا الحساب
+      sso_not_enabled: SSO عبر SAML غير ممكّن في هذا التثبيت
     data_import:
       data_type:
         invalid: نوع البيانات غير صالح
@@ -81,12 +131,12 @@ ar:
         invalid: يجب أن يكون بصيغة e164
     companies:
       domain:
-        invalid: must be a valid domain name
+        invalid: يجب أن يكون اسم نطاق صالح
       search:
-        query_missing: Specify search string with parameter q
+        query_missing: حدد نص البحث بالمعامل q
     messages:
       search:
-        time_range_limit_exceeded: 'Search is limited to the last %{days} days'
+        time_range_limit_exceeded: 'البحث محدود بآخر %{days} أيام'
     categories:
       locale:
         unique: يجب أن تكون فريدة من نوعها في الفئة والبوابة
@@ -95,22 +145,22 @@ ar:
     slack:
       invalid_channel_id: 'قناة Slack غير صحيحة. الرجاء المحاولة مرة أخرى'
     whatsapp:
-      token_exchange_failed: 'Failed to exchange code for access token. Please try again.'
-      invalid_token_permissions: 'The access token does not have the required permissions for WhatsApp.'
-      phone_info_fetch_failed: 'Failed to fetch phone number information. Please try again.'
-      phone_number_already_exists: 'Channel already exists for this phone number: %{phone_number}, please contact support if the error persists'
+      token_exchange_failed: 'فشل في تبادل الرمز للحصول على رمز الوصول. يرجى المحاولة مرة أخرى.'
+      invalid_token_permissions: 'رمز الوصول لا يحتوي على الأذونات المطلوبة لـ WhatsApp.'
+      phone_info_fetch_failed: 'فشل في جلب معلومات رقم الهاتف. يرجى المحاولة مرة أخرى.'
+      phone_number_already_exists: 'القناة موجودة بالفعل لهذا الرقم: %{phone_number}، يرجى الاتصال بالدعم الفني إذا استمر الخطأ'
       reauthorization:
-        generic: 'Failed to reauthorize WhatsApp. Please try again.'
-        not_supported: 'Reauthorization is not supported for this type of WhatsApp channel.'
+        generic: 'فشل في إعادة تفويض WhatsApp. يرجى المحاولة مرة أخرى.'
+        not_supported: 'إعادة التفويض غير مدعومة لهذا النوع من قنوات WhatsApp.'
       calls:
-        not_enabled: 'Calling is not enabled for this inbox'
-        no_recording: 'No recording file provided'
-        no_message: 'Call has no associated message'
-        sdp_offer_required: 'sdp_offer is required'
-        contact_phone_required: 'Contact phone number is required'
-        permission_request_failed: 'Failed to send call permission request'
+        not_enabled: 'المكالمات غير ممكّنة لهذه صندوق الوارد'
+        no_recording: 'لم يتم تقديم ملف تسجيل'
+        no_message: 'المكالمة لا تحتوي على رسالة مرتبطة'
+        sdp_offer_required: ' sdp_offer مطلوب'
+        contact_phone_required: 'رقم هاتف جهة الاتصال مطلوب'
+        permission_request_failed: 'فشل في إرسال طلب إذن المكالمة'
     openai:
-      invalid_api_key: 'OpenAI API key is invalid or revoked. Please check your key in your OpenAI dashboard.'
+      invalid_api_key: 'مفتاح OpenAI API غير صالح أو تم إلغاؤه. يرجى التحقق من مفتاحك في لوحة تحكم OpenAI.'
     inboxes:
       imap:
         socket_error: الرجاء التحقق من اتصال الشبكة وعنوان IMAP ثم حاول مرة أخرى.
@@ -119,44 +169,44 @@ ar:
         connection_timed_out_error: انتهت مهلة الاتصال لـ %{address}:%{port}
         connection_closed_error: تم إغلاق الاتصال.
       smtp:
-        authentication_error: SMTP authentication failed. Please verify your login credentials.
-        connection_error: Could not connect to SMTP server. Please check the server address and port.
-        ssl_error: SSL/TLS error. Please verify your encryption settings.
-        smtp_error: SMTP server error. Please check your configuration and try again.
+        authentication_error: فشلت مصادقة SMTP. يرجى التحقق من بيانات تسجيل الدخول الخاصة بك.
+        connection_error: تعذر الاتصال بخادم SMTP. يرجى التحقق من عنوان الخادم والمنفذ.
+        ssl_error: خطأ SSL/TLS. يرجى التحقق من إعدادات التشفير.
+        smtp_error: خطأ في خادم SMTP. يرجى التحقق من إعداداتك وحاول مرة أخرى.
       validations:
         name: لا ينبغي أن تبدأ أو تنتهي بالرموز، ولا ينبغي أن يكون أقل من > / \ أحرف @ .
     custom_filters:
       number_of_records: تم الوصول إلى الحد الأقصى. الحد الأقصى لعدد عوامل التصفية المخصصة المسموح به للمستخدم لكل حساب هو 1000.
       invalid_attribute: مفتاح السمة غير صالح - [%{key}]. يجب أن يكون المفتاح واحد من [%{allowed_keys}] أو سمة مخصصة محددة في الحساب.
       invalid_operator: مشغل غير صالح. المشغل المسموح به لـ %{attribute_name} هو [%{allowed_keys}].
-      invalid_query_operator: Query operator must be either "AND" or "OR".
+      invalid_query_operator: يجب أن يكون مشغل الاستعلام "AND" أو "OR".
       invalid_value: قيمة غير صالحة. القيم المقدمة ل %{attribute_name} غير صالحة
     custom_attribute_definition:
-      attribute_key_format: must only contain letters, numbers, underscores, hyphens, and dots
-      key_conflict: The provided key is not allowed as it might conflict with default attributes.
+      attribute_key_format: يجب أن يحتوي فقط على أحرف وأرقام وشرطات سفلية وشرطات ونقاط
+      key_conflict: المفتاح المقدم غير مسموح به لأنه قد يتعارض مع السمات الافتراضية.
     mfa:
-      already_enabled: MFA is already enabled
-      not_enabled: MFA is not enabled
-      invalid_code: Invalid verification code
-      invalid_backup_code: Invalid backup code
-      invalid_token: Invalid or expired MFA token
-      invalid_credentials: Invalid credentials or verification code
-      feature_unavailable: MFA feature is not available. Please configure encryption keys.
+      already_enabled: MFA ممكّن بالفعل
+      not_enabled: MFA غير ممكّن
+      invalid_code: رمز تحقق غير صالح
+      invalid_backup_code: رمز احتياطي غير صالح
+      invalid_token: رمز MFA غير صالح أو منتهي الصلاحية
+      invalid_credentials: بيانات اعتماد أو رمز تحقق غير صالح
+      feature_unavailable: ميزة MFA غير متاحة. يرجى تكوين مفاتيح التشفير.
     topup:
-      credits_required: Credits amount is required
-      invalid_credits: Invalid credits amount
-      invalid_option: Invalid topup option
-      plan_not_eligible: Top-ups are only available for paid plans. Please upgrade your plan first.
-      stripe_customer_not_configured: Stripe customer not configured
-      no_payment_method: No payment methods found. Please add a payment method before making a purchase.
+      credits_required: مبلغ الرصيد مطلوب
+      invalid_credits: مبلغ الرصيد غير صالح
+      invalid_option: خيار الشحن غير صالح
+      plan_not_eligible: الشحن متاح فقط للخطط المدفوعة. يرجى ترقية خطتك أولاً.
+      stripe_customer_not_configured: عميل Stripe غير مكوّن
+      no_payment_method: لم يتم العثور على طرق دفع. يرجى إضافة طريقة دفع قبل إجراء عملية الشراء.
     reports:
-      date_range_too_long: Date range cannot exceed 6 months
+      date_range_too_long: النطاق الزمني لا يمكن أن يتجاوز 6 أشهر
   profile:
     mfa:
-      enabled: MFA enabled successfully
-      disabled: MFA disabled successfully
+      enabled: تم تمكين MFA بنجاح
+      disabled: تم تعطيل MFA بنجاح
     account_saml_settings:
-      invalid_certificate: must be a valid X.509 certificate in PEM format
+      invalid_certificate: يجب أن يكون شهادة X.509 صالحة بصيغة PEM
   reports:
     period: فترة التبليغ %{since} إلى %{until}
     utc_warning: التقرير الذي تم إنشاؤه في التوقيت العالمي الموحّد
@@ -193,14 +243,14 @@ ar:
       outgoing_messages_count: الرسائل الصادرة
       avg_first_response_time: متوسط وقت الاستجابة الأولى
       avg_resolution_time: متوسط وقت الحل
-      resolution_count: Resolution count
+      resolution_count: عدد مرات الحل
       avg_customer_waiting_time: متوسط وقت انتظار العميل
     conversation_traffic_csv:
       timezone: منطقة زمنية
     sla_csv:
       conversation_id: معرف المحادثة
       sla_policy_breached: سياسة مستوى الخدمة
-      assignee: المكلَّف
+      assignee: المكلَّف
       team: الفريق
       inbox: صندوق الوارد
       labels: الوسوم
@@ -217,7 +267,7 @@ ar:
         rating: التقييم
         feedback: التعليق على الملاحظات
         recorded_at: تاريخ التسجيل
-        review_notes: Review Notes
+        review_notes: ملاحظات المراجعة
   notifications:
     notification_title:
       conversation_creation: 'تم إنشاء محادثة (#%{display_id}) في %{inbox_name}'
@@ -235,28 +285,28 @@ ar:
     messages:
       instagram_story_content: 'أشار %{story_sender} إليك في القصة: '
       instagram_deleted_story_content: هذه القصة لم تعد متاحة.
-      instagram_shared_story_content: 'Shared story'
-      instagram_shared_post_content: 'Shared post'
+      instagram_shared_story_content: 'قصة مشتركة'
+      instagram_shared_post_content: 'منشور مشترك'
       deleted: تم حذف هذه الرسالة
       whatsapp:
         list_button_label: 'اختر عنصر'
-        call_permission_request_body: 'We would like to call you regarding your conversation.'
-        unsupported_message: 'This message is unavailable.'
+        call_permission_request_body: 'نود أن نتصل بك بخصوص محادثتك.'
+        unsupported_message: 'هذه الرسالة غير متاحة.'
       voice_call:
-        twilio: 'Voice Call'
-        whatsapp: 'WhatsApp Call'
+        twilio: 'مكالمة صوتية'
+        whatsapp: 'مكالمة WhatsApp'
       delivery_status:
         error_code: 'رمز الخطأ: %{error_code}'
     activity:
       captain:
         resolved: 'تم تحديد هذه المحادثة كمحلولة بواسطة %{user_name} بسبب عدم النشاط'
-        resolved_with_reason: 'Conversation was marked resolved by %{user_name} (%{reason})'
-        resolved_by_tool: 'Conversation was marked resolved by %{user_name}: %{reason}'
+        resolved_with_reason: 'تم تحديد المحادثة كمحلولة بواسطة %{user_name} (%{reason})'
+        resolved_by_tool: 'تم تحديد المحادثة كمحلولة بواسطة %{user_name}: %{reason}'
         open: 'تم تحديد هذه المحادثة كمفتوحة بواسطة %{user_name}'
-        open_with_reason: 'Conversation was marked open by %{user_name} (%{reason})'
-        auto_opened_after_agent_reply: 'Conversation was marked open automatically after an agent reply'
+        open_with_reason: 'تم تحديد المحادثة كمفتوحة بواسطة %{user_name} (%{reason})'
+        auto_opened_after_agent_reply: 'تم فتح المحادثة تلقائياً بعد رد الوكيل'
       agent_bot:
-        error_moved_to_open: 'Conversation was marked open by system due to an error with the agent bot.'
+        error_moved_to_open: 'تم فتح المحادثة بواسطة النظام بسبب خطأ في الوكيل الآلي.'
       status:
         resolved: 'تم تحديث حالة المحادثة لـ"مغلقة" بواسطة %{user_name}'
         contact_resolved: 'تم حل المحادثة بواسطة %{contact_name}'
@@ -286,19 +336,19 @@ ar:
         added: '%{user_name} أضاف سياسة مستوى الخدمة %{sla_name}'
         removed: '%{user_name} أزال سياسة مستوى الخدمة %{sla_name}'
       linear:
-        issue_created: 'Linear issue %{issue_id} was created by %{user_name}'
-        issue_linked: 'Linear issue %{issue_id} was linked by %{user_name}'
-        issue_unlinked: 'Linear issue %{issue_id} was unlinked by %{user_name}'
+        issue_created: 'تم إنشاء مشكلة Linear %{issue_id} بواسطة %{user_name}'
+        issue_linked: 'تم ربط مشكلة Linear %{issue_id} بواسطة %{user_name}'
+        issue_unlinked: 'تم إلغاء ربط مشكلة Linear %{issue_id} بواسطة %{user_name}'
       whatsapp_call:
-        permission_requested: 'Sent a call permission request to %{contact_name}.'
-        permission_granted: '%{contact_name} accepted the call permission request.'
+        permission_requested: 'تم إرسال طلب إذن المكالمة إلى %{contact_name}.'
+        permission_granted: 'قبل %{contact_name} طلب إذن المكالمة.'
       csat:
-        not_sent_due_to_messaging_window: 'CSAT survey not sent due to outgoing message restrictions'
+        not_sent_due_to_messaging_window: 'لم يتم إرسال استبيان CSAT بسبب قيود الرسائل الصادرة'
       auto_resolve:
-        not_sent_due_to_messaging_window: 'Auto-resolve message not sent due to outgoing message restrictions'
+        not_sent_due_to_messaging_window: 'لم يتم إرسال رسالة الحل التلقائي بسبب قيود الرسائل الصادرة'
       muted: '%{user_name} كتم صوت المحادثة'
       unmuted: '%{user_name} قام بإلغاء كتم المحادثة'
-      auto_resolution_message: 'Resolving the conversation as it has been inactive for a while. Please start a new conversation if you need further assistance.'
+      auto_resolution_message: 'جارٍ حل المحادثة بسبب عدم النشاط لفترة. يرجى بدء محادثة جديدة إذا كنت بحاجة إلى مزيد من المساعدة.'
     templates:
       greeting_message_body: '%{account_name} يرد عادة خلال بضع ساعات.'
       ways_to_reach_you_message_body: 'زودنا بوسيلة للتواصل معك.'
@@ -330,49 +380,49 @@ ar:
       description: 'تسمح لك تطبيقات لوحة التحكم بإنشاء وتضمين التطبيقات التي تعرض معلومات المستخدم أو الطلبات أو سجل الدفع، مما يوفر المزيد من السياق لوكلاء دعم العملاء الخاص بك.'
     dyte:
       name: 'Dyte'
-      short_description: 'Start video/voice calls with customers directly from Chatwoot.'
-      description: 'Dyte هو منتج يدمج وظائف الصوت والفيديو في تطبيقك. مع هذا الدمج، يمكن لوكلائك بدء مكالمات الفيديو/الصوت مع عملائك مباشرة من Chatwoot.'
+      short_description: 'ابدأ مكالمات الفيديو/الصوت مع العملاء مباشرة من NexaDesk.'
+      description: 'Dyte هو منتج يدمج وظائف الصوت والفيديو في تطبيقك. مع هذا الدمج، يمكن لوكلائك بدء مكالمات الفيديو/الصوت مع عملائك مباشرة من NexaDesk.'
       meeting_name: 'بدأ %{agent_name} اجتماعاً'
     slack:
       name: 'Slack'
-      short_description: 'Receive notifications and respond to conversations directly in Slack.'
-      description: "دمج Chatwoot مع Slack للحفاظ على مزامنة فريقك. هذا التكامل يسمح لك باستلام إشعارات للمحادثات الجديدة والرد عليها مباشرة داخل واجهة Slacks."
+      short_description: 'تلقَّ إشعارات والرد على المحادثات مباشرة في Slack.'
+      description: "دمج NexaDesk مع Slack للحفاظ على مزامنة فريقك. هذا التكامل يسمح لك باستلام إشعارات للمحادثات الجديدة والرد عليها مباشرة داخل واجهة Slacks."
     webhooks:
       name: 'Webhook'
-      description: 'أحداث Webhook توفر تحديثات في الوقت الحقيقي حول الأنشطة في حساب Chatwoot الخاص بك. يمكنك الاشتراك في الأحداث المفضلة الخاصة بك، وسترسل Chatwoot لك اتصالات HTTP مع التحديثات.'
+      description: 'أحداث Webhook توفر تحديثات في الوقت الحقيقي حول الأنشطة في حساب NexaDesk الخاص بك. يمكنك الاشتراك في الأحداث المفضلة الخاصة بك، وسترسل NexaDesk لك اتصالات HTTP مع التحديثات.'
     dialogflow:
       name: 'Dialogflow'
-      short_description: 'Build chatbots to handle initial queries before transferring to agents.'
+      short_description: 'أنشئ روبوتات دردشة للتعامل مع الاستفسارات الأولية قبل تحويلها للوكلاء.'
       description: 'بناء روبوتات الدردشة مع حركة الاتصال ودمجها بسهولة في صندوق الوارد الخاص بك. يمكن لهذه الروبوتات التعامل مع الاستفسارات الأولية قبل نقلها إلى وكيل خدمة العملاء.'
     google_translate:
       name: 'ترجمة Google'
-      short_description: 'Automatically translate customer messages for agents.'
+      short_description: 'ترجمة رسائل العملاء تلقائياً للوكلاء.'
       description: "دمج ترجمة جوجل لمساعدة الوكلاء على ترجمة رسائل العملاء بسهولة. هذا الدمج يكشف تلقائياً اللغة ويحولها إلى اللغة المفضلة لدى الوكيل أو المدير."
     openai:
       name: 'OpenAI'
-      short_description: 'AI-powered reply suggestions, summarization, and message enhancement.'
+      short_description: 'اقتراحات رد مدعومة بالذكاء الاصطناعي، وتلخيص، وتحسين الرسائل.'
       description: 'الاستفادة من قوة نماذج اللغات الكبيرة من OpenAI مع ميزات مثل اقتراحات الرد، التلخيص، إعادة صياغة الرسائل، التحقق الإملائي، تصنيف البطاقات.'
     linear:
       name: 'Linear'
-      short_description: 'Create and link Linear issues directly from conversations.'
+      short_description: 'إنشاء وربط مشكلات Linear مباشرة من المحادثات.'
       description: 'إنشاء مشكلات في Linear مباشرة من نافذة المحادثة الخاصة بك. بدلاً من ذلك، قم بربط مشكلات Linear القائمة من أجل عملية تتبع أكثر تبسيطاً وكفاءة.'
       attachment_link_title: 'محادثة (#%{conversation_id}) مع %{name}'
     notion:
       name: 'نوشن'
-      short_description: 'Integrate databases, documents and pages directly with Captain.'
-      description: 'Connect your Notion workspace to enable Captain to access and generate intelligent responses using content from your databases, documents, and pages to provide more contextual customer support.'
+      short_description: 'دمج قواعد البيانات والمستندات والصفحات مباشرة مع Captain.'
+      description: 'قم بتوصيل مساحة عمل Notion الخاصة بك لتمكين Captain من الوصول إلى محتوى قواعد بياناتك ومستنداتك وصفحاتك وإنشاء ردود ذكية لتوفير دعم عملاء أكثر سياقاً.'
     shopify:
       name: 'Shopify'
-      short_description: 'Access order details and customer data from your Shopify store.'
-      description: 'Connect your Shopify store to access order details, customer information, and product data directly within your conversations and helps your support team provide faster, more contextual assistance to your customers.'
+      short_description: 'الوصول إلى تفاصيل الطلبات وبيانات العملاء من متجر Shopify الخاص بك.'
+      description: 'قم بتوصيل متجر Shopify للوصول إلى تفاصيل الطلبات ومعلومات العملاء وبيانات المنتجات مباشرة في محادثاتك ومساعدة فريق الدعم على تقديم مساعدة أسرع وأكثر سياقاً لعملائك.'
     leadsquared:
       name: 'LeadSquared'
-      short_description: 'Sync your contacts and conversations with LeadSquared CRM.'
-      description: 'Sync your contacts and conversations with LeadSquared CRM. This integration automatically creates leads in LeadSquared when new contacts are added, and logs conversation activity to provide your sales team with complete context.'
+      short_description: 'مزامنة جهات ااتصالك ومحادثاتك مع LeadSquared CRM.'
+      description: 'مزامنة جهات ااتصالك ومحادثاتك مع LeadSquared CRM. يقوم هذا التكامل بإنشاء عملاء محتملين تلقائياً في LeadSquared عند إضافة جهات اتصال جديدة، وتسجيل نشاط المحادثات لتوفير سياق كامل لفريق المبيعات الخاص بك.'
   captain:
     copilot_message_required: الرسالة مطلوبة
-    copilot_error: 'Please connect an assistant to this inbox to use Copilot'
-    copilot_limit: 'You are out of Copilot credits. You can buy more credits from the billing section.'
+    copilot_error: 'يرجى توصيل مساعد بهذه صندوق الوارد لاستخدام Copilot'
+    copilot_limit: 'لقد نفدت رصيد Copilot. يمكنك شراء المزيد من الأرصدة من قسم الفواتير.'
     upgrade: 'قم بترقية خطتك لتمكين Captain AI'
     disabled: 'تم تعطيل Captain AI لهذا الحساب.'
     api_key_missing: 'مفتاح API الخاص بـ Captain AI غير مضبوط.'
@@ -382,31 +432,31 @@ ar:
       invalid_tool_call: 'استدعاء أداة غير صالح'
       tool_not_available: 'الأداة غير متوفرة'
     documents:
-      limit_exceeded: 'Document limit exceeded'
-      pdf_format_error: 'must be a PDF file'
-      pdf_size_error: 'must be less than 10MB'
-      sync_not_supported_for_pdf: 'Sync is not supported for PDF documents'
-      sync_only_available_documents: 'Sync is only available for processed documents'
-      sync_already_in_progress: 'Document sync is already in progress'
-      pdf_upload_failed: 'Failed to upload PDF to OpenAI'
-      pdf_upload_success: 'PDF uploaded successfully with file_id: %{file_id}'
-      pdf_processing_failed: 'Failed to process PDF document %{document_id}: %{error}'
-      pdf_processing_success: 'Successfully processed PDF document %{document_id}'
-      faq_generation_complete: 'FAQ generation complete. Total FAQs created: %{count}'
-      using_paginated_faq: 'Using paginated FAQ generation for document %{document_id}'
-      using_standard_faq: 'Using standard FAQ generation for document %{document_id}'
-      response_creation_error: 'Error in creating response document: %{error}'
-      missing_openai_file_id: 'Document must have openai_file_id for paginated processing'
-      openai_api_error: 'OpenAI API Error: %{error}'
-      starting_paginated_faq: 'Starting paginated FAQ generation (%{pages_per_chunk} pages per chunk)'
-      stopping_faq_generation: 'Stopping processing. Reason: %{reason}'
-      paginated_faq_complete: 'Paginated generation complete. Total FAQs: %{total_faqs}, Pages processed: %{pages_processed}'
-      processing_pages: 'Processing pages %{start}-%{end} (iteration %{iteration})'
-      chunk_generated: 'Chunk generated %{chunk_faqs} FAQs. Total so far: %{total_faqs}'
-      page_processing_error: 'Error processing pages %{start}-%{end}: %{error}'
+      limit_exceeded: 'تم تجاوز حد المستندات'
+      pdf_format_error: 'يجب أن يكون ملف PDF'
+      pdf_size_error: 'يجب أن يكون أقل من 10 ميغابايت'
+      sync_not_supported_for_pdf: 'المزامنة غير مدعومة لمستندات PDF'
+      sync_only_available_documents: 'المزامنة متاحة فقط للمستندات المعالجة'
+      sync_already_in_progress: 'مزامنة المستندات جارية بالفعل'
+      pdf_upload_failed: 'فشل في رفع PDF إلى OpenAI'
+      pdf_upload_success: 'تم رفع PDF بنجاح بمعرّف الملف: %{file_id}'
+      pdf_processing_failed: 'فشل في معالجة مستند PDF %{document_id}: %{error}'
+      pdf_processing_success: 'تمت معالجة مستند PDF %{document_id} بنجاح'
+      faq_generation_complete: 'اكتملت توليد الأسئلة الشائعة. إجمالي الأسئلة المُنشأة: %{count}'
+      using_paginated_faq: 'استخدام توليد الأسئلة الشائعة المُقسّم لمستند %{document_id}'
+      using_standard_faq: 'استخدام توليد الأسئلة الشائعة القياسي لمستند %{document_id}'
+      response_creation_error: 'خطأ في إنشاء مستند الاستجابة: %{error}'
+      missing_openai_file_id: 'يجب أن يحتوي المستند على openai_file_id للمعالجة المُقسّمة'
+      openai_api_error: 'خطأ في OpenAI API: %{error}'
+      starting_paginated_faq: 'بدء توليد الأسئلة الشائعة المُقسّم (%{pages_per_chunk} صفحة لكل كتلة)'
+      stopping_faq_generation: 'إيقاف المعالجة. السبب: %{reason}'
+      paginated_faq_complete: 'اكتملت التوليد المُقسّم. إجمالي الأسئلة الشائعة: %{total_faqs}، الصفحات المعالجة: %{pages_processed}'
+      processing_pages: 'معالجة الصفحات %{start}-%{end} (الدورة %{iteration})'
+      chunk_generated: 'ولّدت الكتلة %{chunk_faqs} أسئلة شائعة. الإجمالي حتى الآن: %{total_faqs}'
+      page_processing_error: 'خطأ في معالجة الصفحات %{start}-%{end}: %{error}'
     custom_tool:
-      slug_generation_failed: 'Unable to generate unique slug after 5 attempts'
-      limit_exceeded: 'You can create a maximum of %{limit} custom tools per account'
+      slug_generation_failed: 'تعذّر إنشاء رابط فريد بعد 5 محاولات'
+      limit_exceeded: 'يمكنك إنشاء حد أقصى من %{limit} أدوات مخصصة لكل حساب'
   public_portal:
     search:
       search_placeholder: البحث عن مقالة حسب العنوان أو الجسم...
@@ -414,15 +464,15 @@ ar:
       loading_placeholder: جاري البحث...
       results_title: نتائج البحث
       results: نتائج البحث
-      results_for: "Search Results for '%{query}'"
-      no_results: "No results found for '%{query}'"
+      results_for: "نتائج البحث عن '%{query}'"
+      no_results: "لم يتم العثور على نتائج لـ '%{query}'"
       found_results:
-        zero: 'Found %{count} results'
-        one: Found 1 result
-        two: 'Found %{count} results'
-        few: 'Found %{count} results'
-        many: 'Found %{count} results'
-        other: 'Found %{count} results'
+        zero: 'تم العثور على %{count} نتائج'
+        one: تم العثور على نتيجة واحدة
+        two: 'تم العثور على %{count} نتائج'
+        few: 'تم العثور على %{count} نتائج'
+        many: 'تم العثور على %{count} نتائج'
+        other: 'تم العثور على %{count} نتائج'
       submit: بحث
     toc_header: 'في هذه الصفحة'
     sidebar:
@@ -467,7 +517,7 @@ ar:
       made_with: صنع بـ
     header:
       go_to_homepage: الموقع الإلكتروني
-      visit_website: Visit website
+      visit_website: زور الموقع الإلكتروني
       appearance:
         title: المظهر
         system: النظام
@@ -480,9 +530,9 @@ ar:
       description: لم نتمكن من العثور على الصفحة التي تبحث عنها.
       back_to_home: الذهاب إلى الصفحة الرئيسية
     not_active:
-      title: Help Center Unavailable
-      description: Please contact the site administrator for more information.
-      action: If you are the administrator, please upgrade your plan to restore access.
+      title: مركز المساعدة غير متاح
+      description: يرجى الاتصال بمدير الموقع لمزيد من المعلومات.
+      action: إذا كنت أنت المدير، يرجى ترقية خطتك لاستعادة الوصول.
   slack_unfurl:
     fields:
       name: الاسم
@@ -522,50 +572,52 @@ ar:
       many: '%{count} ثانية'
       other: '%{count} ثانية'
   auto_assignment:
-    default_policy_name: 'Default Policy'
-    policy_actor: 'Automation System via %{policy_name}'
+    default_policy_name: 'السياسة الافتراضية'
+    policy_actor: 'نظام الأتمتة عبر %{policy_name}'
   automation:
-    system_name: 'Automation System'
+    system_name: 'نظام الأتمتة'
   crm:
-    no_message: 'No messages in conversation'
-    attachment: '[Attachment: %{type}]'
+    no_message: 'لا توجد رسائل في المحادثة'
+    attachment: '[مرفق: %{type}]'
     no_content: '[لا يوجد محتوى]'
     created_activity: |
-      New conversation started on %{brand_name}
+      محادثة جديدة بدأت على %{brand_name}
 
-      Channel: %{channel_info}
-      Created: %{formatted_creation_time}
-      Conversation ID: %{display_id}
-      View in %{brand_name}: %{url}
+      القناة: %{channel_info}
+      تاريخ الإنشاء: %{formatted_creation_time}
+      معرّف المحادثة: %{display_id}
+      العرض في %{brand_name}: %{url}
     transcript_activity: |
-      Conversation Transcript from %{brand_name}
+      نص المحادثة من %{brand_name}
 
-      Channel: %{channel_info}
-      Conversation ID: %{display_id}
-      View in %{brand_name}: %{url}
+      القناة: %{channel_info}
+      معرّف المحادثة: %{display_id}
+      العرض في %{brand_name}: %{url}
 
-      Transcript:
+      النص:
       %{format_messages}
   agent_capacity_policy:
-    inbox_already_assigned: 'Inbox has already been assigned to this policy'
+    inbox_already_assigned: 'تم تعيين صندوق الوارد لهذه السياسة بالفعل'
   portals:
     articles:
-      captain_not_available: 'Translation requires Captain to be enabled for this account'
+      captain_not_available: 'الترجمة تتطلب تمكين Captain لهذا الحساب'
       locale_not_available: 'اللغة غير متوفرة في هذه البوابة'
       category_not_found: 'التصنيف غير موجود في هذه البوابة'
       no_articles_found: 'لا يوجد مقالات حتى يتم معالجتها'
       invalid_status: 'قيمة الحالة غير صالحة'
     send_instructions:
       email_required: 'البريد الإلكتروني مطلوب'
-      invalid_email_format: 'Invalid email format'
-      custom_domain_not_configured: 'Custom domain is not configured'
-      instructions_sent_successfully: 'Instructions sent successfully'
-      subject: 'Finish setting up %{custom_domain}'
+      invalid_email_format: 'صيغة البريد الإلكتروني غير صالحة'
+      custom_domain_not_configured: 'النطاق المخصص غير مكوّن'
+      instructions_sent_successfully: 'تم إرسال التعليمات بنجاح'
+      subject: 'إنهاء إعداد %{custom_domain}'
     ssl_status:
-      custom_domain_not_configured: 'Custom domain is not configured'
+      custom_domain_not_configured: 'النطاق المخصص غير مكوّن'
   super_admin:
     push_diagnostics:
       user_not_found: 'لم يتم العثور على المستخدم.'
-      no_subscriptions_to_test: 'Select at least one subscription to test.'
-      no_subscriptions_to_delete: 'Select at least one subscription to delete.'
-      subscriptions_deleted: "Deleted %{count} subscription(s). The user's device(s) will re-register on next app launch."
+      no_subscriptions_to_test: 'يرجى اختيار اشتراك واحد على الأقل لل اختبار.'
+      no_subscriptions_to_delete: 'يرجى اختيار اشتراك واحد على الأقل للحذف.'
+      subscriptions_deleted: "تم حذف %{count} اشتراكات. سيتم إعادة تسجيل أجهزة المستخدم في التطبيق عند التشغيل التالي."
+    dashboard:
+      title: 'لوحة تحكم المشرف'

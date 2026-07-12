@@ -1,6 +1,7 @@
 {
   "LOGIN": {
-    "TITLE": "Login to Chatwoot",
+    "TITLE": "Login to NexaDesk",
+    "SUBTITLE": "Enter your credentials to access your account",
     "EMAIL": {
       "LABEL": "Email",
       "PLACEHOLDER": "example{'@'}companyname.com",
@@ -8,7 +9,8 @@
     },
     "PASSWORD": {
       "LABEL": "Password",
-      "PLACEHOLDER": "Password"
+      "PLACEHOLDER": "Enter your password",
+      "ERROR": "Password is required"
     },
     "API": {
       "SUCCESS_MESSAGE": "Login successful",
@@ -22,7 +24,16 @@
     },
     "FORGOT_PASSWORD": "Forgot your password?",
     "CREATE_NEW_ACCOUNT": "Create a new account",
+    "NO_ACCOUNT": "Don't have an account?",
     "SUBMIT": "Login",
+    "BRANDING": {
+      "TAGLINE": "Streamline your customer conversations.",
+      "SUBTAGLINE": "One platform, every channel.",
+      "FEATURE_1": "Multi-channel inbox management",
+      "FEATURE_2": "Real-time team collaboration",
+      "FEATURE_3": "Powerful analytics & automation",
+      "FOOTER": "All rights reserved."
+    },
     "SAML": {
       "LABEL": "Login via SSO",
       "TITLE": "Initiate Single Sign-on (SSO)",

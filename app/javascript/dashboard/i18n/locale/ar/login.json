@@ -1,19 +1,21 @@
 {
   "LOGIN": {
-    "TITLE": "تسجيل الدخول إلى Chatwoot",
+    "TITLE": "مرحباً بك في NexaDesk",
+    "SUBTITLE": "أدخل بيانات الدخول للوصول إلى حسابك",
     "EMAIL": {
       "LABEL": "البريد الإلكتروني",
-      "PLACEHOLDER": "example{'@'}companyname.com",
+      "PLACEHOLDER": "you{'@'}company.com",
       "ERROR": "الرجاء إدخال عنوان بريد إلكتروني صحيح"
     },
     "PASSWORD": {
       "LABEL": "كلمة المرور",
-      "PLACEHOLDER": "كلمة المرور"
+      "PLACEHOLDER": "أدخل كلمة المرور",
+      "ERROR": "كلمة المرور مطلوبة"
     },
     "API": {
       "SUCCESS_MESSAGE": "تم تسجيل الدخول بنجاح",
       "ERROR_MESSAGE": "تعذر الاتصال بالخادم، الرجاء المحاولة مرة أخرى لاحقاً",
-      "UNAUTH": "اسم المستخدم / كلمة المرور غير صحيحة. الرجاء المحاولة مرة أخرى"
+      "UNAUTH": "البريد الإلكتروني أو كلمة المرور غير صحيحة. الرجاء المحاولة مرة أخرى"
     },
     "OAUTH": {
       "GOOGLE_LOGIN": "تسجيل الدخول بواسطة جوجل",
@@ -22,19 +24,20 @@
     },
     "FORGOT_PASSWORD": "نسيت كلمة المرور؟",
     "CREATE_NEW_ACCOUNT": "إنشاء حساب جديد",
+    "NO_ACCOUNT": "ليس لديك حساب؟",
     "SUBMIT": "تسجيل الدخول",
     "SAML": {
-      "LABEL": "Login via SSO",
-      "TITLE": "Initiate Single Sign-on (SSO)",
-      "SUBTITLE": "Enter your work email to access your organization",
-      "BACK_TO_LOGIN": "Login via Password",
+      "LABEL": "تسجيل الدخول عبر SSO",
+      "TITLE": "بدء تسجيل الدخول الموحد",
+      "SUBTITLE": "أدخل بريدك الإلكتروني للعمل للوصول إلى مؤسستك",
+      "BACK_TO_LOGIN": "تسجيل الدخول بكلمة المرور",
       "WORK_EMAIL": {
-        "LABEL": "Work Email",
-        "PLACEHOLDER": "Enter your work email"
+        "LABEL": "البريد الإلكتروني للعمل",
+        "PLACEHOLDER": "أدخل بريدك الإلكتروني للعمل"
       },
-      "SUBMIT": "Continue with SSO",
+      "SUBMIT": "المتابعة مع SSO",
       "API": {
-        "ERROR_MESSAGE": "SSO authentication failed. Please check your credentials and try again."
+        "ERROR_MESSAGE": "فشلت المصادقة. يرجى التحقق من بيانات الاعتماد وحاول مرة أخرى."
       }
     }
   }

@@ -1,8 +1,8 @@
 {
   "CAMPAIGN": {
     "LIVE_CHAT": {
-      "HEADER_TITLE": "Live chat campaigns",
-      "NEW_CAMPAIGN": "Create campaign",
+      "HEADER_TITLE": "حملات الدردشة المباشرة",
+      "NEW_CAMPAIGN": "إنشاء حملة",
       "CARD": {
         "STATUS": {
           "ENABLED": "مفعل",
@@ -16,11 +16,11 @@
         }
       },
       "EMPTY_STATE": {
-        "TITLE": "No live chat campaigns are available",
-        "SUBTITLE": "Connect with your customers using proactive messages.  Click 'Create campaign' to get started."
+        "TITLE": "لا تتوفر حملات دردشة مباشرة حالياً",
+        "SUBTITLE": "تواصل مع عملائك باستخدام الرسائل الاستباقية. انقر على 'إنشاء حملة' للبدء."
       },
       "CREATE": {
-        "TITLE": "Create a live chat campaign",
+        "TITLE": "إنشاء حملة دردشة مباشرة",
         "CANCEL_BUTTON_TEXT": "إلغاء",
         "CREATE_BUTTON_TEXT": "إنشاء",
         "FORM": {
@@ -41,7 +41,7 @@
           },
           "SENT_BY": {
             "LABEL": "أرسلت بواسطة",
-            "PLACEHOLDER": "Please select sender",
+            "PLACEHOLDER": "الرجاء اختيار المرسل",
             "ERROR": "المرسل مطلوب"
           },
           "END_POINT": {
@@ -55,7 +55,7 @@
             "ERROR": "الوقت في الصفحة مطلوب"
           },
           "OTHER_PREFERENCES": {
-            "TITLE": "Other preferences",
+            "TITLE": "تفضيلات أخرى",
             "ENABLED": "تفعيل الحملة",
             "TRIGGER_ONLY_BUSINESS_HOURS": "تشغيل فقط خلال ساعات العمل"
           },
@@ -64,41 +64,41 @@
             "CANCEL": "إلغاء"
           },
           "API": {
-            "SUCCESS_MESSAGE": "Live chat campaign created successfully",
+            "SUCCESS_MESSAGE": "تم إنشاء حملة الدردشة المباشرة بنجاح",
             "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى."
           }
         }
       },
       "EDIT": {
-        "TITLE": "Edit live chat campaign",
+        "TITLE": "تعديل حملة الدردشة المباشرة",
         "FORM": {
           "API": {
-            "SUCCESS_MESSAGE": "Live chat campaign updated successfully",
+            "SUCCESS_MESSAGE": "تم تحديث حملة الدردشة المباشرة بنجاح",
             "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى."
           }
         }
       }
     },
     "SMS": {
-      "HEADER_TITLE": "SMS campaigns",
-      "NEW_CAMPAIGN": "Create campaign",
+      "HEADER_TITLE": "حملات الرسائل القصيرة",
+      "NEW_CAMPAIGN": "إنشاء حملة",
       "EMPTY_STATE": {
-        "TITLE": "No SMS campaigns are available",
-        "SUBTITLE": "Launch an SMS campaign to reach your customers directly. Send offers or make announcements with ease. Click 'Create campaign' to get started."
+        "TITLE": "لا تتوفر حملات رسائل قصيرة حالياً",
+        "SUBTITLE": "أطلق حملة رسائل قصيرة للوصول إلى عملائك مباشرة. أرسل العروض أو أ发布公告 بسهولة. انقر على 'إنشاء حملة' للبدء."
       },
       "CARD": {
         "STATUS": {
-          "PROCESSING": "Processing",
+          "PROCESSING": "جارٍ المعالجة",
           "COMPLETED": "مكتمل",
-          "SCHEDULED": "Scheduled"
+          "SCHEDULED": "مجدول"
         },
         "CAMPAIGN_DETAILS": {
-          "SENT_FROM": "Sent from",
-          "ON": "on"
+          "SENT_FROM": "أُرسل من",
+          "ON": "في"
         }
       },
       "CREATE": {
-        "TITLE": "Create SMS campaign",
+        "TITLE": "إنشاء حملة رسائل قصيرة",
         "CANCEL_BUTTON_TEXT": "إلغاء",
         "CREATE_BUTTON_TEXT": "إنشاء",
         "FORM": {
@@ -132,32 +132,32 @@
             "CANCEL": "إلغاء"
           },
           "API": {
-            "SUCCESS_MESSAGE": "SMS campaign created successfully",
+            "SUCCESS_MESSAGE": "تم إنشاء حملة الرسائل القصيرة بنجاح",
             "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى."
           }
         }
       }
     },
     "WHATSAPP": {
-      "HEADER_TITLE": "WhatsApp campaigns",
-      "NEW_CAMPAIGN": "Create campaign",
+      "HEADER_TITLE": "حملات واتساب",
+      "NEW_CAMPAIGN": "إنشاء حملة",
       "EMPTY_STATE": {
-        "TITLE": "No WhatsApp campaigns are available",
-        "SUBTITLE": "Launch a WhatsApp campaign to reach your customers directly. Send offers or make announcements with ease. Click 'Create campaign' to get started."
+        "TITLE": "لا تتوفر حملات واتساب حالياً",
+        "SUBTITLE": "أطلق حملة واتساب للوصول إلى عملائك مباشرة. أرسل العروض أو أ发布公告 بسهولة. انقر على 'إنشاء حملة' للبدء."
       },
       "CARD": {
         "STATUS": {
-          "PROCESSING": "Processing",
+          "PROCESSING": "جارٍ المعالجة",
           "COMPLETED": "مكتمل",
-          "SCHEDULED": "Scheduled"
+          "SCHEDULED": "مجدول"
         },
         "CAMPAIGN_DETAILS": {
-          "SENT_FROM": "Sent from",
-          "ON": "on"
+          "SENT_FROM": "أُرسل من",
+          "ON": "في"
         }
       },
       "CREATE": {
-        "TITLE": "Create WhatsApp campaign",
+        "TITLE": "إنشاء حملة واتساب",
         "CANCEL_BUTTON_TEXT": "إلغاء",
         "CREATE_BUTTON_TEXT": "إنشاء",
         "FORM": {
@@ -172,15 +172,15 @@
             "ERROR": "صندوق الوارد مطلوب"
           },
           "TEMPLATE": {
-            "LABEL": "WhatsApp Template",
-            "PLACEHOLDER": "Select a template",
-            "INFO": "Select a template to use for this campaign.",
-            "ERROR": "Template is required",
+            "LABEL": "قالب واتساب",
+            "PLACEHOLDER": "اختر قالباً",
+            "INFO": "اختر قالباً لاستخدامه في هذه الحملة.",
+            "ERROR": "القالب مطلوب",
             "PREVIEW_TITLE": "معالجة {templateName}",
             "LANGUAGE": "اللغة",
             "CATEGORY": "الفئة",
             "VARIABLES_LABEL": "المتغيرات",
-            "VARIABLE_PLACEHOLDER": "Enter value for {variable}"
+            "VARIABLE_PLACEHOLDER": "أدخل قيمة لـ {variable}"
           },
           "AUDIENCE": {
             "LABEL": "الجمهور",
@@ -197,7 +197,7 @@
             "CANCEL": "إلغاء"
           },
           "API": {
-            "SUCCESS_MESSAGE": "WhatsApp campaign created successfully",
+            "SUCCESS_MESSAGE": "تم إنشاء حملة واتساب بنجاح",
             "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى."
           }
         }
@@ -205,7 +205,7 @@
     },
     "CONFIRM_DELETE": {
       "TITLE": "هل أنت متأكد من الحذف?",
-      "DESCRIPTION": "The delete action is permanent and cannot be reversed.",
+      "DESCRIPTION": "عملية الحذف نهائية ولا يمكن التراجع عنها.",
       "CONFIRM": "حذف",
       "API": {
         "SUCCESS_MESSAGE": "تم حذف الحملة بنجاح",

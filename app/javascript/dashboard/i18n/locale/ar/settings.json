@@ -36,28 +36,28 @@
         }
       },
       "INTERFACE_SECTION": {
-        "TITLE": "Interface",
-        "NOTE": "Customize the look and feel of your Chatwoot dashboard.",
+        "TITLE": "الواجهة",
+        "NOTE": "تخصيص مظهر ولوحة تحكم NexaDesk.",
         "FONT_SIZE": {
-          "TITLE": "Font size",
-          "NOTE": "Adjust the text size across the dashboard based on your preference.",
-          "UPDATE_SUCCESS": "Your font settings have been updated successfully",
-          "UPDATE_ERROR": "There is an error while updating the font settings, please try again",
+          "TITLE": "حجم الخط",
+          "NOTE": "ضبط حجم النص في جميع أنحاء لوحة التحكم حسب تفضيلك.",
+          "UPDATE_SUCCESS": "تم تحديث إعدادات الخط بنجاح",
+          "UPDATE_ERROR": "حدث خطأ أثناء تحديث إعدادات الخط، الرجاء المحاولة مرة أخرى",
           "OPTIONS": {
-            "SMALLER": "Smaller",
-            "SMALL": "Small",
+            "SMALLER": "أصغر",
+            "SMALL": "صغير",
             "DEFAULT": "افتراضي",
-            "LARGE": "Large",
-            "LARGER": "Larger",
-            "EXTRA_LARGE": "Extra Large"
+            "LARGE": "كبير",
+            "LARGER": "أكبر",
+            "EXTRA_LARGE": "كبير جداً"
           }
         },
         "LANGUAGE": {
-          "TITLE": "Preferred Language",
-          "NOTE": "Choose the language you want to use.",
-          "UPDATE_SUCCESS": "Your Language settings have been updated successfully",
-          "UPDATE_ERROR": "There is an error while updating the language settings, please try again",
-          "USE_ACCOUNT_DEFAULT": "Use account default"
+          "TITLE": "اللغة المفضلة",
+          "NOTE": "اختر اللغة التي تريد استخدامها.",
+          "UPDATE_SUCCESS": "تم تحديث إعدادات اللغة بنجاح",
+          "UPDATE_ERROR": "حدث خطأ أثناء تحديث إعدادات اللغة، الرجاء المحاولة مرة أخرى",
+          "USE_ACCOUNT_DEFAULT": "استخدام الإعداد الافتراضي للحساب"
         }
       },
       "MESSAGE_SIGNATURE_SECTION": {
@@ -69,7 +69,7 @@
         "IMAGE_UPLOAD_ERROR": "تعذر رفع الصورة! حاول مرة أخرى",
         "IMAGE_UPLOAD_SUCCESS": "تم إضافة الصورة بنجاح. الرجاء النقر على الحفظ لحفظ التوقيع",
         "IMAGE_UPLOAD_SIZE_ERROR": "حجم الصورة يجب أن يكون أقل من {size}MB",
-        "INLINE_IMAGE_WARNING": "Pasted inline images were removed. Please use the image upload button to add images to your signature."
+        "INLINE_IMAGE_WARNING": "تمت إزالة الصور المُلصقة المضمنة. الرجاء استخدام زر رفع الصور لإضافة صور إلى توقيعك."
       },
       "MESSAGE_SIGNATURE": {
         "LABEL": "توقيع الرسالة",
@@ -82,41 +82,41 @@
         "BTN_TEXT": "تغيير كلمة المرور"
       },
       "SECURITY_SECTION": {
-        "TITLE": "Security",
-        "NOTE": "Manage additional security features for your account.",
-        "MFA_BUTTON": "Manage Two-Factor Authentication"
+        "TITLE": "الأمان",
+        "NOTE": "إدارة ميزات الأمان الإضافية لحسابك.",
+        "MFA_BUTTON": "إدارة المصادقة الثنائية"
       },
       "ACCESS_TOKEN": {
         "TITLE": "رمز المصادقة",
-        "NOTE": "يمكن استخدام هذا رمز المصادقة إذا كنت تبني تطبيقات API للتكامل مع Chatwoot",
+        "NOTE": "يمكن استخدام هذا رمز المصادقة إذا كنت تبني تطبيقات API للتكامل مع NexaDesk",
         "COPY": "نسخ",
-        "RESET": "Reset",
-        "CONFIRM_RESET": "Are you sure?",
-        "CONFIRM_HINT": "Click again to confirm",
-        "RESET_SUCCESS": "Access token regenerated successfully",
-        "RESET_ERROR": "Unable to regenerate access token. Please try again"
+        "RESET": "إعادة تعيين",
+        "CONFIRM_RESET": "هل أنت متأكد؟",
+        "CONFIRM_HINT": "انقر مرة أخرى للتأكيد",
+        "RESET_SUCCESS": "تم إعادة إنشاء رمز المصادقة بنجاح",
+        "RESET_ERROR": "تعذر إعادة إنشاء رمز المصادقة. الرجاء المحاولة مرة أخرى"
       },
       "AUDIO_NOTIFICATIONS_SECTION": {
-        "TITLE": "Audio Alerts",
-        "NOTE": "Enable audio alerts in dashboard for new messages and conversations.",
-        "PLAY": "Play sound",
+        "TITLE": "تنبيهات صوتية",
+        "NOTE": "تمكين التنبيهات الصوتية في لوحة التحكم للرسائل والمحادثات الجديدة.",
+        "PLAY": "تشغيل الصوت",
         "ALERT_TYPES": {
           "NONE": "لا شيء",
           "MINE": "المعين",
           "ALL": "الكل",
-          "ASSIGNED": "My assigned conversations",
-          "UNASSIGNED": "Unassigned conversations",
-          "NOTME": "Open conversations assigned to others"
+          "ASSIGNED": "محادثاتي المعينة",
+          "UNASSIGNED": "المحادثات غير المعينة",
+          "NOTME": "المحادثات المفتوحة المعينة لآخرين"
         },
         "ALERT_COMBINATIONS": {
-          "NONE": "You haven't selected any options, you won't receive any audio alerts.",
-          "ASSIGNED": "You'll receive alerts for conversations assigned to you.",
-          "UNASSIGNED": "You'll receive alerts for any unassigned conversations.",
-          "NOTME": "You'll receive alerts for conversations assigned to others.",
-          "ASSIGNED+UNASSIGNED": "You'll receive alerts for your assigned conversations and any unattended ones.",
-          "ASSIGNED+NOTME": "You'll receive alerts for conversations assigned to you and to others, but not for unassigned ones.",
-          "NOTME+UNASSIGNED": "You'll receive alerts for unattended conversations and those assigned to others.",
-          "ASSIGNED+NOTME+UNASSIGNED": "You'll receive alerts for all conversations."
+          "NONE": "لم تختر أي خيارات، لن تتلقى أي تنبيهات صوتية.",
+          "ASSIGNED": "ستتلقى تنبيهات للمحادثات المعينة لك.",
+          "UNASSIGNED": "ستتلقى تنبيهات لأي محادثات غير معينة.",
+          "NOTME": "ستتلقى تنبيهات للمحادثات المعينة لآخرين.",
+          "ASSIGNED+UNASSIGNED": "ستتلقى تنبيهات لمحادثاتك المعينة وأي محادثات لم يتم حضورها.",
+          "ASSIGNED+NOTME": "ستتلقى تنبيهات للمحادثات المعينة لك وللآخرين، ولكن ليس للمحادثات غير المعينة.",
+          "NOTME+UNASSIGNED": "ستتلقى تنبيهات للمحادثات التي لم يتم حضورها والمحادثات المعينة لآخرين.",
+          "ASSIGNED+NOTME+UNASSIGNED": "ستتلقى تنبيهات لجميع المحادثات."
         },
         "ALERT_TYPE": {
           "TITLE": "تنبيه الأحداث للمحادثات",
@@ -132,7 +132,7 @@
           "CONDITION_ONE": "إرسال تنبيهات صوتية فقط إذا كانت نافذة المتصفح غير نشطة",
           "CONDITION_TWO": "إرسال تنبيهات كل 30 ثانية حتى يتم قراءة جميع المحادثات المعينة"
         },
-        "SOUND_PERMISSION_ERROR": "Autoplay is disabled in your browser. To hear alerts automatically, enable sound permission in your browser settings or interact with the page.",
+        "SOUND_PERMISSION_ERROR": "التشغيل التلقائي معطل في متصفحك. لسماع التنبيهات تلقائياً، قم بتمكين إذن الصوت في إعدادات المتصفح أو تفاعل مع الصفحة.",
         "READ_MORE": "اقرأ المزيد"
       },
       "EMAIL_NOTIFICATIONS_SECTION": {
@@ -143,26 +143,26 @@
         "CONVERSATION_MENTION": "إرسال إشعارات بالبريد الإلكتروني عندما يتم ذكرك في محادثة",
         "ASSIGNED_CONVERSATION_NEW_MESSAGE": "إرسال إشعارات البريد الإلكتروني عند إنشاء رسالة جديدة في محادثة موكلة",
         "PARTICIPATING_CONVERSATION_NEW_MESSAGE": "إرسال إشعارات التنية عند إنشاء رسالة جديدة في محادثة موكلة",
-        "SLA_MISSED_FIRST_RESPONSE": "Send email notifications when a conversation misses first response SLA",
-        "SLA_MISSED_NEXT_RESPONSE": "Send email notifications when a conversation misses next response SLA",
-        "SLA_MISSED_RESOLUTION": "Send email notifications when a conversation misses resolution SLA"
+        "SLA_MISSED_FIRST_RESPONSE": "إرسال إشعارات بالبريد الإلكتروني عند فوات أول استجابة SLA للمحادثة",
+        "SLA_MISSED_NEXT_RESPONSE": "إرسال إشعارات بالبريد الإلكتروني عند فوات الاستجابة التالية SLA للمحادثة",
+        "SLA_MISSED_RESOLUTION": "إرسال إشعارات بالبريد الإلكتروني عند فوات SLA الحل للمحادثة"
       },
       "NOTIFICATIONS": {
-        "TITLE": "Notification preferences",
-        "TYPE_TITLE": "Notification type",
+        "TITLE": "تفضيلات الإشعارات",
+        "TYPE_TITLE": "نوع الإشعار",
         "EMAIL": "البريد الإلكتروني",
         "PUSH": "الإشعارات الفورية",
         "TYPES": {
-          "CONVERSATION_CREATED": "A new conversation is created",
-          "CONVERSATION_ASSIGNED": "A conversation is assigned to you",
-          "CONVERSATION_MENTION": "You are mentioned in a conversation",
-          "ASSIGNED_CONVERSATION_NEW_MESSAGE": "A new message is created in an assigned conversation",
-          "PARTICIPATING_CONVERSATION_NEW_MESSAGE": "A new message is created in a participating conversation",
-          "SLA_MISSED_FIRST_RESPONSE": "A conversation misses first response SLA",
-          "SLA_MISSED_NEXT_RESPONSE": "A conversation misses next response SLA",
-          "SLA_MISSED_RESOLUTION": "A conversation misses resolution SLA"
+          "CONVERSATION_CREATED": "تم إنشاء محادثة جديدة",
+          "CONVERSATION_ASSIGNED": "تم تعيين محادثة لك",
+          "CONVERSATION_MENTION": "تم ذكرك في محادثة",
+          "ASSIGNED_CONVERSATION_NEW_MESSAGE": "تم إنشاء رسالة جديدة في محادثة معينة",
+          "PARTICIPATING_CONVERSATION_NEW_MESSAGE": "تم إنشاء رسالة جديدة في محادثة تشارك فيها",
+          "SLA_MISSED_FIRST_RESPONSE": "فاتت المحادثة أول استجابة SLA",
+          "SLA_MISSED_NEXT_RESPONSE": "فاتت المحادثة الاستجابة التالية SLA",
+          "SLA_MISSED_RESOLUTION": "فاتت المحادثة SLA الحل"
         },
-        "BROWSER_PERMISSION": "Enable push notifications for your browser so you’re able to receive them"
+        "BROWSER_PERMISSION": "قم بتمكين إشعارات الدفع لمتصفحك حتى تتمكن من استلامها"
       },
       "API": {
         "UPDATE_SUCCESS": "يتم تحديث إعدادات الإشعارات بنجاح",
@@ -178,9 +178,9 @@
         "PARTICIPATING_CONVERSATION_NEW_MESSAGE": "إرسال إشعارات التنية عند إنشاء رسالة جديدة في محادثة موكلة",
         "HAS_ENABLED_PUSH": "لقد قمت بتمكين الإشعارات لهذا المتصفح.",
         "REQUEST_PUSH": "تفعيل إشعارات المتصفح",
-        "SLA_MISSED_FIRST_RESPONSE": "Send push notifications when a conversation misses first response SLA",
-        "SLA_MISSED_NEXT_RESPONSE": "Send push notifications when a conversation misses next response SLA",
-        "SLA_MISSED_RESOLUTION": "Send push notifications when a conversation misses resolution SLA"
+        "SLA_MISSED_FIRST_RESPONSE": "إرسال إشعارات الدفع عند فوات أول استجابة SLA للمحادثة",
+        "SLA_MISSED_NEXT_RESPONSE": "إرسال إشعارات الدفع عند فوات الاستجابة التالية SLA للمحادثة",
+        "SLA_MISSED_RESOLUTION": "إرسال إشعارات الدفع عند فوات SLA الحل للمحادثة"
       },
       "PROFILE_IMAGE": {
         "LABEL": "صورة الملف الشخصي"
@@ -204,7 +204,7 @@
         },
         "SET_AVAILABILITY_SUCCESS": "تم تعيين التوافر بنجاح",
         "SET_AVAILABILITY_ERROR": "تعذر تعيين التوافر، الرجاء المحاولة مرة أخرى",
-        "IMPERSONATING_ERROR": "Cannot change availability while impersonating a user"
+        "IMPERSONATING_ERROR": "لا يمكن تغيير حالة التوفر أثناء انتحال هوية مستخدم"
       },
       "EMAIL": {
         "LABEL": "عنوان البريد الإلكتروني الخاص بك",
@@ -230,18 +230,18 @@
   },
   "SIDEBAR_ITEMS": {
     "CHANGE_AVAILABILITY_STATUS": "يتغيرون",
-    "CHANGE_ACCOUNTS": "Switch account",
-    "SWITCH_ACCOUNT": "Switch account",
-    "CONTACT_SUPPORT": "Contact support",
+    "CHANGE_ACCOUNTS": "تبديل الحساب",
+    "SWITCH_ACCOUNT": "تبديل الحساب",
+    "CONTACT_SUPPORT": "التواصل مع الدعم",
     "SELECTOR_SUBTITLE": "اختر حساباً من القائمة التالية",
-    "PROFILE_SETTINGS": "Profile settings",
-    "YEAR_IN_REVIEW": "Year in Review",
-    "KEYBOARD_SHORTCUTS": "Keyboard shortcuts",
-    "APPEARANCE": "Change appearance",
-    "SUPER_ADMIN_CONSOLE": "SuperAdmin console",
-    "DOCS": "Read documentation",
-    "CHANGELOG": "Changelog",
-    "LOGOUT": "Log out"
+    "PROFILE_SETTINGS": "إعدادات الملف الشخصي",
+    "YEAR_IN_REVIEW": "ملخص السنة",
+    "KEYBOARD_SHORTCUTS": "اختصارات لوحة المفاتيح",
+    "APPEARANCE": "تغيير المظهر",
+    "SUPER_ADMIN_CONSOLE": "لوحة تحكم المشرف العام",
+    "DOCS": "قراءة التوثيق",
+    "CHANGELOG": "سجل التغييرات",
+    "LOGOUT": "تسجيل الخروج"
   },
   "APP_GLOBAL": {
     "TRIAL_MESSAGE": "أيام متبقية من الفترة التجريبية.",
@@ -255,10 +255,10 @@
       "MESSAGE": "تم تعليق حسابك. يرجى الاتصال بفريق الدعم للمزيد من المعلومات."
     },
     "NO_ACCOUNTS": {
-      "TITLE": "No account found",
-      "MESSAGE_CLOUD": "You are not part of any accounts right now. If you think this is a mistake, please reach out to our support team.",
-      "MESSAGE_SELF_HOSTED": "You are not part of any accounts right now. Please reach out to your administrator.",
-      "LOGOUT": "Log out"
+      "TITLE": "لم يتم العثور على حساب",
+      "MESSAGE_CLOUD": "أنت لست جزءاً من أي حسابات حالياً. إذا كنت تعتقد أن هذا خطأ، يرجى التواصل مع فريق الدعم.",
+      "MESSAGE_SELF_HOSTED": "أنت لست جزءاً من أي حسابات حالياً. يرجى التواصل مع المسؤول الخاص بك.",
+      "LOGOUT": "تسجيل الخروج"
     }
   },
   "COMPONENTS": {
@@ -284,8 +284,8 @@
       "SUBMIT": "إرسال"
     },
     "MEDIA": {
-      "IMAGE_UNAVAILABLE": "This image is no longer available.",
-      "LOADING_FAILED": "Loading failed"
+      "IMAGE_UNAVAILABLE": "هذه الصورة لم تعد متاحة.",
+      "LOADING_FAILED": "فشل التحميل"
     }
   },
   "CONFIRM_EMAIL": "جار التحقق...",
@@ -295,12 +295,12 @@
     }
   },
   "SIDEBAR": {
-    "NO_ITEMS": "No items",
+    "NO_ITEMS": "لا توجد عناصر",
     "CURRENTLY_VIEWING_ACCOUNT": "مشاهدة حاليا:",
     "SWITCH": "تبديل",
-    "INBOX_VIEW": "Inbox View",
+    "INBOX_VIEW": "عرض صندوق الوارد",
     "CONVERSATIONS": "المحادثات",
-    "INBOX": "My Inbox",
+    "INBOX": "صندوق الوارد الخاص بي",
     "ALL_CONVERSATIONS": "كل المحادثات",
     "MENTIONED_CONVERSATIONS": "الإشارات",
     "PARTICIPATING_CONVERSATIONS": "شارك",
@@ -312,12 +312,12 @@
     "COMPANIES": "الشركات",
     "ALL_COMPANIES": "كل الحملات",
     "CAPTAIN": "قائد",
-    "CAPTAIN_ASSISTANTS": "Assistants",
-    "CAPTAIN_DOCUMENTS": "Documents",
-    "CAPTAIN_RESPONSES": "FAQs",
-    "CAPTAIN_TOOLS": "Tools",
-    "CAPTAIN_SCENARIOS": "Scenarios",
-    "CAPTAIN_PLAYGROUND": "Playground",
+    "CAPTAIN_ASSISTANTS": "المساعدون",
+    "CAPTAIN_DOCUMENTS": "المستندات",
+    "CAPTAIN_RESPONSES": "الأسئلة الشائعة",
+    "CAPTAIN_TOOLS": "الأدوات",
+    "CAPTAIN_SCENARIOS": "السيناريوهات",
+    "CAPTAIN_PLAYGROUND": "مساحة اللعب",
     "CAPTAIN_INBOXES": "قنوات التواصل",
     "CAPTAIN_SETTINGS": "الإعدادات",
     "HOME": "الرئيسية",
@@ -358,17 +358,17 @@
     "REPORTS_LABEL": "الوسوم",
     "REPORTS_INBOX": "صندوق الوارد",
     "REPORTS_TEAM": "الفريق",
-    "AGENT_ASSIGNMENT": "Agent Assignment",
+    "AGENT_ASSIGNMENT": "تعيين الوكيل",
     "SET_AVAILABILITY_TITLE": "تعيين نفسك كـ",
     "SET_YOUR_AVAILABILITY": "قم بتعيين توافرك",
     "SLA": "SLA",
-    "CUSTOM_ROLES": "Custom Roles",
+    "CUSTOM_ROLES": "الأدوار المخصصة",
     "BETA": "تجريبي",
     "REPORTS_OVERVIEW": "نظرة عامة",
     "REAUTHORIZE": "انتهت صلاحية اتصال صندوق الوارد الخاص بك، يرجى إعادة الاتصال\n لمواصلة تلقي وإرسال الرسائل",
     "HELP_CENTER": {
       "TITLE": "مركز المساعدة",
-      "ARTICLES": "Articles",
+      "ARTICLES": "المقالات",
       "CATEGORIES": "الفئات",
       "LOCALES": "اللغات",
       "SETTINGS": "الإعدادات"
@@ -377,71 +377,71 @@
     "SET_AUTO_OFFLINE": {
       "TEXT": "وضع علامة غير متصل تلقائيا",
       "INFO_TEXT": "السماح للنظام بوضع علامة غير متصل تلقائياً عند عدم استخدام التطبيق أو لوحة التحكم.",
-      "INFO_SHORT": "Automatically mark offline when you aren't using the app."
+      "INFO_SHORT": "تحديد حالة غير متصل تلقائياً عند عدم استخدام التطبيق."
     },
     "DOCS": "قراءة المستندات",
-    "SECURITY": "Security",
+    "SECURITY": "الأمان",
     "CAPTAIN_AI": "قائد",
-    "CONVERSATION_WORKFLOW": "Conversation Workflow"
+    "CONVERSATION_WORKFLOW": "سير عمل المحادثة"
   },
   "CAPTAIN_SETTINGS": {
-    "TITLE": "Captain Settings",
-    "DESCRIPTION": "Configure your AI models and features for Captain. Captain follows a credit based billing, you will be charged credits for every action Captain takes based on the model selected.",
-    "LOADING": "Loading Captain configuration...",
-    "LINK_TEXT": "Learn more about Captain Credits",
-    "NOT_ENABLED": "Captain is not enabled for your account. Please upgrade your plan to access Captain features.",
+    "TITLE": "إعدادات Captain",
+    "DESCRIPTION": "تكوين نماذج الذكاء الاصطناعي والميزات لـ Captain. يتبع Captain فوترة مبنية على الرصيد، سيتم خصم رصيد لكل إجراء يتخذه Captain بناءً على النموذج المحدد.",
+    "LOADING": "جاري تحميل تكوين Captain...",
+    "LINK_TEXT": "اقرأ المزيد عن رصيد Captain",
+    "NOT_ENABLED": "Captain غير مفعل لحسابك. الرجاء ترقية باقتك للوصول إلى ميزات Captain.",
     "MODEL_CONFIG": {
-      "TITLE": "Model Configuration",
-      "DESCRIPTION": "Select AI models for different features.",
-      "SELECT_MODEL": "Select model",
-      "CREDITS_PER_MESSAGE": "{credits} credit/message",
-      "COMING_SOON": "Coming soon",
+      "TITLE": "تكوين النموذج",
+      "DESCRIPTION": "اختر نماذج الذكاء الاصطناعي لميزات مختلفة.",
+      "SELECT_MODEL": "اختر النموذج",
+      "CREDITS_PER_MESSAGE": "{credits} رصيد/رسالة",
+      "COMING_SOON": "قريباً",
       "EDITOR": {
-        "TITLE": "Editor Features",
-        "DESCRIPTION": "Powers smart compose, grammar corrections, tone adjustments, and content enhancement in your message editor."
+        "TITLE": "ميزات المحرر",
+        "DESCRIPTION": "يُشغّل الكتابة الذكية، وتصحيح القواعد، وضبط النبرة، وتحسين المحتوى في محرر رسائلك."
       },
       "ASSISTANT": {
-        "TITLE": "Assistant",
-        "DESCRIPTION": "Handles automated responses, conversation summaries, and intelligent reply suggestions for customer interactions."
+        "TITLE": "المساعد",
+        "DESCRIPTION": "يتولى الردود الآلية، وملخصات المحادثات، واقتراحات الرد الذكية للتفاعلات مع العملاء."
       },
       "COPILOT": {
-        "TITLE": "Co-pilot",
-        "DESCRIPTION": "Provides real-time contextual suggestions, knowledge base recommendations, and proactive insights during conversations."
+        "TITLE": "المساعد الذكي",
+        "DESCRIPTION": "يقدم اقتراحات سياقية في الوقت الفعلي، وتوصيات قاعدة المعرفة، ورؤى استباقية أثناء المحادثات."
       }
     },
     "FEATURES": {
       "TITLE": "الخصائص",
-      "DESCRIPTION": "Enable or disable AI-powered features.",
+      "DESCRIPTION": "تمكين أو تعطيل الميزات المدعومة بالذكاء الاصطناعي.",
       "AUDIO_TRANSCRIPTION": {
-        "TITLE": "Audio Transcription",
-        "DESCRIPTION": "Automatically convert voice messages and call recordings into searchable text transcripts."
+        "TITLE": "نسخ الصوت",
+        "DESCRIPTION": "تحويل رسائل الصوت وتسجيلات المكالمات تلقائياً إلى نصوص قابلة للبحث."
       },
       "HELP_CENTER_SEARCH": {
-        "TITLE": "Help Center Search Indexing",
-        "DESCRIPTION": "Use AI for context aware search inside your help center articles."
+        "TITLE": "فهرسة البحث في مركز المساعدة",
+        "DESCRIPTION": "استخدم الذكاء الاصطناعي للبحث المدرك بالسياق داخل مقالات مركز المساعدة."
       },
       "LABEL_SUGGESTION": {
-        "TITLE": "Label Suggestion",
-        "DESCRIPTION": "Automatically suggest relevant labels and tags for conversations based on content analysis and context.",
-        "MODEL_TITLE": "Label Suggestion Model",
-        "MODEL_DESCRIPTION": "Select the AI model to use for analyzing conversations and suggesting appropriate labels"
+        "TITLE": "اقتراح العلامات",
+        "DESCRIPTION": "اقتراح العلامات والوسوم ذات الصلة للمحادثات تلقائياً بناءً على تحليل المحتوى والسياق.",
+        "MODEL_TITLE": "نموذج اقتراح العلامات",
+        "MODEL_DESCRIPTION": "اختر نموذج الذكاء الاصطناعي لتحليل المحادثات واقتراح العلامات المناسبة"
       }
     },
     "API": {
-      "SUCCESS": "Captain settings updated successfully.",
-      "ERROR": "Failed to update Captain settings. Please try again."
+      "SUCCESS": "تم تحديث إعدادات Captain بنجاح.",
+      "ERROR": "فشل تحديث إعدادات Captain. الرجاء المحاولة مرة أخرى."
     }
   },
   "BILLING_SETTINGS": {
     "TITLE": "الفواتير",
-    "DESCRIPTION": "Manage your subscription here, upgrade your plan and get more for your team.",
+    "DESCRIPTION": "إدارة اشتراكك هنا، قم بترقية باقتك واحصل على المزيد لفريقك.",
     "CURRENT_PLAN": {
       "TITLE": "الباقة الحالية",
       "PLAN_NOTE": "أنت مشترك حاليا في باقة**{plan}** مع تراخيص **{quantity}**",
-      "SEAT_COUNT": "Number of seats",
-      "RENEWS_ON": "Renews on"
+      "SEAT_COUNT": "عدد المقاعد",
+      "RENEWS_ON": "يتجدد في"
     },
-    "VIEW_PRICING": "View Pricing",
+    "VIEW_PRICING": "عرض الأسعار",
     "MANAGE_SUBSCRIPTION": {
       "TITLE": "إدارة الاشتراك الخاص بك",
       "DESCRIPTION": "عرض فواتيرك السابقة، تحرير تفاصيل الفوترة الخاصة بك، أو إلغاء اشتراكك.",
@@ -449,11 +449,11 @@
     },
     "CAPTAIN": {
       "TITLE": "قائد",
-      "DESCRIPTION": "Manage usage and credits for Captain AI.",
-      "BUTTON_TXT": "Buy more credits",
-      "DOCUMENTS": "Documents",
-      "RESPONSES": "Responses",
-      "UPGRADE": "Captain is not available on the free plan, upgrade now to get access to assistants, copilot and more.",
+      "DESCRIPTION": "إدارة الاستخدام والرصيد لـ Captain AI.",
+      "BUTTON_TXT": "شراء المزيد من الرصيد",
+      "DOCUMENTS": "المستندات",
+      "RESPONSES": "الردود",
+      "UPGRADE": "Captain غير متاح في الباقة المجانية، قم بالترقية الآن للوصول إلى المساعدين والمساعد الذكي والمزيد.",
       "REFRESH_CREDITS": "تحديث"
     },
     "CHAT_WITH_US": {
@@ -463,133 +463,133 @@
     },
     "NO_BILLING_USER": "حساب الفوترة الخاص بك قيد الإعداد. الرجاء تحديث الصفحة وحاول مرة أخرى.",
     "TOPUP": {
-      "BUY_CREDITS": "Buy more credits",
-      "MODAL_TITLE": "Buy AI Credits",
-      "MODAL_DESCRIPTION": "Purchase additional credits for Captain AI.",
-      "CREDITS": "CREDITS",
-      "ONE_TIME": "one-time",
-      "POPULAR": "Most Popular",
+      "BUY_CREDITS": "شراء المزيد من الرصيد",
+      "MODAL_TITLE": "شراء رصيد الذكاء الاصطناعي",
+      "MODAL_DESCRIPTION": "شراء رصيد إضافي لـ Captain AI.",
+      "CREDITS": "الرصيد",
+      "ONE_TIME": "لمرة واحدة",
+      "POPULAR": "الأكثر شعبية",
       "NOTE_TITLE": "ملاحظة:",
-      "NOTE_DESCRIPTION": "Credits are added immediately and expire in 6 months. An active subscription is required to use credits. Purchased credits are consumed after your monthly plan credits.",
+      "NOTE_DESCRIPTION": "تُضاف الرصيد فوراً وتنتهي صلاحيتها بعد 6 أشهر. يتطلب اشتراك نشط لاستخدام الرصيد. يتم استهلاك الرصيد المشترى بعد رصيد باقتك الشهرية.",
       "CANCEL": "إلغاء",
-      "PURCHASE": "Purchase Credits",
-      "LOADING": "Loading options...",
-      "FETCH_ERROR": "Failed to load credit options. Please try again.",
-      "PURCHASE_ERROR": "Failed to process purchase. Please try again.",
-      "PURCHASE_SUCCESS": "Successfully added {credits} credits to your account",
+      "PURCHASE": "شراء رصيد",
+      "LOADING": "جاري تحميل الخيارات...",
+      "FETCH_ERROR": "فشل تحميل خيارات الرصيد. الرجاء المحاولة مرة أخرى.",
+      "PURCHASE_ERROR": "فشل معالجة الشراء. الرجاء المحاولة مرة أخرى.",
+      "PURCHASE_SUCCESS": "تمت إضافة {credits} رصيد إلى حسابك بنجاح",
       "CONFIRM": {
-        "TITLE": "Confirm Purchase",
-        "DESCRIPTION": "You are about to purchase {credits} credits for {amount}.",
-        "INSTANT_DEDUCTION_NOTE": "Your saved card will be charged immediately upon confirmation.",
+        "TITLE": "تأكيد الشراء",
+        "DESCRIPTION": "أنت على وشك شراء {credits} رصيد بقيمة {amount}.",
+        "INSTANT_DEDUCTION_NOTE": "سيتم خصم المبلغ من بطاقتك المحفوظة فوراً عند التأكيد.",
         "GO_BACK": "العودة للخلف",
-        "CONFIRM_PURCHASE": "Confirm Purchase"
+        "CONFIRM_PURCHASE": "تأكيد الشراء"
       }
     }
   },
   "SECURITY_SETTINGS": {
-    "TITLE": "Security",
-    "DESCRIPTION": "Manage your account security settings.",
-    "LINK_TEXT": "Learn more about SAML SSO",
-    "SAML_DISABLED_MESSAGE": "SAML SSO is currently disabled. Please contact your administrator to enable this feature.",
+    "TITLE": "الأمان",
+    "DESCRIPTION": "إدارة إعدادات أمان حسابك.",
+    "LINK_TEXT": "اقرأ المزيد عن SAML SSO",
+    "SAML_DISABLED_MESSAGE": "SAML SSO معطل حالياً. الرجاء التواصل مع مشرفك لتمكين هذه الميزة.",
     "SAML": {
       "TITLE": "SAML SSO",
-      "NOTE": "Configure SAML single sign-on for your account. Users will authenticate through your identity provider instead of using email/password.",
+      "NOTE": "تكوين تسجيل الدخول الموحد SAML لحسابك. سيقوم المستخدمون بالمصادقة عبر مزود الهوية الخاص بك بدلاً من استخدام البريد الإلكتروني/كلمة المرور.",
       "ACS_URL": {
         "LABEL": "ACS URL",
-        "TOOLTIP": "Assertion Consumer Service URL - Configure this URL in your IdP as the destination for SAML responses"
+        "TOOLTIP": "رابط خدمة استهلاك التصريح - قم بتكوين هذا الرابط في مزود الهوية الخاص بك كوجهة لاستجابات SAML"
       },
       "SSO_URL": {
         "LABEL": "SSO URL",
-        "HELP": "The URL where SAML authentication requests will be sent",
+        "HELP": "الرابط الذي سيتم إرسال طلبات مصادقة SAML إليه",
         "PLACEHOLDER": "https://your-idp.com/saml/sso"
       },
       "CERTIFICATE": {
-        "LABEL": "Signing certificate in PEM format",
-        "HELP": "The public certificate from your identity provider used to verify SAML responses",
+        "LABEL": "الشهادة الموقعة بصيغة PEM",
+        "HELP": "الشهادة العامة من مزود الهوية الخاص بك المستخدمة للتحقق من استجابات SAML",
         "PLACEHOLDER": "-----BEGIN CERTIFICATE-----\nMIIC..."
       },
       "FINGERPRINT": {
-        "LABEL": "Fingerprint",
-        "TOOLTIP": "SHA-1 fingerprint of the certificate - Use this to verify the certificate in your IdP configuration"
+        "LABEL": "بصمة الإصبع",
+        "TOOLTIP": "بصمة SHA-1 للشهادة - استخدم هذا للتحقق من الشهادة في تكوين مزود الهوية"
       },
       "COPY_SUCCESS": "تم نسخ الكود إلى الحافظة بنجاح",
       "SP_ENTITY_ID": {
         "LABEL": "SP Entity ID",
-        "HELP": "Unique identifier for this application as a service provider (auto-generated).",
-        "TOOLTIP": "Unique identifier for Chatwoot as the Service Provider - Configure this in your IdP settings"
+        "HELP": "المعرف الفريد لهذا التطبيق كمزود خدمة (يتم إنشاؤه تلقائياً).",
+        "TOOLTIP": "المعرف الفريد لـ NexaDesk كمزود خدمة - قم بتكوين هذا في إعدادات مزود الهوية"
       },
       "IDP_ENTITY_ID": {
-        "LABEL": "Identity Provider Entity ID",
-        "HELP": "Unique identifier for your identity provider (usually found in IdP configuration)",
+        "LABEL": "معرف الكيان لمزود الهوية",
+        "HELP": "المعرف الفريد لمزود الهوية الخاص بك (يوجد عادةً في تكوين مزود الهوية)",
         "PLACEHOLDER": "https://your-idp.com/saml"
       },
-      "UPDATE_BUTTON": "Update SAML Settings",
+      "UPDATE_BUTTON": "تحديث إعدادات SAML",
       "API": {
-        "SUCCESS": "SAML settings updated successfully",
-        "ERROR": "Failed to update SAML settings",
-        "ERROR_LOADING": "Failed to load SAML settings",
-        "DISABLED": "SAML settings disabled successfully"
+        "SUCCESS": "تم تحديث إعدادات SAML بنجاح",
+        "ERROR": "فشل تحديث إعدادات SAML",
+        "ERROR_LOADING": "فشل تحميل إعدادات SAML",
+        "DISABLED": "تم تعطيل إعدادات SAML بنجاح"
       },
       "VALIDATION": {
-        "REQUIRED_FIELDS": "SSO URL, Identity Provider Entity ID, and Certificate are required fields",
-        "SSO_URL_ERROR": "Please enter a valid SSO URL",
-        "CERTIFICATE_ERROR": "Certificate is required",
-        "IDP_ENTITY_ID_ERROR": "Identity Provider Entity ID is required"
+        "REQUIRED_FIELDS": "رابط SSO ومعرف الكيان لمزود الهوية والشهادة هي حقول مطلوبة",
+        "SSO_URL_ERROR": "الرجاء إدخال رابط SSO صالح",
+        "CERTIFICATE_ERROR": "الشهادة مطلوبة",
+        "IDP_ENTITY_ID_ERROR": "معرف الكيان لمزود الهوية مطلوب"
       },
       "ENTERPRISE_PAYWALL": {
-        "AVAILABLE_ON": "The SAML SSO feature is only available in the Enterprise plans.",
-        "UPGRADE_PROMPT": "Upgrade to an Enterprise plan to access SAML single sign-on and other advanced security features.",
-        "ASK_ADMIN": "Please reach out to your administrator for the upgrade."
+        "AVAILABLE_ON": "ميزة SAML SSO متاحة فقط في باقات المؤسسات.",
+        "UPGRADE_PROMPT": "قم بالترقية إلى باقة المؤسسات للوصول إلى تسجيل الدخول الموحد SAML وميزات الأمان المتقدمة الأخرى.",
+        "ASK_ADMIN": "يرجى التواصل مع مشرفك للترقية."
       },
       "PAYWALL": {
-        "TITLE": "Upgrade to enable SAML SSO",
-        "AVAILABLE_ON": "The SAML SSO feature is only available in the Enterprise plans.",
-        "UPGRADE_PROMPT": "Upgrade your plan to get access to SAML single sign-on and other advanced features.",
-        "UPGRADE_NOW": "Upgrade now",
-        "CANCEL_ANYTIME": "You can change or cancel your plan anytime"
+        "TITLE": "قم بالترقية لتمكين SAML SSO",
+        "AVAILABLE_ON": "ميزة SAML SSO متاحة فقط في باقات المؤسسات.",
+        "UPGRADE_PROMPT": "قم بترقية باقتك للوصول إلى تسجيل الدخول الموحد SAML والميزات المتقدمة الأخرى.",
+        "UPGRADE_NOW": "قم بالترقية الآن",
+        "CANCEL_ANYTIME": "يمكنك تغيير أو إلغاء باقتك في أي وقت"
       },
       "ATTRIBUTE_MAPPING": {
-        "TITLE": "SAML Attribute Setup",
-        "DESCRIPTION": "The following attribute mappings must be configured in your identity provider"
+        "TITLE": "إعداد سمات SAML",
+        "DESCRIPTION": "يجب تكوين تعيينات السمات التالية في مزود الهوية الخاص بك"
       },
       "INFO_SECTION": {
-        "TITLE": "Service Provider Information",
-        "TOOLTIP": "Copy these values and configure them in your Identity Provider to establish the SAML connection"
+        "TITLE": "معلومات مزود الخدمة",
+        "TOOLTIP": "انسخ هذه القيم وقم بتكوينها في مزود الهوية لإنشاء اتصال SAML"
       }
     }
   },
   "CONVERSATION_WORKFLOW": {
     "INDEX": {
       "HEADER": {
-        "TITLE": "Conversation Workflows",
-        "DESCRIPTION": "Configure rules and required fields for conversation resolution."
+        "TITLE": "سير عمل المحادثة",
+        "DESCRIPTION": "تكوين القواعد والمfields المطلوبة لحل المحادثة."
       }
     },
     "REQUIRED_ATTRIBUTES": {
-      "TITLE": "Attributes required on resolution",
-      "DESCRIPTION": "When resolving a conversation, agents will be prompted to fill these attributes if they haven't yet.",
-      "NO_ATTRIBUTES": "No attributes added yet",
+      "TITLE": "السمات المطلوبة عند الحل",
+      "DESCRIPTION": "عند حل محادثة،سيتم طلب من الوكيل ملء هذه السمات إذا لم يتم ذلك بعد.",
+      "NO_ATTRIBUTES": "لم تتم إضافة أي سمات بعد",
       "ADD": {
-        "TITLE": "Add Attributes",
+        "TITLE": "إضافة سمات",
         "SEARCH_PLACEHOLDER": "البحث عن صفات"
       },
       "SAVE": {
-        "SUCCESS": "Required attributes updated",
-        "ERROR": "Could not update required attributes, please try again"
+        "SUCCESS": "تم تحديث السمات المطلوبة",
+        "ERROR": "تعذر تحديث السمات المطلوبة، الرجاء المحاولة مرة أخرى"
       },
       "MODAL": {
         "TITLE": "حل المحادثة",
-        "DESCRIPTION": "Please fill in the following custom attributes before resolving this conversation",
+        "DESCRIPTION": "الرجاء ملء السمات المخصصة التالية قبل حل هذه المحادثة",
         "ACTIONS": {
           "RESOLVE": "حل المحادثة",
           "CANCEL": "إلغاء"
         },
         "PLACEHOLDERS": {
-          "TEXT": "Write a note...",
-          "NUMBER": "Enter a number",
-          "LINK": "Add a link",
-          "DATE": "Pick a date",
-          "LIST": "Select an option"
+          "TEXT": "اكتب ملاحظة...",
+          "NUMBER": "أدخل رقماً",
+          "LINK": "أضف رابط",
+          "DATE": "اختر تاريخاً",
+          "LIST": "اختر خياراً"
         },
         "CHECKBOX": {
           "YES": "نعم",
@@ -597,16 +597,16 @@
         }
       },
       "PAYWALL": {
-        "TITLE": "Upgrade to use required attributes",
-        "AVAILABLE_ON": "The required conversation attributes feature is available on the Business and Enterprise plans.",
-        "UPGRADE_PROMPT": "Upgrade your plan to prompt agents to fill required attributes before conversation resolution.",
-        "UPGRADE_NOW": "Upgrade now",
-        "CANCEL_ANYTIME": "You can change or cancel your plan anytime"
+        "TITLE": "قم بالترقية لاستخدام السمات المطلوبة",
+        "AVAILABLE_ON": "ميزة السمات المطلوبة للمحادثات متاحة في باقات الأعمال والمؤسسات.",
+        "UPGRADE_PROMPT": "قم بترقية باقتك للطلب من الوكيل ملء السمات المطلوبة قبل حل المحادثة.",
+        "UPGRADE_NOW": "قم بالترقية الآن",
+        "CANCEL_ANYTIME": "يمكنك تغيير أو إلغاء باقتك في أي وقت"
       },
       "ENTERPRISE_PAYWALL": {
-        "AVAILABLE_ON": "The required conversation attributes feature is available on the paid plans.",
-        "UPGRADE_PROMPT": "Upgrade to a paid plan to enforce required attributes before conversation resolution.",
-        "ASK_ADMIN": "Please reach out to your administrator for the upgrade."
+        "AVAILABLE_ON": "ميزة السمات المطلوبة للمحادثات متاحة في الباقات المدفوعة.",
+        "UPGRADE_PROMPT": "قم بالترقية إلى باقة مدفوعة لفرض السمات المطلوبة قبل حل المحادثة.",
+        "ASK_ADMIN": "يرجى التواصل مع مشرفك للترقية."
       }
     }
   },
@@ -650,91 +650,91 @@
   "ASSIGNMENT_POLICY": {
     "INDEX": {
       "HEADER": {
-        "TITLE": "Agent assignment",
-        "DESCRIPTION": "Define policies to effectively manage workload and route conversations based on the needs of inboxes and agents. Learn more here"
+        "TITLE": "تعيين الوكيل",
+        "DESCRIPTION": "تحديد السياسات لإدارة الحمل بشكل فعال وتوجيه المحادثات بناءً على احتياجات صناديق الوارد والوكلاء. اقرأ المزيد هنا"
       },
       "ASSIGNMENT_POLICY": {
-        "TITLE": "Assignment policy",
-        "DESCRIPTION": "Manage how conversations get assigned in inboxes.",
+        "TITLE": "سياسة التعيين",
+        "DESCRIPTION": "إدارة كيفية تعيين المحادثات في صناديق الوارد.",
         "FEATURES": [
-          "Assign by conversations evenly or by available capacity",
-          "Add fair distribution rules to avoid overloading any agent",
-          "Add inboxes to a policy - one policy per inbox"
+          "تعيين المحادثات بالتساوي أو حسب القدرة المتاحة",
+          "إضافة قواعد توزيع عادلة لتجنب تحميل أي وكيل بشكل مفرط",
+          "إضافة صناديق الوارد إلى سياسة - سياسة واحدة لكل صندوق وارد"
         ]
       },
       "AGENT_CAPACITY_POLICY": {
-        "TITLE": "Agent capacity policy",
-        "DESCRIPTION": "Manage workload for agents.",
+        "TITLE": "سياسة طاقة الوكيل",
+        "DESCRIPTION": "إدارة حمل العمل للوكلاء.",
         "FEATURES": [
-          "Define maximum conversations per inbox",
-          "Create exceptions based on labels and time",
-          "Add agents to a policy - one policy per agent"
+          "تحديد الحد الأقصى للمحادثات لكل صندوق وارد",
+          "إنشاء استثناءات بناءً على العلامات والوقت",
+          "إضافة وكلاء إلى سياسة - سياسة واحدة لكل وكيل"
         ]
       }
     },
     "AGENT_ASSIGNMENT_POLICY": {
       "INDEX": {
         "HEADER": {
-          "TITLE": "Assignment policy",
-          "CREATE_POLICY": "New policy"
+          "TITLE": "سياسة التعيين",
+          "CREATE_POLICY": "سياسة جديدة"
         },
         "CARD": {
-          "ORDER": "Order",
+          "ORDER": "الترتيب",
           "PRIORITY": "الأولوية",
           "ACTIVE": "مفعل",
-          "INACTIVE": "Inactive",
-          "POPOVER": "Added inboxes",
+          "INACTIVE": "غير مفعل",
+          "POPOVER": "صناديق الوارد المضافة",
           "EDIT": "تعديل"
         },
-        "NO_RECORDS_FOUND": "No assignment policies found"
+        "NO_RECORDS_FOUND": "لم يتم العثور على سياسات تعيين"
       },
       "CREATE": {
         "HEADER": {
-          "TITLE": "Create assignment policy"
+          "TITLE": "إنشاء سياسة تعيين"
         },
-        "CREATE_BUTTON": "Create policy",
+        "CREATE_BUTTON": "إنشاء سياسة",
         "API": {
-          "SUCCESS_MESSAGE": "Assignment policy created successfully",
-          "ERROR_MESSAGE": "Failed to create assignment policy",
-          "INBOX_LINKED": "Inbox has been linked to the policy"
+          "SUCCESS_MESSAGE": "تم إنشاء سياسة التعيين بنجاح",
+          "ERROR_MESSAGE": "فشل إنشاء سياسة التعيين",
+          "INBOX_LINKED": "تم ربط صندوق الوارد بالسياسة"
         }
       },
       "EDIT": {
         "HEADER": {
-          "TITLE": "Edit assignment policy"
+          "TITLE": "تعديل سياسة التعيين"
         },
-        "EDIT_BUTTON": "Update policy",
+        "EDIT_BUTTON": "تحديث السياسة",
         "CONFIRM_ADD_INBOX_DIALOG": {
-          "TITLE": "Add inbox",
-          "DESCRIPTION": "{inboxName} inbox is already linked to another policy. Are you sure you want to link it to this policy? It will be unlinked from the other policy.",
-          "CONFIRM_BUTTON_LABEL": "Continue",
+          "TITLE": "إضافة صندوق وارد",
+          "DESCRIPTION": "صندوق الوارد {inboxName} مرتبط بالفعل بسياسة أخرى. هل أنت متأكد من ربطه بهذه السياسة؟ سيتم فصله عن السياسة الأخرى.",
+          "CONFIRM_BUTTON_LABEL": "متابعة",
           "CANCEL_BUTTON_LABEL": "إلغاء"
         },
         "INBOX_LINK_PROMPT": {
-          "TITLE": "Link inbox to policy",
-          "DESCRIPTION": "Would you like to link this inbox to the assignment policy?",
-          "LINK_BUTTON": "Link inbox",
-          "CANCEL_BUTTON": "Skip"
+          "TITLE": "ربط صندوق الوارد بالسياسة",
+          "DESCRIPTION": "هل تريد ربط صندوق الوارد هذا بسياسة التعيين؟",
+          "LINK_BUTTON": "ربط صندوق الوارد",
+          "CANCEL_BUTTON": "تخطي"
         },
         "API": {
-          "SUCCESS_MESSAGE": "Assignment policy updated successfully",
-          "ERROR_MESSAGE": "Failed to update assignment policy"
+          "SUCCESS_MESSAGE": "تم تحديث سياسة التعيين بنجاح",
+          "ERROR_MESSAGE": "فشل تحديث سياسة التعيين"
         },
         "INBOX_API": {
           "ADD": {
-            "SUCCESS_MESSAGE": "Inbox added to policy successfully",
-            "ERROR_MESSAGE": "Failed to add inbox to policy"
+            "SUCCESS_MESSAGE": "تمت إضافة صندوق الوارد إلى السياسة بنجاح",
+            "ERROR_MESSAGE": "فشل إضافة صندوق الوارد إلى السياسة"
           },
           "REMOVE": {
-            "SUCCESS_MESSAGE": "Inbox removed from policy successfully",
-            "ERROR_MESSAGE": "Failed to remove inbox from policy"
+            "SUCCESS_MESSAGE": "تمت إزالة صندوق الوارد من السياسة بنجاح",
+            "ERROR_MESSAGE": "فشل إزالة صندوق الوارد من السياسة"
           }
         }
       },
       "FORM": {
         "NAME": {
-          "LABEL": "Policy name:",
-          "PLACEHOLDER": "Enter policy name"
+          "LABEL": "اسم السياسة:",
+          "PLACEHOLDER": "أدخل اسم السياسة"
         },
         "DESCRIPTION": {
           "LABEL": "الوصف:",
@@ -743,179 +743,179 @@
         "STATUS": {
           "LABEL": "الحالة:",
           "PLACEHOLDER": "اختر الحالة",
-          "ACTIVE": "Policy is active",
-          "INACTIVE": "Policy is inactive"
+          "ACTIVE": "السياسة مفعلة",
+          "INACTIVE": "السياسة غير مفعلة"
         },
         "ASSIGNMENT_ORDER": {
-          "LABEL": "Assignment order",
+          "LABEL": "ترتيب التعيين",
           "ROUND_ROBIN": {
-            "LABEL": "Round robin",
-            "DESCRIPTION": "Assign conversations evenly among agents."
+            "LABEL": "التوزيع بالتناوب",
+            "DESCRIPTION": "تعيين المحادثات بالتساوي بين الوكلاء."
           },
           "BALANCED": {
-            "LABEL": "Balanced",
-            "DESCRIPTION": "Assign conversations based on available capacity.",
-            "PREMIUM_MESSAGE": "Upgrade to access balanced assignment and agent capacity management.",
-            "PREMIUM_BADGE": "Premium"
+            "LABEL": "متوازن",
+            "DESCRIPTION": "تعيين المحادثات بناءً على القدرة المتاحة.",
+            "PREMIUM_MESSAGE": "قم بالترقية للوصول إلى التعيين المتوازن وإدارة طاقة الوكيل.",
+            "PREMIUM_BADGE": "مميز"
           }
         },
         "ASSIGNMENT_PRIORITY": {
-          "LABEL": "Assignment priority",
+          "LABEL": "أولوية التعيين",
           "EARLIEST_CREATED": {
-            "LABEL": "Earliest created",
-            "DESCRIPTION": "The conversation that was created first gets assigned first."
+            "LABEL": "الأقدم إنشاءً",
+            "DESCRIPTION": "المحادثة التي تم إنشاؤها أولاً يتم تعيينها أولاً."
           },
           "LONGEST_WAITING": {
-            "LABEL": "Longest waiting",
-            "DESCRIPTION": "The conversation waiting the longest gets assigned first."
+            "LABEL": "الأطول انتظاراً",
+            "DESCRIPTION": "المحادثة التي تنتظر لأطول فترة يتم تعيينها أولاً."
           }
         },
         "FAIR_DISTRIBUTION": {
-          "LABEL": "Fair distribution policy",
-          "DESCRIPTION": "Set the maximum number of conversations that can be assigned per agent within a time window to avoid overloading any one agent. This required field defaults to 100 conversations per hour.",
-          "INPUT_MAX": "Assign max",
-          "DURATION": "Conversations per agent in every"
+          "LABEL": "سياسة التوزيع العادل",
+          "DESCRIPTION": "تحديد الحد الأقصى لعدد المحادثات التي يمكن تعيينها لكل وكيل خلال فترة زمنية لتجنب تحميل أي وكيل بشكل مفرط. يبلغ القيمة الافتراضية لهذا الحقل المطلوب 100 محادثة في الساعة.",
+          "INPUT_MAX": "الحد الأقصى للتعيين",
+          "DURATION": "المحادثات لكل وكيل في كل"
         },
         "INBOXES": {
-          "LABEL": "Added inboxes",
-          "DESCRIPTION": "Add inboxes for which this policy will be applicable.",
-          "ADD_BUTTON": "Add inbox",
+          "LABEL": "صناديق الوارد المضافة",
+          "DESCRIPTION": "أضف صناديق الوارد التي سيتم تطبيق هذه السياسة عليها.",
+          "ADD_BUTTON": "إضافة صندوق وارد",
           "DROPDOWN": {
-            "SEARCH_PLACEHOLDER": "Search and select inboxes to add",
+            "SEARCH_PLACEHOLDER": "ابحث واختر صناديق الوارد للإضافة",
             "ADD_BUTTON": "إضافة"
           },
-          "EMPTY_STATE": "No inboxes added to this policy, add an inbox to get started",
+          "EMPTY_STATE": "لم تتم إضافة أي صناديق وارد إلى هذه السياسة، أضف صندوق وارد للبدء",
           "API": {
-            "SUCCESS_MESSAGE": "Inbox successfully added to policy",
-            "ERROR_MESSAGE": "Failed to add inbox to policy"
+            "SUCCESS_MESSAGE": "تمت إضافة صندوق الوارد إلى السياسة بنجاح",
+            "ERROR_MESSAGE": "فشل إضافة صندوق الوارد إلى السياسة"
           }
         }
       },
       "DELETE_POLICY": {
-        "SUCCESS_MESSAGE": "Assignment policy deleted successfully",
-        "ERROR_MESSAGE": "Failed to delete assignment policy"
+        "SUCCESS_MESSAGE": "تم حذف سياسة التعيين بنجاح",
+        "ERROR_MESSAGE": "فشل حذف سياسة التعيين"
       }
     },
     "AGENT_CAPACITY_POLICY": {
       "INDEX": {
         "HEADER": {
-          "TITLE": "Agent capacity",
-          "CREATE_POLICY": "New policy"
+          "TITLE": "طاقة الوكيل",
+          "CREATE_POLICY": "سياسة جديدة"
         },
         "CARD": {
-          "POPOVER": "Added agents",
+          "POPOVER": "الوكلاء المضافون",
           "EDIT": "تعديل"
         },
-        "NO_RECORDS_FOUND": "No agent capacity policies found"
+        "NO_RECORDS_FOUND": "لم يتم العثور على سياسات طاقة الوكيل"
       },
       "CREATE": {
         "HEADER": {
-          "TITLE": "Create agent capacity policy"
+          "TITLE": "إنشاء سياسة طاقة الوكيل"
         },
-        "CREATE_BUTTON": "Create policy",
+        "CREATE_BUTTON": "إنشاء سياسة",
         "API": {
-          "SUCCESS_MESSAGE": "Agent capacity policy created successfully",
-          "ERROR_MESSAGE": "Failed to create agent capacity policy"
+          "SUCCESS_MESSAGE": "تم إنشاء سياسة طاقة الوكيل بنجاح",
+          "ERROR_MESSAGE": "فشل إنشاء سياسة طاقة الوكيل"
         }
       },
       "EDIT": {
         "HEADER": {
-          "TITLE": "Edit agent capacity policy"
+          "TITLE": "تعديل سياسة طاقة الوكيل"
         },
-        "EDIT_BUTTON": "Update policy",
+        "EDIT_BUTTON": "تحديث السياسة",
         "CONFIRM_ADD_AGENT_DIALOG": {
-          "TITLE": "Add agent",
-          "DESCRIPTION": "{agentName} is already linked to another policy. Are you sure you want to link it to this policy? It will be unlinked from the other policy.",
-          "CONFIRM_BUTTON_LABEL": "Continue",
+          "TITLE": "إضافة وكيل",
+          "DESCRIPTION": "{agentName} مرتبط بالفعل بسياسة أخرى. هل أنت متأكد من ربطه بهذه السياسة؟ سيتم فصله عن السياسة الأخرى.",
+          "CONFIRM_BUTTON_LABEL": "متابعة",
           "CANCEL_BUTTON_LABEL": "إلغاء"
         },
         "API": {
-          "SUCCESS_MESSAGE": "Agent capacity policy updated successfully",
-          "ERROR_MESSAGE": "Failed to update agent capacity policy"
+          "SUCCESS_MESSAGE": "تم تحديث سياسة طاقة الوكيل بنجاح",
+          "ERROR_MESSAGE": "فشل تحديث سياسة طاقة الوكيل"
         },
         "AGENT_API": {
           "ADD": {
-            "SUCCESS_MESSAGE": "Agent added to policy successfully",
-            "ERROR_MESSAGE": "Failed to add agent to policy"
+            "SUCCESS_MESSAGE": "تمت إضافة الوكيل إلى السياسة بنجاح",
+            "ERROR_MESSAGE": "فشل إضافة الوكيل إلى السياسة"
           },
           "REMOVE": {
-            "SUCCESS_MESSAGE": "Agent removed from policy successfully",
-            "ERROR_MESSAGE": "Failed to remove agent from policy"
+            "SUCCESS_MESSAGE": "تمت إزالة الوكيل من السياسة بنجاح",
+            "ERROR_MESSAGE": "فشل إزالة الوكيل من السياسة"
           }
         },
         "INBOX_LIMIT_API": {
           "ADD": {
-            "SUCCESS_MESSAGE": "Inbox limit added successfully",
-            "ERROR_MESSAGE": "Failed to add inbox limit"
+            "SUCCESS_MESSAGE": "تمت إضافة حد صندوق الوارد بنجاح",
+            "ERROR_MESSAGE": "فشل إضافة حد صندوق الوارد"
           },
           "UPDATE": {
-            "SUCCESS_MESSAGE": "Inbox limit updated successfully",
-            "ERROR_MESSAGE": "Failed to update inbox limit"
+            "SUCCESS_MESSAGE": "تم تحديث حد صندوق الوارد بنجاح",
+            "ERROR_MESSAGE": "فشل تحديث حد صندوق الوارد"
           },
           "DELETE": {
-            "SUCCESS_MESSAGE": "Inbox limit deleted successfully",
-            "ERROR_MESSAGE": "Failed to delete inbox limit"
+            "SUCCESS_MESSAGE": "تم حذف حد صندوق الوارد بنجاح",
+            "ERROR_MESSAGE": "فشل حذف حد صندوق الوارد"
           }
         }
       },
       "FORM": {
         "NAME": {
-          "LABEL": "Policy name:",
-          "PLACEHOLDER": "Enter policy name"
+          "LABEL": "اسم السياسة:",
+          "PLACEHOLDER": "أدخل اسم السياسة"
         },
         "DESCRIPTION": {
           "LABEL": "الوصف:",
           "PLACEHOLDER": "أدخل الوصف"
         },
         "INBOX_CAPACITY_LIMIT": {
-          "LABEL": "Inbox capacity limits",
-          "ADD_BUTTON": "Add inbox",
+          "LABEL": "حدود طاقة صندوق الوارد",
+          "ADD_BUTTON": "إضافة صندوق وارد",
           "FIELD": {
-            "SELECT_INBOX": "Select inbox",
-            "MAX_CONVERSATIONS": "Max conversations",
-            "SET_LIMIT": "Set limit"
+            "SELECT_INBOX": "اختر صندوق الوارد",
+            "MAX_CONVERSATIONS": "الحد الأقصى للمحادثات",
+            "SET_LIMIT": "تعيين الحد"
           },
-          "EMPTY_STATE": "No inbox limit set"
+          "EMPTY_STATE": "لم يتم تعيين حد لصندوق الوارد"
         },
         "EXCLUSION_RULES": {
-          "LABEL": "Exclusion rules",
-          "DESCRIPTION": "Conversations that satisfy the following conditions would not count towards agent capacity",
+          "LABEL": "قواعد الاستبعاد",
+          "DESCRIPTION": "المحادثات التي تفي بالشروط التالية لن تُحسب ضمن طاقة الوكيل",
           "TAGS": {
-            "LABEL": "Exclude conversations tagged with specific labels",
-            "ADD_TAG": "add tag",
+            "LABEL": "استبعاد المحادثات المُعلمة بعلامات محددة",
+            "ADD_TAG": "إضافة علامة",
             "DROPDOWN": {
-              "SEARCH_PLACEHOLDER": "Search and select tags to add"
+              "SEARCH_PLACEHOLDER": "ابحث واختر العلامات للإضافة"
             },
-            "EMPTY_STATE": "No tags added to this policy."
+            "EMPTY_STATE": "لم تتم إضافة أي علامات إلى هذه السياسة."
           },
           "DURATION": {
-            "LABEL": "Exclude conversations older than a specified duration",
-            "PLACEHOLDER": "Set time"
+            "LABEL": "استبعاد المحادثات الأقدم من مدة محددة",
+            "PLACEHOLDER": "تعيين الوقت"
           }
         },
         "USERS": {
-          "LABEL": "Assigned agents",
-          "DESCRIPTION": "Add agents for which this policy will be applicable.",
-          "ADD_BUTTON": "Add agent",
+          "LABEL": "الوكلاء المعينون",
+          "DESCRIPTION": "أضف الوكلاء الذين سيتم تطبيق هذه السياسة عليهم.",
+          "ADD_BUTTON": "إضافة وكيل",
           "DROPDOWN": {
-            "SEARCH_PLACEHOLDER": "Search and select agents to add",
+            "SEARCH_PLACEHOLDER": "ابحث واختر الوكلاء للإضافة",
             "ADD_BUTTON": "إضافة"
           },
-          "EMPTY_STATE": "No agents added",
+          "EMPTY_STATE": "لم تتم إضافة أي وكلاء",
           "API": {
-            "SUCCESS_MESSAGE": "Agent successfully added to policy",
-            "ERROR_MESSAGE": "Failed to add agent to policy"
+            "SUCCESS_MESSAGE": "تمت إضافة الوكيل إلى السياسة بنجاح",
+            "ERROR_MESSAGE": "فشل إضافة الوكيل إلى السياسة"
           }
         }
       },
       "DELETE_POLICY": {
-        "SUCCESS_MESSAGE": "Agent capacity policy deleted successfully",
-        "ERROR_MESSAGE": "Failed to delete agent capacity policy"
+        "SUCCESS_MESSAGE": "تم حذف سياسة طاقة الوكيل بنجاح",
+        "ERROR_MESSAGE": "فشل حذف سياسة طاقة الوكيل"
       }
     },
     "DELETE_POLICY": {
-      "TITLE": "Delete policy",
-      "DESCRIPTION": "Are you sure you want to delete this policy? This action cannot be undone.",
+      "TITLE": "حذف السياسة",
+      "DESCRIPTION": "هل أنت متأكد من حذف هذه السياسة؟ لا يمكن التراجع عن هذا الإجراء.",
       "CONFIRM_BUTTON_LABEL": "حذف",
       "CANCEL_BUTTON_LABEL": "إلغاء"
     }

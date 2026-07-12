@@ -2,7 +2,7 @@
   "HELP_CENTER": {
     "TITLE": "مركز المساعدة",
     "NEW_PAGE": {
-      "DESCRIPTION": "Create self-service help center portals for your customers. Help them find answers quickly, without waiting. Streamline inquiries, boost agent efficiency, and elevate customer support.",
+      "DESCRIPTION": "إنشاء بوابات مركز مساعدة ذاتية الخدمة لعملائك. ساعدهم في العثور على إجابات بسرعة دون الانتظار. بسط الاستفسارات وكفاءة الوكيل وعزز دعم العملاء.",
       "CREATE_PORTAL_BUTTON": "إنشاء بوابة"
     },
     "HEADER": {
@@ -46,7 +46,7 @@
         "UPLOADING": "جاري الرفع...",
         "SUCCESS": "تم رفع الصورة بنجاح",
         "ERROR": "حدث خطأ أثناء رفع الصورة",
-        "UN_AUTHORIZED_ERROR": "You are not authorized to upload images",
+        "UN_AUTHORIZED_ERROR": "غير مصرح لك برفع الصور",
         "ERROR_FILE_SIZE": "حجم الصورة يجب أن يكون أقل من {size}MB",
         "ERROR_FILE_FORMAT": "تنسيق الصورة يجب أن يكون jpg أو jpeg أو png",
         "ERROR_FILE_DIMENSIONS": "ينبغي أن تكون أبعاد الصورة أقل من 2000 × 2000"
@@ -88,15 +88,15 @@
       }
     },
     "ARTICLE_SEARCH_RESULT": {
-      "UNCATEGORIZED": "Uncategorized",
-      "SEARCH_RESULTS": "Search results for {query}",
-      "EMPTY_TEXT": "Search for articles to insert into replies.",
+      "UNCATEGORIZED": "غير مصنف",
+      "SEARCH_RESULTS": "نتائج البحث عن {query}",
+      "EMPTY_TEXT": "ابحث عن مقالات لإدراجها في الردود.",
       "SEARCH_LOADER": "يبحث...",
-      "INSERT_ARTICLE": "Insert",
-      "NO_RESULT": "No articles found",
-      "COPY_LINK": "Copy article link to clipboard",
-      "OPEN_LINK": "Open article in new tab",
-      "PREVIEW_LINK": "Preview article"
+      "INSERT_ARTICLE": "إدراج",
+      "NO_RESULT": "لم يتم العثور على مقالات",
+      "COPY_LINK": "نسخ رابط المقالة إلى الحافظة",
+      "OPEN_LINK": "فتح المقالة في تبويب جديد",
+      "PREVIEW_LINK": "معاينة المقالة"
     },
     "PORTAL": {
       "HEADER": "الصفحات",
@@ -136,32 +136,32 @@
             }
           },
           "AVAILABLE_LOCALES": {
-            "TITLE": "Available locales",
+            "TITLE": "اللغات المتاحة",
             "TABLE": {
-              "NAME": "Locale name",
-              "CODE": "Locale code",
-              "ARTICLE_COUNT": "No. of articles",
-              "CATEGORIES": "No. of categories",
-              "SWAP": "Swap",
+              "NAME": "اسم اللغة",
+              "CODE": "رمز اللغة",
+              "ARTICLE_COUNT": "عدد المقالات",
+              "CATEGORIES": "عدد الفئات",
+              "SWAP": "تبديل",
               "DELETE": "حذف",
               "DEFAULT_LOCALE": "افتراضي"
             }
           }
         },
         "DELETE_PORTAL": {
-          "TITLE": "Delete portal",
-          "MESSAGE": "Are you sure you want to delete this portal",
-          "YES": "Yes, delete portal",
-          "NO": "No, keep portal",
+          "TITLE": "حذف البوابة",
+          "MESSAGE": "هل أنت متأكد من حذف هذه البوابة",
+          "YES": "نعم، حذف البوابة",
+          "NO": "لا، الاحتفاظ بالبوابة",
           "API": {
-            "DELETE_SUCCESS": "Portal deleted successfully",
+            "DELETE_SUCCESS": "تم حذف البوابة بنجاح",
             "DELETE_ERROR": "حدث خطأ أثناء حذف البوابة"
           }
         },
         "SEND_CNAME_INSTRUCTIONS": {
           "API": {
-            "SUCCESS_MESSAGE": "CNAME instructions sent successfully",
-            "ERROR_MESSAGE": "Error while sending CNAME instructions"
+            "SUCCESS_MESSAGE": "تم إرسال تعليمات CNAME بنجاح",
+            "ERROR_MESSAGE": "خطأ أثناء إرسال تعليمات CNAME"
           }
         }
       },
@@ -255,14 +255,14 @@
         "DOMAIN": {
           "LABEL": "نطاق مخصص",
           "PLACEHOLDER": "نطاق البوابة المخصص",
-          "HELP_TEXT": "Add only If you want to use a custom domain for your portals. Eg: {exampleURL}",
-          "ERROR": "Enter a valid domain URL"
+          "HELP_TEXT": "أضف فقط إذا كنت تريد استخدام نطاق مخصص لبواباتك. مثال: {exampleURL}",
+          "ERROR": "أدخل رابط نطاق صالح"
         },
         "HOME_PAGE_LINK": {
           "LABEL": "رابط الصفحة الرئيسية",
           "PLACEHOLDER": "رابط الصفحة الرئيسية للبوابة",
-          "HELP_TEXT": "The link used to return from the portal to the home page. Eg: {exampleURL}",
-          "ERROR": "Enter a valid home page URL"
+          "HELP_TEXT": "الرابط المستخدم للعودة من البوابة إلى الصفحة الرئيسية. مثال: {exampleURL}",
+          "ERROR": "أدخل رابط صفحة رئيسية صالحاً"
         },
         "THEME_COLOR": {
           "LABEL": "لون قالب البوابة",
@@ -319,14 +319,14 @@
       },
       "DRAFT_LOCALE": {
         "API": {
-          "SUCCESS_MESSAGE": "Locale moved to draft successfully",
-          "ERROR_MESSAGE": "Unable to move locale to draft. Try again."
+          "SUCCESS_MESSAGE": "تم نقل اللغة إلى المسودة بنجاح",
+          "ERROR_MESSAGE": "تعذر نقل اللغة إلى المسودة. حاول مرة أخرى."
         }
       },
       "PUBLISH_LOCALE": {
         "API": {
-          "SUCCESS_MESSAGE": "Locale published successfully",
-          "ERROR_MESSAGE": "Unable to publish locale. Try again."
+          "SUCCESS_MESSAGE": "تم نشر اللغة بنجاح",
+          "ERROR_MESSAGE": "تعذر نشر اللغة. حاول مرة أخرى."
         }
       }
     },
@@ -337,13 +337,13 @@
       "HEADERS": {
         "TITLE": "العنوان",
         "CATEGORY": "الفئة",
-        "READ_COUNT": "Views",
+        "READ_COUNT": "المشاهدات",
         "STATUS": "الحالة",
         "LAST_EDITED": "آخر تعديل"
       },
       "COLUMNS": {
         "BY": "بواسطة",
-        "AUTHOR_NOT_AVAILABLE": "Author is not available"
+        "AUTHOR_NOT_AVAILABLE": "المؤلف غير متاح"
       }
     },
     "EDIT_ARTICLE": {
@@ -357,7 +357,7 @@
     "PUBLISH_ARTICLE": {
       "API": {
         "ERROR": "حدث خطأ أثناء نشر المقالة",
-        "SUCCESS": "Article published successfully"
+        "SUCCESS": "تم نشر المقالة بنجاح"
       }
     },
     "ARCHIVE_ARTICLE": {
@@ -368,8 +368,8 @@
     },
     "DRAFT_ARTICLE": {
       "API": {
-        "ERROR": "Error while drafting article",
-        "SUCCESS": "Article drafted successfully"
+        "ERROR": "خطأ أثناء إنشاء مسودة المقالة",
+        "SUCCESS": "تم إنشاء مسودة المقالة بنجاح"
       }
     },
     "DELETE_ARTICLE": {
@@ -382,137 +382,137 @@
         }
       },
       "API": {
-        "SUCCESS_MESSAGE": "Article deleted successfully",
-        "ERROR_MESSAGE": "Error while deleting article"
+        "SUCCESS_MESSAGE": "تم حذف المقالة بنجاح",
+        "ERROR_MESSAGE": "خطأ أثناء حذف المقالة"
       }
     },
     "REORDER_ARTICLE": {
       "API": {
-        "ERROR_MESSAGE": "Unable to reorder articles. Please try again."
+        "ERROR_MESSAGE": "تعذر إعادة ترتيب المقالات. حاول مرة أخرى."
       }
     },
     "REORDER_CATEGORY": {
       "API": {
-        "ERROR_MESSAGE": "Unable to reorder categories. Please try again."
+        "ERROR_MESSAGE": "تعذر إعادة ترتيب الفئات. حاول مرة أخرى."
       }
     },
     "CREATE_ARTICLE": {
-      "ERROR_MESSAGE": "Please add the article heading and content then only you can update the settings"
+      "ERROR_MESSAGE": "الرجاء إضافة عنوان ومحتوى المقالة حتى تتمكن من تحديث الإعدادات"
     },
     "SIDEBAR": {
       "SEARCH": {
-        "PLACEHOLDER": "Search for articles"
+        "PLACEHOLDER": "البحث عن مقالات"
       }
     },
     "CATEGORY": {
       "ADD": {
-        "TITLE": "Create a category",
-        "SUB_TITLE": "The category will be used in the public facing portal to categorize articles.",
-        "PORTAL": "Portal",
-        "LOCALE": "Locale",
+        "TITLE": "إنشاء فئة",
+        "SUB_TITLE": "سيتم استخدام الفئة في البوابة العامة لتصنيف المقالات.",
+        "PORTAL": "البوابة",
+        "LOCALE": "اللغة",
         "NAME": {
           "LABEL": "الاسم",
-          "PLACEHOLDER": "Category name",
-          "HELP_TEXT": "The category name and icon will be used in the public facing portal to categorize articles.",
+          "PLACEHOLDER": "اسم الفئة",
+          "HELP_TEXT": "سيتم استخدام اسم الفئة والأيقونة في البوابة العامة لتصنيف المقالات.",
           "ERROR": "الاسم مطلوب"
         },
         "SLUG": {
-          "LABEL": "Slug",
-          "PLACEHOLDER": "Category slug for urls",
+          "LABEL": "الرابط المختصر",
+          "PLACEHOLDER": "الرابط المختصر للفئة في الروابط",
           "HELP_TEXT": "app.chatwoot.com/hc/my-portal/en-US/categories/my-slug",
-          "ERROR": "Slug is required"
+          "ERROR": "الرابط المختصر مطلوب"
         },
         "DESCRIPTION": {
           "LABEL": "الوصف",
-          "PLACEHOLDER": "Give a short description about the category.",
+          "PLACEHOLDER": "أضف وصفاً مختصراً عن الفئة.",
           "ERROR": "الوصف مطلوب"
         },
         "BUTTONS": {
-          "CREATE": "Create category",
+          "CREATE": "إنشاء فئة",
           "CANCEL": "إلغاء"
         },
         "API": {
-          "SUCCESS_MESSAGE": "Category created successfully",
-          "ERROR_MESSAGE": "Unable to create category"
+          "SUCCESS_MESSAGE": "تم إنشاء الفئة بنجاح",
+          "ERROR_MESSAGE": "تعذر إنشاء الفئة"
         }
       },
       "EDIT": {
-        "TITLE": "Edit a category",
-        "SUB_TITLE": "Editing a category will update the category in the public facing portal.",
-        "PORTAL": "Portal",
-        "LOCALE": "Locale",
+        "TITLE": "تعديل فئة",
+        "SUB_TITLE": "سيؤدي تعديل الفئة إلى تحديثها في البوابة العامة.",
+        "PORTAL": "البوابة",
+        "LOCALE": "اللغة",
         "NAME": {
           "LABEL": "الاسم",
-          "PLACEHOLDER": "Category name",
-          "HELP_TEXT": "The category name and icon will be used in the public facing portal to categorize articles.",
+          "PLACEHOLDER": "اسم الفئة",
+          "HELP_TEXT": "سيتم استخدام اسم الفئة والأيقونة في البوابة العامة لتصنيف المقالات.",
           "ERROR": "الاسم مطلوب"
         },
         "SLUG": {
-          "LABEL": "Slug",
-          "PLACEHOLDER": "Category slug for urls",
+          "LABEL": "الرابط المختصر",
+          "PLACEHOLDER": "الرابط المختصر للفئة في الروابط",
           "HELP_TEXT": "app.chatwoot.com/hc/my-portal/en-US/categories/my-slug",
-          "ERROR": "Slug is required"
+          "ERROR": "الرابط المختصر مطلوب"
         },
         "DESCRIPTION": {
           "LABEL": "الوصف",
-          "PLACEHOLDER": "Give a short description about the category.",
+          "PLACEHOLDER": "أضف وصفاً مختصراً عن الفئة.",
           "ERROR": "الوصف مطلوب"
         },
         "BUTTONS": {
-          "CREATE": "Update category",
+          "CREATE": "تحديث الفئة",
           "CANCEL": "إلغاء"
         },
         "API": {
-          "SUCCESS_MESSAGE": "Category updated successfully",
-          "ERROR_MESSAGE": "Unable to update category"
+          "SUCCESS_MESSAGE": "تم تحديث الفئة بنجاح",
+          "ERROR_MESSAGE": "تعذر تحديث الفئة"
         }
       },
       "DELETE": {
         "API": {
-          "SUCCESS_MESSAGE": "Category deleted successfully",
-          "ERROR_MESSAGE": "Unable to delete category"
+          "SUCCESS_MESSAGE": "تم حذف الفئة بنجاح",
+          "ERROR_MESSAGE": "تعذر حذف الفئة"
         }
       }
     },
     "ARTICLE_SEARCH": {
-      "TITLE": "Search articles",
-      "PLACEHOLDER": "Search articles",
-      "NO_RESULT": "No articles found",
+      "TITLE": "البحث عن مقالات",
+      "PLACEHOLDER": "البحث عن مقالات",
+      "NO_RESULT": "لم يتم العثور على مقالات",
       "SEARCHING": "يبحث...",
       "SEARCH_BUTTON": "بحث",
-      "INSERT_ARTICLE": "Insert link",
-      "IFRAME_ERROR": "URL is empty or invalid. Unable to display content.",
-      "OPEN_ARTICLE_SEARCH": "Insert article from Help Center",
-      "SUCCESS_ARTICLE_INSERTED": "Article inserted successfully",
-      "PREVIEW_LINK": "Preview article",
+      "INSERT_ARTICLE": "إدراج رابط",
+      "IFRAME_ERROR": "الرابط فارغ أو غير صالح. تعذر عرض المحتوى.",
+      "OPEN_ARTICLE_SEARCH": "إدراج مقالة من مركز المساعدة",
+      "SUCCESS_ARTICLE_INSERTED": "تم إدراج المقالة بنجاح",
+      "PREVIEW_LINK": "معاينة المقالة",
       "CANCEL": "أغلق",
       "BACK": "العودة",
-      "BACK_RESULTS": "Back to results"
+      "BACK_RESULTS": "العودة إلى النتائج"
     },
     "UPGRADE_PAGE": {
       "TITLE": "مركز المساعدة",
-      "DESCRIPTION": "Create user-friendly self-service portals. Help your users to access the articles and get support 24/7. Upgrade your subscription to enable this feature.",
-      "SELF_HOSTED_DESCRIPTION": "Create user-friendly self-service portals. Help your users to access the articles and get support 24/7. Please contact your administrator to enable this feature.",
+      "DESCRIPTION": "إنشاء بوابات ذاتية خدمة سهلة الاستخدام. ساعد مستخدميك في الوصول إلى المقالات والحصول على الدعم على مدار الساعة. قم بترقية اشتراكك لتفعيل هذه الميزة.",
+      "SELF_HOSTED_DESCRIPTION": "إنشاء بوابات ذاتية خدمة سهلة الاستخدام. ساعد مستخدميك في الوصول إلى المقالات والحصول على الدعم على مدار الساعة. يرجى التواصل مع المسؤول لتفعيل هذه الميزة.",
       "BUTTON": {
         "LEARN_MORE": "اعرف المزيد",
-        "UPGRADE": "Upgrade"
+        "UPGRADE": "ترقية"
       },
       "FEATURES": {
         "PORTALS": {
-          "TITLE": "Multiple portals",
-          "DESCRIPTION": "Create multiple help center portals for different products using the same account."
+          "TITLE": "بوابات متعددة",
+          "DESCRIPTION": "إنشاء بوابات مركز مساعدة متعددة لمنتجات مختلفة باستخدام نفس الحساب."
         },
         "LOCALES": {
-          "TITLE": "Full support for locales",
-          "DESCRIPTION": "Localize the portal in your language. We support all locales and allow translations for every article."
+          "TITLE": "دعم كامل للغات",
+          "DESCRIPTION": "ترجم البوابة بلغتك. ندعم جميع اللغات ونسمح بالترجمة لكل مقالة."
         },
         "SEO": {
-          "TITLE": "SEO-friendly design",
-          "DESCRIPTION": "Customize your meta tags to improve your visibility on search engines with our SEO-friendly pages."
+          "TITLE": "تصميم صديق لمحركات البحث",
+          "DESCRIPTION": "خصص علامات الوصف لتحسين ظهورك في محركات البحث مع صفحاتنا المتوافقة مع SEO."
         },
         "API": {
-          "TITLE": "Full API support",
-          "DESCRIPTION": "Use the portal as a headless CMS with third party front-end frameworks using our APIs."
+          "TITLE": "دعم كامل لواجهة البرمجة",
+          "DESCRIPTION": "استخدم البوابة كنظام إدارة محتوى بدون واجهة أمامية مع أطر عمل الواجهة الأمامية من أطراف ثالثة باستخدام واجهات البرمجة الخاصة بنا."
         }
       }
     },
@@ -520,11 +520,11 @@
     "ARTICLES_PAGE": {
       "ARTICLE_CARD": {
         "CARD": {
-          "VIEWS": "{count} view | {count} views",
+          "VIEWS": "{count} مشاهدة | {count} مشاهدات",
           "DROPDOWN_MENU": {
             "PUBLISH": "نشر",
             "DRAFT": "مسودة",
-            "ARCHIVE": "Archive",
+            "ARCHIVE": "أرشفة",
             "TRANSLATE": "ترجم",
             "DELETE": "حذف"
           },
@@ -534,51 +534,51 @@
             "ARCHIVED": "أرشفة"
           },
           "CATEGORY": {
-            "UNCATEGORISED": "Uncategorised"
+            "UNCATEGORISED": "غير مصنف"
           }
         }
       },
       "ARTICLES_HEADER": {
         "TABS": {
-          "ALL": "All articles",
+          "ALL": "جميع المقالات",
           "MINE": "محادثاتي",
           "DRAFT": "مسودة",
           "PUBLISHED": "نُشرت",
           "ARCHIVED": "أرشفة"
         },
         "CATEGORY": {
-          "ALL": "All categories"
+          "ALL": "جميع الفئات"
         },
         "LOCALE": {
-          "ALL": "All locales"
+          "ALL": "جميع اللغات"
         },
-        "NEW_ARTICLE": "New article"
+        "NEW_ARTICLE": "مقالة جديدة"
       },
       "EMPTY_STATE": {
         "ALL": {
-          "TITLE": "Write an article",
-          "SUBTITLE": "Write a rich article, let’s get started!",
-          "BUTTON_LABEL": "New article"
+          "TITLE": "اكتب مقالة",
+          "SUBTITLE": "اكتب مقالة غنية، لنبدأ!",
+          "BUTTON_LABEL": "مقالة جديدة"
         },
         "MINE": {
-          "TITLE": "You haven't written any articles here",
-          "SUBTITLE": "All articles written by you show up here for quick access."
+          "TITLE": "لم تكتب أي مقالات هنا",
+          "SUBTITLE": "تظهر جميع المقالات التي كتبتها هنا للوصول السريع."
         },
         "DRAFT": {
-          "TITLE": "There are no articles in drafts",
-          "SUBTITLE": "Draft articles will appear here"
+          "TITLE": "لا توجد مقالات في المسودات",
+          "SUBTITLE": "ستظهر مسودات المقالات هنا"
         },
         "PUBLISHED": {
-          "TITLE": "There are no published articles",
-          "SUBTITLE": "Published articles will appear here"
+          "TITLE": "لا توجد مقالات منشورة",
+          "SUBTITLE": "ستظهر المقالات المنشورة هنا"
         },
         "ARCHIVED": {
-          "TITLE": "There are no articles in the archive",
-          "SUBTITLE": "Archived articles don't show up on the portal, you can use it to mark deprecated or outdated pages"
+          "TITLE": "لا توجد مقالات في الأرشيف",
+          "SUBTITLE": "المقالات المؤرشفة لا تظهر في البوابة، يمكنك استخدامها لتحديد الصفحات القديمة أو غير المحدثة"
         },
         "CATEGORY": {
-          "TITLE": "There are no articles in this category",
-          "SUBTITLE": "Articles in this category will appear here"
+          "TITLE": "لا توجد مقالات في هذه الفئة",
+          "SUBTITLE": "ستظهر المقالات في هذه الفئة هنا"
         }
       },
       "BULK_TRANSLATE": {
@@ -590,94 +590,94 @@
         "CATEGORY_PLACEHOLDER": "اختر الفئة",
         "OPTIONAL": "(اختياري)",
         "CONFIRM": "ترجم",
-        "SELECT_ALL": "Select all ({count})",
-        "SELECTED_COUNT": "{count} selected",
-        "CLEAR_SELECTION": "Clear selection",
+        "SELECT_ALL": "تحديد الكل ({count})",
+        "SELECTED_COUNT": "تم تحديد {count}",
+        "CLEAR_SELECTION": "مسح التحديد",
         "TRANSLATE_BUTTON": "ترجم",
-        "CONFIRM_OVERWRITE": "Overwrite and translate",
-        "DUPLICATE_WARNING": "A translation already exists for this article in the selected language. | Translations already exist for {count} articles in the selected language.",
-        "DUPLICATE_CONFIRM_HINT": "Click translate again to overwrite the existing translation.",
+        "CONFIRM_OVERWRITE": "الكتابة فوق الحالية والترجمة",
+        "DUPLICATE_WARNING": "توجد بالفعل ترجمة لهذه المقالة باللغة المحددة. | توجد بالفعل ترجمات لـ {count} مقالات باللغة المحددة.",
+        "DUPLICATE_CONFIRM_HINT": "انقر على ترجمة مرة أخرى للكتابة فوق الترجمة الحالية.",
         "API": {
-          "SUCCESS_MESSAGE": "Translation in progress. The article will appear as a draft once ready.",
-          "ERROR_MESSAGE": "Failed to start translation. Please try again."
+          "SUCCESS_MESSAGE": "الترجمة قيد التنفيذ. ستظهر المقالة كمسودة عند الانتهاء.",
+          "ERROR_MESSAGE": "فشل في بدء الترجمة. حاول مرة أخرى."
         }
       },
       "BULK_ACTIONS": {
         "PUBLISH": "نشر",
         "DRAFT": "مسودة",
-        "ARCHIVE": "Archive",
+        "ARCHIVE": "أرشفة",
         "TRANSLATE": "ترجم",
         "MOVE_TO_CATEGORY": "الفئة",
         "DELETE": "حذف",
-        "STATUS_SUCCESS": "Articles updated successfully",
-        "STATUS_ERROR": "Failed to update articles",
-        "CATEGORY_SUCCESS": "Articles moved successfully",
-        "CATEGORY_ERROR": "Failed to move articles",
-        "DELETE_CONFIRM_TITLE": "Delete article | Delete {count} articles",
-        "DELETE_CONFIRM_DESCRIPTION": "This will permanently delete the selected article. This action cannot be undone. | This will permanently delete {count} selected articles. This action cannot be undone.",
+        "STATUS_SUCCESS": "تم تحديث المقالات بنجاح",
+        "STATUS_ERROR": "فشل في تحديث المقالات",
+        "CATEGORY_SUCCESS": "تم نقل المقالات بنجاح",
+        "CATEGORY_ERROR": "فشل في نقل المقالات",
+        "DELETE_CONFIRM_TITLE": "حذف مقالة | حذف {count} مقالات",
+        "DELETE_CONFIRM_DESCRIPTION": "سيؤدي هذا إلى حذف المقالة المحددة نهائياً. لا يمكن التراجع عن هذا الإجراء. | سيؤدي هذا إلى حذف {count} مقالات محددة نهائياً. لا يمكن التراجع عن هذا الإجراء.",
         "DELETE_CONFIRM": "حذف",
-        "DELETE_SUCCESS": "Articles deleted successfully",
-        "DELETE_ERROR": "Failed to delete articles"
+        "DELETE_SUCCESS": "تم حذف المقالات بنجاح",
+        "DELETE_ERROR": "فشل في حذف المقالات"
       }
     },
     "CATEGORY_PAGE": {
       "CATEGORY_HEADER": {
         "NEW_CATEGORY": "فئة جديدة",
         "EDIT_CATEGORY": "تعديل الفئة",
-        "CATEGORIES_COUNT": "{n} category | {n} categories",
+        "CATEGORIES_COUNT": "{n} فئة | {n} فئات",
         "BREADCRUMB": {
-          "CATEGORY_LOCALE": "Categories ({localeCode})",
-          "ACTIVE_CATEGORY": "{categoryName} ({categoryCount} articles) | {categoryName} ({categoryCount} article)"
+          "CATEGORY_LOCALE": "الفئات ({localeCode})",
+          "ACTIVE_CATEGORY": "{categoryName} ({categoryCount} مقالات) | {categoryName} ({categoryCount} مقالة)"
         }
       },
       "CATEGORY_EMPTY_STATE": {
         "TITLE": "لم يتم العثور على الفئات",
-        "SUBTITLE": "Categories will appear here. You can add a category by clicking the 'New Category' button."
+        "SUBTITLE": "ستظهر الفئات هنا. يمكنك إضافة فئة بالنقر على زر 'فئة جديدة'."
       },
       "CATEGORY_CARD": {
-        "ARTICLES_COUNT": "{count} article | {count} articles"
+        "ARTICLES_COUNT": "{count} مقالة | {count} مقالات"
       },
       "CATEGORY_DIALOG": {
         "CREATE": {
           "API": {
-            "SUCCESS_MESSAGE": "Category created successfully",
-            "ERROR_MESSAGE": "Unable to create category"
+            "SUCCESS_MESSAGE": "تم إنشاء الفئة بنجاح",
+            "ERROR_MESSAGE": "تعذر إنشاء الفئة"
           }
         },
         "EDIT": {
           "API": {
-            "SUCCESS_MESSAGE": "Category updated successfully",
-            "ERROR_MESSAGE": "Unable to update category"
+            "SUCCESS_MESSAGE": "تم تحديث الفئة بنجاح",
+            "ERROR_MESSAGE": "تعذر تحديث الفئة"
           }
         },
         "DELETE": {
           "API": {
-            "SUCCESS_MESSAGE": "Category deleted successfully",
-            "ERROR_MESSAGE": "Unable to delete category"
+            "SUCCESS_MESSAGE": "تم حذف الفئة بنجاح",
+            "ERROR_MESSAGE": "تعذر حذف الفئة"
           }
         },
         "HEADER": {
-          "CREATE": "Create category",
+          "CREATE": "إنشاء فئة",
           "EDIT": "تعديل الفئة",
-          "DESCRIPTION": "Editing a category will update the category in the public facing portal.",
-          "PORTAL": "Portal",
-          "LOCALE": "Locale"
+          "DESCRIPTION": "سيؤدي تعديل الفئة إلى تحديثها في البوابة العامة.",
+          "PORTAL": "البوابة",
+          "LOCALE": "اللغة"
         },
         "FORM": {
           "NAME": {
             "LABEL": "الاسم",
-            "PLACEHOLDER": "Category name",
+            "PLACEHOLDER": "اسم الفئة",
             "ERROR": "الاسم مطلوب"
           },
           "SLUG": {
-            "LABEL": "Slug",
-            "PLACEHOLDER": "Category slug for urls",
-            "ERROR": "Slug is required",
+            "LABEL": "الرابط المختصر",
+            "PLACEHOLDER": "الرابط المختصر للفئة في الروابط",
+            "ERROR": "الرابط المختصر مطلوب",
             "HELP_TEXT": "app.chatwoot.com/hc/{portalSlug}/{localeCode}/categories/{categorySlug}"
           },
           "DESCRIPTION": {
             "LABEL": "الوصف",
-            "PLACEHOLDER": "Give a short description about the category.",
+            "PLACEHOLDER": "أضف وصفاً مختصراً عن الفئة.",
             "ERROR": "الوصف مطلوب"
           }
         },
@@ -689,23 +689,23 @@
       }
     },
     "LOCALES_PAGE": {
-      "LOCALES_COUNT": "No locales available | {n} locale | {n} locales",
-      "NEW_LOCALE_BUTTON_TEXT": "New locale",
+      "LOCALES_COUNT": "لا توجد لغات متاحة | {n} لغة | {n} لغات",
+      "NEW_LOCALE_BUTTON_TEXT": "لغة جديدة",
       "LOCALE_CARD": {
-        "ARTICLES_COUNT": "{count} article | {count} articles",
-        "CATEGORIES_COUNT": "{count} category | {count} categories",
+        "ARTICLES_COUNT": "{count} مقالة | {count} مقالات",
+        "CATEGORIES_COUNT": "{count} فئة | {count} فئات",
         "DEFAULT": "افتراضي",
         "DRAFT": "مسودة",
         "DROPDOWN_MENU": {
-          "MAKE_DEFAULT": "Make default",
-          "MOVE_TO_DRAFT": "Move to draft",
-          "PUBLISH_LOCALE": "Publish locale",
+          "MAKE_DEFAULT": "تعيين كافتراضي",
+          "MOVE_TO_DRAFT": "نقل إلى المسودة",
+          "PUBLISH_LOCALE": "نشر اللغة",
           "DELETE": "حذف"
         }
       },
       "ADD_LOCALE_DIALOG": {
         "TITLE": "إضافة لغة جديدة",
-        "DESCRIPTION": "Select the language in which this article will be written. This will be added to your list of translations, and you can add more later.",
+        "DESCRIPTION": "حدد اللغة التي ستكتب بها هذه المقالة. ستتم إضافتها إلى قائمة الترجمات الخاصة بك، ويمكنك إضافة المزيد لاحقاً.",
         "COMBOBOX": {
           "PLACEHOLDER": "حدد اللغة..."
         },
@@ -731,50 +731,50 @@
         "PREVIEW": "معاينة",
         "PUBLISH": "نشر",
         "DRAFT": "مسودة",
-        "ARCHIVE": "Archive",
-        "BACK_TO_ARTICLES": "Back to articles"
+        "ARCHIVE": "أرشفة",
+        "BACK_TO_ARTICLES": "العودة إلى المقالات"
       },
       "EDIT_ARTICLE": {
-        "MORE_PROPERTIES": "More properties",
-        "UNCATEGORIZED": "Uncategorized",
-        "EDITOR_PLACEHOLDER": "Write something..."
+        "MORE_PROPERTIES": "خصائص إضافية",
+        "UNCATEGORIZED": "غير مصنف",
+        "EDITOR_PLACEHOLDER": "اكتب شيئاً..."
       },
       "ARTICLE_PROPERTIES": {
-        "ARTICLE_PROPERTIES": "Article properties",
+        "ARTICLE_PROPERTIES": "خصائص المقالة",
         "META_DESCRIPTION": "وصف التعريف",
-        "META_DESCRIPTION_PLACEHOLDER": "Add meta description",
+        "META_DESCRIPTION_PLACEHOLDER": "أضف وصف التعريف",
         "META_TITLE": "العنوان الوصفي",
-        "META_TITLE_PLACEHOLDER": "Add meta title",
+        "META_TITLE_PLACEHOLDER": "أضف عنوان التعريف",
         "META_TAGS": "علامات الوصف",
-        "META_TAGS_PLACEHOLDER": "Add meta tags"
+        "META_TAGS_PLACEHOLDER": "أضف علامات التعريف"
       },
       "API": {
         "ERROR": "حدث خطأ أثناء حفظ المقالة"
       }
     },
     "PORTAL_SWITCHER": {
-      "NEW_PORTAL": "New portal",
+      "NEW_PORTAL": "بوابة جديدة",
       "PORTALS": "الصفحات",
-      "CREATE_PORTAL": "Create and manage multiple portals",
+      "CREATE_PORTAL": "إنشاء وإدارة بوابات متعددة",
       "ARTICLES": "المقالات",
       "DOMAIN": "النطاق",
       "PORTAL_NAME": "اسم البوابة"
     },
     "CREATE_PORTAL_DIALOG": {
-      "TITLE": "Create new portal",
-      "DESCRIPTION": "Give your portal a name and create a user-friendly URL slug. You can modify both later in the settings.",
+      "TITLE": "إنشاء بوابة جديدة",
+      "DESCRIPTION": "أضف اسماً لبوابتك وأنشئ رابطاً مختصراً سهل الاستخدام. يمكنك تعديل كليهما لاحقاً في الإعدادات.",
       "CONFIRM_BUTTON_LABEL": "إنشاء",
       "NAME": {
         "LABEL": "الاسم",
-        "PLACEHOLDER": "User Guide | Chatwoot",
-        "MESSAGE": "Choose an name for your portal.",
+        "PLACEHOLDER": "User Guide | NexaDesk",
+        "MESSAGE": "اختر اسماً لبوابتك.",
         "ERROR": "الاسم مطلوب"
       },
       "SLUG": {
-        "LABEL": "Slug",
+        "LABEL": "الرابط المختصر",
         "PLACEHOLDER": "user-guide",
-        "ERROR": "Slug is required",
-        "FORMAT_ERROR": "Please enter a valid slug, for eg: user-guide"
+        "ERROR": "الرابط المختصر مطلوب",
+        "FORMAT_ERROR": "الرجاء إدخال رابط مختصر صالح، مثال: user-guide"
       }
     },
     "PORTAL_SETTINGS": {
@@ -782,9 +782,9 @@
         "AVATAR": {
           "LABEL": "الشعار",
           "IMAGE_UPLOAD_ERROR": "تعذر رفع الصورة! حاول مرة أخرى",
-          "IMAGE_UPLOAD_SUCCESS": "Image added successfully. Please click on save changes to save the logo",
+          "IMAGE_UPLOAD_SUCCESS": "تمت إضافة الصورة بنجاح. انقر على حفظ التغييرات لحفظ الشعار",
           "IMAGE_DELETE_SUCCESS": "تم حذف الشعار بنجاح",
-          "IMAGE_DELETE_ERROR": "Unable to delete logo",
+          "IMAGE_DELETE_ERROR": "تعذر حذف الشعار",
           "IMAGE_UPLOAD_SIZE_ERROR": "حجم الصورة يجب أن يكون أقل من {size}MB"
         },
         "NAME": {
@@ -793,166 +793,166 @@
           "ERROR": "الاسم مطلوب"
         },
         "HEADER_TEXT": {
-          "LABEL": "Header text",
+          "LABEL": "نص الرأس",
           "PLACEHOLDER": "نص رأس البوابة"
         },
         "PAGE_TITLE": {
-          "LABEL": "Page title",
+          "LABEL": "عنوان الصفحة",
           "PLACEHOLDER": "عنوان البوابة"
         },
         "HOME_PAGE_LINK": {
-          "LABEL": "Home page link",
+          "LABEL": "رابط الصفحة الرئيسية",
           "PLACEHOLDER": "رابط الصفحة الرئيسية للبوابة",
-          "ERROR": "Enter a valid URL. The Home page link must start with 'http://' or 'https://'."
+          "ERROR": "أدخل رابطاً صالحاً. يجب أن يبدأ رابط الصفحة الرئيسية بـ 'http://' أو 'https://'."
         },
         "SLUG": {
-          "LABEL": "Slug",
-          "PLACEHOLDER": "Portal slug"
+          "LABEL": "الرابط المختصر",
+          "PLACEHOLDER": "الرابط المختصر للبوابة"
         },
         "LIVE_CHAT_WIDGET": {
-          "LABEL": "Live chat widget",
-          "PLACEHOLDER": "Select live chat widget",
-          "HELP_TEXT": "Select a live chat widget that will appear on your help center",
-          "NONE_OPTION": "No widget"
+          "LABEL": "أداة الدردشة المباشرة",
+          "PLACEHOLDER": "اختر أداة الدردشة المباشرة",
+          "HELP_TEXT": "اختر أداة دردشة مباشرة ستظهر في مركز المساعدة",
+          "NONE_OPTION": "بدون أداة"
         },
         "BRAND_COLOR": {
-          "LABEL": "Brand color"
+          "LABEL": "لون العلامة التجارية"
         },
-        "SAVE_CHANGES": "Save changes"
+        "SAVE_CHANGES": "حفظ التغييرات"
       },
       "CONFIGURATION_FORM": {
         "CUSTOM_DOMAIN": {
           "HEADER": "نطاق مخصص",
           "LABEL": "نطاق مخصص:",
-          "DESCRIPTION": "You can host your portal on a custom domain. For instance, if your website is yourdomain.com and you want your portal available at docs.yourdomain.com, simply enter that in this field.",
-          "STATUS_DESCRIPTION": "Your custom portal will start working as soon as it is verified.",
+          "DESCRIPTION": "يمكنك استضافة بوابتك على نطاق مخصص. على سبيل المثال، إذا كان موقعك هو yourdomain.com وتريد بوابتك متاحة على docs.yourdomain.com، فقط أدخل ذلك في هذا الحقل.",
+          "STATUS_DESCRIPTION": "ستبدأ بوابتك المخصصة في العمل فور التحقق منها.",
           "PLACEHOLDER": "نطاق البوابة المخصص",
           "EDIT_BUTTON": "تعديل",
-          "ADD_BUTTON": "Add custom domain",
+          "ADD_BUTTON": "إضافة نطاق مخصص",
           "STATUS": {
             "LIVE": "مباشر",
-            "PENDING": "Awaiting verification",
-            "ERROR": "Verification failed"
+            "PENDING": "في انتظار التحقق",
+            "ERROR": "فشل التحقق"
           },
           "DIALOG": {
-            "ADD_HEADER": "Add custom domain",
-            "EDIT_HEADER": "Edit custom domain",
-            "ADD_CONFIRM_BUTTON_LABEL": "Add domain",
-            "EDIT_CONFIRM_BUTTON_LABEL": "Update domain",
+            "ADD_HEADER": "إضافة نطاق مخصص",
+            "EDIT_HEADER": "تعديل النطاق المخصص",
+            "ADD_CONFIRM_BUTTON_LABEL": "إضافة نطاق",
+            "EDIT_CONFIRM_BUTTON_LABEL": "تحديث النطاق",
             "LABEL": "نطاق مخصص",
             "PLACEHOLDER": "نطاق البوابة المخصص",
-            "ERROR": "Custom domain is required",
-            "FORMAT_ERROR": "Please enter a valid domain URL e.g. docs.yourdomain.com"
+            "ERROR": "النطاق المخصص مطلوب",
+            "FORMAT_ERROR": "الرجاء إدخال رابط نطاق صالح مثال: docs.yourdomain.com"
           },
           "DNS_CONFIGURATION_DIALOG": {
-            "HEADER": "DNS configuration",
-            "DESCRIPTION": "Log in to the account you have with your DNS provider, and add a CNAME record for subdomain pointing to chatwoot.help",
-            "COPY": "Successfully copied CNAME",
+            "HEADER": "إعداد DNS",
+            "DESCRIPTION": "سجل الدخول إلى الحساب الذي لديك مع مزود DNS، وأضف سجل CNAME للنطاق الفرعي الموجه إلى chatwoot.help",
+            "COPY": "تم نسخ CNAME بنجاح",
             "SEND_INSTRUCTIONS": {
-              "HEADER": "Send instructions",
-              "DESCRIPTION": "If you would prefer to have someone from your development team to handle this step, you can enter email address below, and we will send them the required instructions.",
-              "PLACEHOLDER": "Enter their email",
-              "ERROR": "Enter a valid email address",
+              "HEADER": "إرسال التعليمات",
+              "DESCRIPTION": "إذا كنت تفضل أن يتولى شخص من فريق التطوير هذه الخطوة، يمكنك إدخال عنوان البريد الإلكتروني أدناه، وسنرسل لهم التعليمات المطلوبة.",
+              "PLACEHOLDER": "أدخل بريدهم الإلكتروني",
+              "ERROR": "أدخل عنوان بريد إلكتروني صالحاً",
               "SEND_BUTTON": "إرسال"
             }
           }
         },
         "DELETE_PORTAL": {
-          "BUTTON": "Delete {portalName}",
-          "HEADER": "Delete portal",
-          "DESCRIPTION": "Permanently delete this portal. This action is irreversible",
+          "BUTTON": "حذف {portalName}",
+          "HEADER": "حذف البوابة",
+          "DESCRIPTION": "حذف البوابة نهائياً. هذا الإجراء لا يمكن التراجع عنه",
           "DIALOG": {
-            "HEADER": "Sure you want to delete {portalName}?",
-            "DESCRIPTION": "This is a permanent action that cannot be reversed.",
+            "HEADER": "هل أنت متأكد من حذف {portalName}؟",
+            "DESCRIPTION": "هذا إجراء نهائي لا يمكن التراجع عنه.",
             "CONFIRM_BUTTON_LABEL": "حذف"
           }
         },
-        "EDIT_CONFIGURATION": "Edit configuration"
+        "EDIT_CONFIGURATION": "تعديل الإعدادات"
       },
       "LAYOUT_CONTENT": {
         "HEADER": "المظهر",
-        "DESCRIPTION": "Pick the layout that fits how your visitors read.",
+        "DESCRIPTION": "اختر التخطيط الذي يتناسب مع طريقة قراءة زوارك.",
         "LAYOUT": {
           "CLASSIC": {
-            "TITLE": "Classic",
-            "DESCRIPTION": "A welcoming home page with search and featured topics."
+            "TITLE": "كلاسيكي",
+            "DESCRIPTION": "صفحة رئيسية مرحب بها البحث والمواضيع المميزة."
           },
           "SIDEBAR": {
-            "TITLE": "Documentation",
-            "DESCRIPTION": "Side-by-side navigation that keeps every guide a click away."
+            "TITLE": "التوثيق",
+            "DESCRIPTION": "تنقل جانبي يبقي كل دليل بنقرة واحدة."
           }
         },
         "SOCIAL_LINKS": {
-          "HEADER": "Social links",
-          "DESCRIPTION": "Add the handle for each network and your help center builds the full link. Shown in the documentation layout footer.",
-          "PLACEHOLDER": "handle",
-          "ADD": "Add social link",
+          "HEADER": "روابط التواصل الاجتماعي",
+          "DESCRIPTION": "أضف معرف كل شبكة ويبني مركز المساعدة الرابط الكامل. يظهر في تذييل تخطيط التوثيق.",
+          "PLACEHOLDER": "المعرف",
+          "ADD": "إضافة رابط تواصل اجتماعي",
           "REMOVE": "حذف"
         },
-        "SAVE": "Save changes"
+        "SAVE": "حفظ التغييرات"
       },
       "API": {
         "CREATE_PORTAL": {
           "SUCCESS_MESSAGE": "تم إنشاء البوابة بنجاح",
-          "ERROR_MESSAGE": "Unable to create portal"
+          "ERROR_MESSAGE": "تعذر إنشاء البوابة"
         },
         "UPDATE_PORTAL": {
           "SUCCESS_MESSAGE": "تم تحديث البوابة بنجاح",
-          "ERROR_MESSAGE": "Unable to update portal"
+          "ERROR_MESSAGE": "تعذر تحديث البوابة"
         }
       }
     },
     "PDF_UPLOAD": {
-      "TITLE": "Upload PDF Document",
-      "DESCRIPTION": "Upload a PDF document to automatically generate FAQs using AI",
-      "DRAG_DROP_TEXT": "Drag and drop your PDF file here, or click to select",
-      "SELECT_FILE": "Select PDF File",
-      "ADDITIONAL_CONTEXT_LABEL": "Additional Context (Optional)",
-      "ADDITIONAL_CONTEXT_PLACEHOLDER": "Provide any additional context or instructions for FAQ generation...",
+      "TITLE": "رفع مستند PDF",
+      "DESCRIPTION": "ارفع مستند PDF لإنشاء أسئلة شائعة تلقائياً باستخدام الذكاء الاصطناعي",
+      "DRAG_DROP_TEXT": "اسحب وأفلت ملف PDF هنا، أو انقر للاختيار",
+      "SELECT_FILE": "اختر ملف PDF",
+      "ADDITIONAL_CONTEXT_LABEL": "سياق إضافي (اختياري)",
+      "ADDITIONAL_CONTEXT_PLACEHOLDER": "أضف أي سياق أو تعليمات إضافية لإنشاء الأسئلة الشائعة...",
       "UPLOADING": "جاري الرفع...",
-      "UPLOAD": "Upload & Process",
+      "UPLOAD": "رفع ومعالجة",
       "CANCEL": "إلغاء",
-      "ERROR_INVALID_TYPE": "Please select a valid PDF file",
-      "ERROR_FILE_TOO_LARGE": "File size must be less than 512MB",
-      "ERROR_UPLOAD_FAILED": "Failed to upload PDF. Please try again."
+      "ERROR_INVALID_TYPE": "الرجاء اختيار ملف PDF صالح",
+      "ERROR_FILE_TOO_LARGE": "يجب أن يكون حجم الملف أقل من 512 ميغابايت",
+      "ERROR_UPLOAD_FAILED": "فشل في رفع ملف PDF. حاول مرة أخرى."
     },
     "PDF_DOCUMENTS": {
-      "TITLE": "PDF Documents",
-      "DESCRIPTION": "Manage uploaded PDF documents and generate FAQs from them",
-      "UPLOAD_PDF": "Upload PDF",
-      "UPLOAD_FIRST_PDF": "Upload your first PDF",
-      "UPLOADED_BY": "Uploaded by",
-      "GENERATE_FAQS": "Generate FAQs",
-      "GENERATING": "Generating...",
-      "CONFIRM_DELETE": "Are you sure you want to delete {filename}?",
+      "TITLE": "مستندات PDF",
+      "DESCRIPTION": "إدارة مستندات PDF المرفوعة وإنشاء أسئلة شائعة منها",
+      "UPLOAD_PDF": "رفع PDF",
+      "UPLOAD_FIRST_PDF": "ارفع أول PDF لك",
+      "UPLOADED_BY": "تم الرفع بواسطة",
+      "GENERATE_FAQS": "إنشاء أسئلة شائعة",
+      "GENERATING": "جارٍ الإنشاء...",
+      "CONFIRM_DELETE": "هل أنت متأكد من حذف {filename}؟",
       "EMPTY_STATE": {
-        "TITLE": "No PDF documents yet",
-        "DESCRIPTION": "Upload PDF documents to automatically generate FAQs using AI"
+        "TITLE": "لا توجد مستندات PDF بعد",
+        "DESCRIPTION": "ارفع مستندات PDF لإنشاء أسئلة شائعة تلقائياً باستخدام الذكاء الاصطناعي"
       },
       "STATUS": {
-        "UPLOADED": "Ready",
-        "PROCESSING": "Processing",
+        "UPLOADED": "جاهز",
+        "PROCESSING": "جارٍ المعالجة",
         "PROCESSED": "مكتمل",
-        "FAILED": "Failed"
+        "FAILED": "فشل"
       }
     },
     "CONTENT_GENERATION": {
-      "TITLE": "Content Generation",
-      "DESCRIPTION": "Upload PDF documents to automatically generate FAQ content using AI",
-      "UPLOAD_TITLE": "Upload PDF Document",
-      "DRAG_DROP": "Drag and drop your PDF file here, or click to select",
-      "SELECT_FILE": "Select PDF File",
-      "UPLOADING": "Processing document...",
-      "UPLOAD_SUCCESS": "Document processed successfully!",
-      "UPLOAD_ERROR": "Failed to upload document. Please try again.",
-      "INVALID_FILE_TYPE": "Please select a valid PDF file",
-      "FILE_TOO_LARGE": "File size must be less than 512MB",
-      "GENERATED_CONTENT": "Generated FAQ Content",
-      "PUBLISH_SELECTED": "Publish Selected",
-      "PUBLISHING": "Publishing...",
-      "FROM_DOCUMENT": "From document",
-      "NO_CONTENT": "No generated content available. Upload a PDF document to get started.",
-      "LOADING": "Loading generated content..."
+      "TITLE": "إنشاء المحتوى",
+      "DESCRIPTION": "ارفع مستندات PDF لإنشاء محتوى أسئلة شائعة تلقائياً باستخدام الذكاء الاصطناعي",
+      "UPLOAD_TITLE": "رفع مستند PDF",
+      "DRAG_DROP": "اسحب وأفلت ملف PDF هنا، أو انقر للاختيار",
+      "SELECT_FILE": "اختر ملف PDF",
+      "UPLOADING": "جارٍ معالجة المستند...",
+      "UPLOAD_SUCCESS": "تمت معالجة المستند بنجاح!",
+      "UPLOAD_ERROR": "فشل في رفع المستند. حاول مرة أخرى.",
+      "INVALID_FILE_TYPE": "الرجاء اختيار ملف PDF صالح",
+      "FILE_TOO_LARGE": "يجب أن يكون حجم الملف أقل من 512 ميغابايت",
+      "GENERATED_CONTENT": "محتوى الأسئلة الشائعة المُنشأ",
+      "PUBLISH_SELECTED": "نشر المحدد",
+      "PUBLISHING": "جارٍ النشر...",
+      "FROM_DOCUMENT": "من المستند",
+      "NO_CONTENT": "لا يوجد محتوى مُنشأ متاح. ارفع مستند PDF للبدء.",
+      "LOADING": "جارٍ تحميل المحتوى المُنشأ..."
     }
   }
 }

@@ -1,10 +1,20 @@
 <script>
 import SnackbarContainer from './components/SnackBar/Container.vue';
 
+const RTL_LOCALES = ['ar', 'fa', 'he', 'ur'];
+
 export default {
   components: { SnackbarContainer },
   data() {
-    return { theme: 'light' };
+    return { theme: 'light', locale: 'en' };
+  },
+  computed: {
+    isRTL() {
+      return RTL_LOCALES.includes(this.locale);
+    },
+    appDir() {
+      return this.isRTL ? 'rtl' : 'ltr';
+    },
   },
   mounted() {
     this.setColorTheme();
@@ -36,7 +46,12 @@ export default {
     },
     setLocale(locale) {
       if (locale) {
+        this.locale = locale;
         this.$root.$i18n.locale = locale;
+        document.documentElement.dir = RTL_LOCALES.includes(locale)
+          ? 'rtl'
+          : 'ltr';
+        document.documentElement.lang = locale;
       }
     },
   },
@@ -44,7 +59,11 @@ export default {
 </script>
 
 <template>
-  <div class="h-full min-h-screen w-full antialiased" :class="theme">
+  <div
+    class="h-full min-h-screen w-full antialiased"
+    :dir="appDir"
+    :class="theme"
+  >
     <router-view />
     <SnackbarContainer />
   </div>
@@ -59,8 +78,9 @@ export default {
 
 html,
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu,
+    Cantarell, 'Helvetica Neue', sans-serif;
   @apply h-full w-full;
 
   input,

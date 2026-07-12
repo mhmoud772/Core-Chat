@@ -12,8 +12,8 @@
     "NO_INBOX_2": " للبدء",
     "NO_INBOX_AGENT": "يبدو أنه لم يتم إسنادك لأي قنوات تواصل بعد. الرجاء التواصل مع المدير لإضافتك لصناديق الوارد الخاصة بقنوات التواصل",
     "SEARCH_MESSAGES": "ابحث عن رسائل في المحادثات",
-    "VIEW_ORIGINAL": "View original",
-    "VIEW_TRANSLATED": "View translated",
+    "VIEW_ORIGINAL": "عرض الأصلي",
+    "VIEW_TRANSLATED": "عرض المترجم",
     "EMPTY_STATE": {
       "CMD_BAR": "لفتح قائمة الأوامر",
       "KEYBOARD_SHORTCUTS": "لعرض اختصارات لوحة المفاتيح"
@@ -33,40 +33,40 @@
     "CANNOT_REPLY": "لا يمكنك الرد بسبب",
     "24_HOURS_WINDOW": "قيد نافذة الـ 24 ساعة",
     "48_HOURS_WINDOW": "قيد نافذة الـ 48 ساعة",
-    "API_HOURS_WINDOW": "You can only reply to this conversation within {hours} hours",
+    "API_HOURS_WINDOW": "يمكنك فقط الرد على هذه المحادثة خلال {hours} ساعات",
     "NOT_ASSIGNED_TO_YOU": "لم يتم تعيين هذه المحادثة لك. هل ترغب في تعيين هذه المحادثة لنفسك؟",
     "ASSIGN_TO_ME": "إسناد لي",
-    "BOT_HANDOFF_MESSAGE": "You are responding to a conversation which is currently handled by an assistant or a bot.",
-    "BOT_HANDOFF_ACTION": "Mark open and assign to you",
-    "BOT_HANDOFF_REOPEN_ACTION": "Mark conversation open",
-    "BOT_HANDOFF_SUCCESS": "Conversation has been handed over to you",
-    "BOT_HANDOFF_ERROR": "Failed to take over the conversation. Please try again.",
+    "BOT_HANDOFF_MESSAGE": "أنت ترد على محادثة يتعامل معها حالياً مساعد أو روبوت.",
+    "BOT_HANDOFF_ACTION": "تحديد كمفتوحة وإسنادها لك",
+    "BOT_HANDOFF_REOPEN_ACTION": "تحديد المحادثة كمفتوحة",
+    "BOT_HANDOFF_SUCCESS": "تم تمرير المحادثة إليك",
+    "BOT_HANDOFF_ERROR": "فشل في تولي المحادثة. الرجاء المحاولة مرة أخرى.",
     "TWILIO_WHATSAPP_CAN_REPLY": "يمكنك فقط الرد على هذه المحادثة باستخدام رسالة قالب بسبب",
     "TWILIO_WHATSAPP_24_HOURS_WINDOW": "قيد نافذة الـ 24 ساعة",
-    "OLD_INSTAGRAM_INBOX_REPLY_BANNER": "This Instagram account was migrated to the new Instagram channel inbox. All new messages will show up there. You won’t be able to send messages from this conversation anymore.",
+    "OLD_INSTAGRAM_INBOX_REPLY_BANNER": "تم ترحيل هذا الحساب إلى صندوق الوارد الجديد لقناة Instagram. جميع الرسائل الجديدة ستظهر هناك. لن تتمكن من إرسال رسائل من هذه المحادثة بعد الآن.",
     "REPLYING_TO": "أنت ترد على:",
     "REMOVE_SELECTION": "إزالة التحديد",
     "DOWNLOAD": "تحميل",
     "UNKNOWN_FILE_TYPE": "ملف غير معروف",
-    "SAVE_CONTACT": "Save Contact",
-    "NO_CONTENT": "No content to display",
+    "SAVE_CONTACT": "حفظ جهة الاتصال",
+    "NO_CONTENT": "لا يوجد محتوى لعرضه",
     "SHARED_ATTACHMENT": {
-      "CONTACT": "{sender} has shared a contact",
-      "LOCATION": "{sender} has shared a location",
-      "FILE": "{sender} has shared a file",
+      "CONTACT": "شارك {sender} جهة اتصال",
+      "LOCATION": "شارك {sender} موقعًا",
+      "FILE": "شارك {sender} ملفًا",
       "MEETING": "بدأ {sender} اجتماعاً"
     },
     "UPLOADING_ATTACHMENTS": "جاري رفع المرفقات...",
     "REPLIED_TO_STORY": "رد على قصتك",
-    "UNSUPPORTED_MESSAGE": "This message is unsupported. You can view this message on the Facebook / Instagram app.",
+    "UNSUPPORTED_MESSAGE": "هذه الرسالة غير مدعومة. يمكنك مشاهدة هذه الرسالة على تطبيق فيسبوك / Instagram.",
     "UNSUPPORTED_MESSAGE_FACEBOOK": "هذه الرسالة غير مدعومة، يمكنك مشاهدة هذه الرسالة على تطبيق فيسبوك (Messenger).",
     "UNSUPPORTED_MESSAGE_INSTAGRAM": "هذه الرسالة غير مدعومة، يمكنك عرض هذه الرسالة على تطبيق Instagram.",
     "UNSUPPORTED_MESSAGE_TIKTOK": "هذه الرسالة غير مدعومة. يمكنك مشاهدة هذه الرسالة على تطبيق TikTok.",
-    "UNSUPPORTED_MESSAGE_WHATSAPP": "This message is unsupported. You can view this message on the WhatsApp app.",
+    "UNSUPPORTED_MESSAGE_WHATSAPP": "هذه الرسالة غير مدعومة. يمكنك مشاهدة هذه الرسالة على تطبيق WhatsApp.",
     "SUCCESS_DELETE_MESSAGE": "تم حذف الرسالة بنجاح",
     "FAIL_DELETE_MESSSAGE": "تعذر حذف الرسالة! حاول مرة أخرى",
     "NO_RESPONSE": "لا توجد استجابة",
-    "RESPONSE": "Response",
+    "RESPONSE": "رد",
     "RATING_TITLE": "التقييم",
     "FEEDBACK_TITLE": "الملاحظات",
     "REPLY_MESSAGE_NOT_FOUND": "الرسالة غير متوفرة",
@@ -76,46 +76,46 @@
       "LABELS_COUNT": "{count} علامة"
     },
     "VOICE_CALL": {
-      "INCOMING_CALL": "Incoming call",
-      "OUTGOING_CALL": "Outgoing call",
-      "CALL_IN_PROGRESS": "Call in progress",
-      "NO_ANSWER": "No answer",
-      "NO_ANSWER_OUTBOUND_LABEL": "No answer",
-      "NO_ANSWER_OUTBOUND_SUBTEXT": "Contact didn't pick up",
-      "MISSED_CALL": "Missed call",
-      "MISSED_CALL_INBOUND_SUBTEXT": "No agent picked up",
-      "MISSED_CALL_DECLINED_BY": "Declined by {agentName}",
-      "CALL_ENDED": "Call ended",
-      "HANDLED_BY": "Handled by {agentName}",
-      "NOT_ANSWERED_YET": "Not answered yet",
-      "CALLING": "Calling…",
-      "THEY_ANSWERED": "They answered",
-      "YOU_ANSWERED": "You answered",
-      "AGENT_ANSWERED": "{agentName} answered",
+      "INCOMING_CALL": "مكالمة واردة",
+      "OUTGOING_CALL": "مكالمة صادرة",
+      "CALL_IN_PROGRESS": "مكالمة جارية",
+      "NO_ANSWER": "لم يُرد",
+      "NO_ANSWER_OUTBOUND_LABEL": "لم يُرد",
+      "NO_ANSWER_OUTBOUND_SUBTEXT": "جهة الاتصال لم ترد",
+      "MISSED_CALL": "مكالمة فائتة",
+      "MISSED_CALL_INBOUND_SUBTEXT": "لم يرد أي وكيل",
+      "MISSED_CALL_DECLINED_BY": "تم رفضها من قبل {agentName}",
+      "CALL_ENDED": "انتهت المكالمة",
+      "HANDLED_BY": "تم التعامل معها من قبل {agentName}",
+      "NOT_ANSWERED_YET": "لم يتم الرد بعد",
+      "CALLING": "جارٍ الاتصال...",
+      "THEY_ANSWERED": "ردّوا",
+      "YOU_ANSWERED": "أنت أجبت",
+      "AGENT_ANSWERED": "ردّ {agentName}",
       "JOIN_CALL": "انضم إلى المكالمة",
-      "CALL_BACK": "Call back",
-      "TRANSCRIPT_SHOW_MORE": "Show more",
-      "TRANSCRIPT_SHOW_LESS": "Show less"
+      "CALL_BACK": "الاتصال مرة أخرى",
+      "TRANSCRIPT_SHOW_MORE": "عرض المزيد",
+      "TRANSCRIPT_SHOW_LESS": "عرض أقل"
     },
     "HEADER": {
       "RESOLVE_ACTION": "حل المحادثة",
       "REOPEN_ACTION": "إعادة فتح",
       "OPEN_ACTION": "فتح",
-      "MORE_ACTIONS": "More actions",
+      "MORE_ACTIONS": "إجراءات إضافية",
       "OPEN": "المزيد",
       "CLOSE": "أغلق",
       "DETAILS": "التفاصيل",
-      "COPY_ID_SUCCESS": "Conversation ID copied to clipboard",
+      "COPY_ID_SUCCESS": "تم نسخ معرف المحادثة إلى الحافظة",
       "SNOOZED_UNTIL": "غفوة حتى",
       "SNOOZED_UNTIL_TOMORROW": "تأجيل حتى الغد",
       "SNOOZED_UNTIL_NEXT_WEEK": "تأجيل حتى الأسبوع القادم",
       "SNOOZED_UNTIL_NEXT_REPLY": "تأجيل حتى الرد التالي",
-      "WHATSAPP_CALL": "Start WhatsApp call",
-      "WHATSAPP_CALL_FAILED": "Could not start the WhatsApp call.",
-      "VOICE_CALL": "Start call",
-      "VOICE_CALL_FAILED": "Could not start the call.",
-      "WHATSAPP_CALL_PERMISSION_REQUESTED": "Sent a call permission request to the contact. Try again once they accept.",
-      "WHATSAPP_CALL_PERMISSION_PENDING": "Call permission request already sent recently. Try again once the contact accepts.",
+      "WHATSAPP_CALL": "بدء مكالمة WhatsApp",
+      "WHATSAPP_CALL_FAILED": "تعذر بدء مكالمة WhatsApp.",
+      "VOICE_CALL": "بدء مكالمة",
+      "VOICE_CALL_FAILED": "تعذر بدء المكالمة.",
+      "WHATSAPP_CALL_PERMISSION_REQUESTED": "تم إرسال طلب إذن المكالمة إلى جهة الاتصال. حاول مرة أخرى بعد قبولهم.",
+      "WHATSAPP_CALL_PERMISSION_PENDING": "تم إرسال طلب إذن المكالمة مؤخراً. حاول مرة أخرى بعد قبول جهة الاتصال.",
       "SLA_STATUS": {
         "FRT": "FRT {status}",
         "NRT": "NRT {status}",
@@ -161,8 +161,8 @@
       }
     },
     "DELETE_CONVERSATION": {
-      "TITLE": "Delete conversation #{conversationId}",
-      "DESCRIPTION": "Are you sure you want to delete this conversation?",
+      "TITLE": "حذف المحادثة #{conversationId}",
+      "DESCRIPTION": "هل أنت متأكد من أنك تريد حذف هذه المحادثة؟",
       "CONFIRM": "حذف"
     },
     "CARD_CONTEXT_MENU": {
@@ -181,10 +181,10 @@
       "ASSIGN_LABEL": "إضافة وسم",
       "AGENTS_LOADING": "جاري جلب الوكلاء...",
       "ASSIGN_TEAM": "تعيين فريق",
-      "DELETE": "Delete conversation",
-      "OPEN_IN_NEW_TAB": "Open in new tab",
-      "COPY_LINK": "Copy conversation link",
-      "COPY_LINK_SUCCESS": "Conversation link copied to clipboard",
+      "DELETE": "حذف المحادثة",
+      "OPEN_IN_NEW_TAB": "فتح في علامة تبويب جديدة",
+      "COPY_LINK": "نسخ رابط المحادثة",
+      "COPY_LINK_SUCCESS": "تم نسخ رابط المحادثة إلى الحافظة",
       "API": {
         "AGENT_ASSIGNMENT": {
           "SUCCESFUL": "معرف المحادثة {conversationId} تم تعيينه لـ \"{agentName}\"",
@@ -195,8 +195,8 @@
           "FAILED": "تعذر تعيين التسمية. الرجاء المحاولة مرة أخرى."
         },
         "LABEL_REMOVAL": {
-          "SUCCESFUL": "Removed label #{labelName} from conversation id {conversationId}",
-          "FAILED": "Couldn't remove label. Please try again."
+          "SUCCESFUL": "تم إزالة الوسم #{labelName} من معرف المحادثة {conversationId}",
+          "FAILED": "تعذر إزالة الوسم. الرجاء المحاولة مرة أخرى."
         },
         "TEAM_ASSIGNMENT": {
           "SUCCESFUL": "الفريق المعين \"{team}\" لمعرف المحادثة {conversationId}",
@@ -210,9 +210,9 @@
       "DISABLE_SIGN_TOOLTIP": "تعطيل التوقيع",
       "MSG_INPUT": "زر Shift + Enter لإضافة سطر جديد. ابدأ بزر / للاختيار من الردود الجاهزة.",
       "PRIVATE_MSG_INPUT": "زر Shift + Enter لإضافة سطر جديد. سيكون هذا مرئياً للوكلاء فقط",
-      "MESSAGING_RESTRICTED": "You cannot reply to this conversation",
-      "MESSAGING_RESTRICTED_WHATSAPP": "You can only reply using a template message due to 24-hour message window restriction",
-      "MESSAGING_RESTRICTED_API": "You can only reply using a template message due to message window restriction",
+      "MESSAGING_RESTRICTED": "لا يمكنك الرد على هذه المحادثة",
+      "MESSAGING_RESTRICTED_WHATSAPP": "يمكنك فقط الرد باستخدام رسالة قالب بسبب قيد نافذة الرسالة لمدة 24 ساعة",
+      "MESSAGING_RESTRICTED_API": "يمكنك فقط الرد باستخدام رسالة قالب بسبب قيد نافذة الرسالة",
       "MESSAGE_SIGNATURE_NOT_CONFIGURED": "لم يتم تكوين توقيع الرسالة، الرجاء تكوينه في إعدادات الملف الشخصي.",
       "COPILOT_MSG_INPUT": "إعطاء copilot أوامر إضافية، أو السؤال عن أي شيء آخر... اضغط على مفتاح الإدخال لإرسال المتابعة",
       "CLICK_HERE": "انقر هنا للتحديث",
@@ -231,7 +231,7 @@
       "TIP_AUDIORECORDER_ICON": "تسجيل الصوت",
       "TIP_AUDIORECORDER_PERMISSION": "السماح بالوصول إلى الصوت",
       "TIP_AUDIORECORDER_ERROR": "تعذر فتح الصوت",
-      "AUDIO_CONVERSION_FAILED": "Audio conversion failed. Please try again.",
+      "AUDIO_CONVERSION_FAILED": "فشل تحويل الصوت. الرجاء المحاولة مرة أخرى.",
       "DRAG_DROP": "اسحب و أسقط هنا للإرفاق",
       "START_AUDIO_RECORDING": "بدء التسجيل الصوتي",
       "STOP_AUDIO_RECORDING": "إيقاف التسجيل الصوتي",
@@ -259,11 +259,11 @@
         }
       },
       "QUOTED_REPLY": {
-        "ENABLE_TOOLTIP": "Include quoted email thread",
-        "DISABLE_TOOLTIP": "Don't include quoted email thread",
-        "REMOVE_PREVIEW": "Remove quoted email thread",
-        "COLLAPSE": "Collapse preview",
-        "EXPAND": "Expand preview"
+        "ENABLE_TOOLTIP": "تضمين سلسلة البريد الإلكتروني المقتبسة",
+        "DISABLE_TOOLTIP": "عدم تضمين سلسلة البريد الإلكتروني المقتبسة",
+        "REMOVE_PREVIEW": "إزالة سلسلة البريد الإلكتروني المقتبسة",
+        "COLLAPSE": "طي المعاينة",
+        "EXPAND": "توسيع المعاينة"
       }
     },
     "VISIBLE_TO_AGENTS": "ملاحظة خاصة: مرئية فقط لك ولأعضاء فريقك",
@@ -274,15 +274,15 @@
     "ASSIGN_LABEL_SUCCESFUL": "تم تعيين الوسم بنجاح",
     "ASSIGN_LABEL_FAILED": "فشل تعيين الوسم",
     "CHANGE_TEAM": "تم تغيير فريق المحادثة",
-    "SUCCESS_DELETE_CONVERSATION": "Conversation deleted successfully",
-    "FAIL_DELETE_CONVERSATION": "Couldn't delete conversation! Try again",
+    "SUCCESS_DELETE_CONVERSATION": "تم حذف المحادثة بنجاح",
+    "FAIL_DELETE_CONVERSATION": "تعذر حذف المحادثة! حاول مرة أخرى",
     "FILE_SIZE_LIMIT": "حجم الملف يتجاوز حد الاقصى وهو {MAXIMUM_SUPPORTED_FILE_UPLOAD_SIZE}",
     "FILE_TYPE_NOT_SUPPORTED": "هذا النوع من الملفات {fileName} غير مدعوم في هذه المحادثة",
     "MESSAGE_ERROR": "غير قادر على إرسال هذه الرسالة، الرجاء المحاولة مرة أخرى لاحقاً",
     "SENT_BY": "أرسلت بواسطة:",
     "BOT": "رد آلي",
     "NATIVE_APP": "تطبيق الجوال",
-    "NATIVE_APP_ADVISORY": "تم إرسال هذه الرسالة من تطبيق الجوال. رد من Chatwoot للحفاظ على نافذة الرسالة.",
+    "NATIVE_APP_ADVISORY": "تم إرسال هذه الرسالة من تطبيق الجوال. رد من NexaDesk للحفاظ على نافذة الرسالة.",
     "SEND_FAILED": "تعذر إرسال الرسالة! حاول مرة أخرى",
     "TRY_AGAIN": "إعادة المحاولة",
     "ASSIGNMENT": {
@@ -319,10 +319,10 @@
       "DISMISS_CALL": "تجاهل",
       "JOIN_CALL": "انضم إلى المكالمة",
       "END_CALL": "إنهاء المكالمة",
-      "MUTE": "Mute mic",
-      "UNMUTE": "Unmute mic",
-      "VIEW_CHAT_HISTORY": "View chat history",
-      "GO_TO_CONVERSATION": "Go to conversation thread"
+      "MUTE": "كتم الميكروفون",
+      "UNMUTE": "إلغاء كتم الميكروفون",
+      "VIEW_CHAT_HISTORY": "عرض سجل المحادثة",
+      "GO_TO_CONVERSATION": "الانتقال إلى سلسلة المحادثة"
     }
   },
   "EMAIL_TRANSCRIPT": {
@@ -332,7 +332,7 @@
     "CANCEL": "إلغاء",
     "SEND_EMAIL_SUCCESS": "تم إرسال نص المحادثة بنجاح",
     "SEND_EMAIL_ERROR": "حدث خطأ، الرجاء المحاولة مرة أخرى",
-    "SEND_EMAIL_PAYMENT_REQUIRED": "Email transcript is not available on your current plan. Please upgrade to use this feature.",
+    "SEND_EMAIL_PAYMENT_REQUIRED": "نسخة المحادثة عبر البريد الإلكتروني غير متوفرة في خطتك الحالية. الرجاء الترقية لاستخدام هذه الميزة.",
     "FORM": {
       "SEND_TO_CONTACT": "إرسال نص المحادثة إلى العميل",
       "SEND_TO_AGENT": "إرسال نص المحادثة إلى وكيل خدمة العملاء المعين",
@@ -383,42 +383,42 @@
       "CONVERSATION_ACTIONS": "إجراءات المحادثة",
       "CONVERSATION_LABELS": "وسوم المحادثة",
       "CONVERSATION_INFO": "معلومات المحادثة",
-      "CONTACT_NOTES": "Contact Notes",
+      "CONTACT_NOTES": "ملاحظات جهة الاتصال",
       "CONTACT_ATTRIBUTES": "سمات جهة الاتصال",
       "PREVIOUS_CONVERSATION": "المحادثات السابقة",
       "MACROS": "ماكروس",
-      "LINEAR_ISSUES": "Linked Linear Issues",
-      "SHOPIFY_ORDERS": "Shopify Orders",
-      "SHARED_FILES": "Attachments"
+      "LINEAR_ISSUES": "مشكلات Linear المرتبطة",
+      "SHOPIFY_ORDERS": "طلبات Shopify",
+      "SHARED_FILES": "المرفقات"
     },
     "SHARED_FILES": {
-      "EMPTY": "No attachments yet",
-      "DOWNLOAD": "Download file",
-      "DOWNLOAD_ERROR": "Could not download the file. Please try again.",
-      "MEDIA_HEADING": "Media",
-      "FILES_HEADING": "Files",
+      "EMPTY": "لا توجد مرفقات بعد",
+      "DOWNLOAD": "تنزيل الملف",
+      "DOWNLOAD_ERROR": "تعذر تنزيل الملف. الرجاء المحاولة مرة أخرى.",
+      "MEDIA_HEADING": "الوسائط",
+      "FILES_HEADING": "الملفات",
       "VIEW_ALL": "عرض الكل",
-      "SHOW_LESS": "Show less",
+      "SHOW_LESS": "عرض أقل",
       "MORE_COUNT": "+{count}",
-      "UNTITLED_FILE": "Untitled file"
+      "UNTITLED_FILE": "ملف بدون عنوان"
     },
     "SHOPIFY": {
-      "ORDER_ID": "Order #{id}",
-      "ERROR": "Error loading orders",
-      "NO_SHOPIFY_ORDERS": "No orders found",
+      "ORDER_ID": "طلب #{id}",
+      "ERROR": "خطأ في تحميل الطلبات",
+      "NO_SHOPIFY_ORDERS": "لم يتم العثور على طلبات",
       "FINANCIAL_STATUS": {
         "PENDING": "معلق",
-        "AUTHORIZED": "Authorized",
-        "PARTIALLY_PAID": "Partially Paid",
-        "PAID": "Paid",
-        "PARTIALLY_REFUNDED": "Partially Refunded",
-        "REFUNDED": "Refunded",
-        "VOIDED": "Voided"
+        "AUTHORIZED": "مصرّح",
+        "PARTIALLY_PAID": "مدفوع جزئياً",
+        "PAID": "مدفوع",
+        "PARTIALLY_REFUNDED": "مسترجع جزئياً",
+        "REFUNDED": "مسترجع",
+        "VOIDED": "ملغي"
       },
       "FULFILLMENT_STATUS": {
-        "FULFILLED": "Fulfilled",
-        "PARTIALLY_FULFILLED": "Partially Fulfilled",
-        "UNFULFILLED": "Unfulfilled"
+        "FULFILLED": "مكتمل",
+        "PARTIALLY_FULFILLED": "مكتمل جزئياً",
+        "UNFULFILLED": "غير مكتمل"
       }
     }
   },
@@ -450,7 +450,7 @@
     "BCC": "نسخة خفية من البريد",
     "CC": "نسخة من البريد",
     "SUBJECT": "الموضوع",
-    "EXPAND": "Expand email"
+    "EXPAND": "توسيع البريد الإلكتروني"
   },
   "CONVERSATION_PARTICIPANTS": {
     "SIDEBAR_MENU_TITLE": "المشاركة",
@@ -477,14 +477,14 @@
     "NO_TRANSLATIONS_AVAILABLE": "لا توجد ترجمات لهذا المحتوى"
   },
   "TYPING": {
-    "ONE": "{user} is typing",
-    "TWO": "{user} and {secondUser} are typing",
-    "MULTIPLE": "{user} and {count} others are typing"
+    "ONE": "{user} يكتب",
+    "TWO": "{user} و {secondUser} يكتبون",
+    "MULTIPLE": "{user} و {count} آخرون يكتبون"
   },
   "COPILOT": {
-    "TRY_THESE_PROMPTS": "Try these prompts"
+    "TRY_THESE_PROMPTS": "جرّب هذه الأوامر"
   },
   "GALLERY_VIEW": {
-    "ERROR_DOWNLOADING": "Unable to download attachment. Please try again"
+    "ERROR_DOWNLOADING": "تعذر تنزيل المرفق. الرجاء المحاولة مرة أخرى"
   }
 }
