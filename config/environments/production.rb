@@ -56,13 +56,13 @@ Rails.application.configure do
   config.cache_store = :redis_cache_store, {
     url: ENV.fetch('REDIS_URL', 'redis://127.0.0.1:6379'),
     password: ENV.fetch('REDIS_PASSWORD', nil).presence,
-    namespace: 'nexadesk_cache',
+    namespace: 'corechat_cache',
     expires_in: 1.day
   }
 
   # Use a real queuing backend for Active Job (and separate queues per environment)
   config.active_job.queue_adapter = :sidekiq
-  # config.active_job.queue_name_prefix = "NexaDesk_#{Rails.env}"
+  # config.active_job.queue_name_prefix = "CoreChat_#{Rails.env}"
 
   # Enable locale fallbacks for I18n (makes lookups for any locale fall back to
   # the I18n.default_locale when a translation cannot be found).

@@ -766,7 +766,7 @@
       "CONFIRM_BUTTON_LABEL": "إنشاء",
       "NAME": {
         "LABEL": "الاسم",
-        "PLACEHOLDER": "User Guide | NexaDesk",
+        "PLACEHOLDER": "User Guide | CoreChat",
         "MESSAGE": "اختر اسماً لبوابتك.",
         "ERROR": "الاسم مطلوب"
       },

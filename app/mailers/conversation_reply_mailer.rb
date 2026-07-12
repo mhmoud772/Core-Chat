@@ -6,7 +6,7 @@ class ConversationReplyMailer < ApplicationMailer
   include ConversationReplyMailerHelper
   include ReferencesHeaderBuilder
   include EmailAddressParseable
-  default from: ENV.fetch('MAILER_SENDER_EMAIL', 'NexaDesk <accounts@nexadesk.com>')
+  default from: ENV.fetch('MAILER_SENDER_EMAIL', 'CoreChat <accounts@corechat.com>')
   layout :choose_layout
 
   def reply_with_summary(conversation, last_queued_id)

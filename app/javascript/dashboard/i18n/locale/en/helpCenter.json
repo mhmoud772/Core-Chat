@@ -784,7 +784,7 @@
       "CONFIRM_BUTTON_LABEL": "Create",
       "NAME": {
         "LABEL": "Name",
-        "PLACEHOLDER": "User Guide | NexaDesk",
+        "PLACEHOLDER": "User Guide | CoreChat",
         "MESSAGE": "Choose an name for your portal.",
         "ERROR": "Name is required"
       },

@@ -18,7 +18,7 @@
     <circle cx="150" cy="95" r="10" fill="#0F172A"/>
   </g>
 
-  <!-- Text: NexaDesk -->
+  <!-- Text: CoreChat -->
   <text x="280" y="190" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="120" font-weight="700" fill="#3B82F6">
     Nexa<tspan fill="#E2E8F0">Desk</tspan>
   </text>

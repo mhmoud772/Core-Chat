@@ -142,7 +142,7 @@
   enabled: false
   premium: true
 - name: chatwoot_v4
-  display_name: NexaDesk V4
+  display_name: CoreChat V4
   enabled: true
 - name: captain_v1_action_classifier
   display_name: Captain V1 Action Classifier
@@ -150,7 +150,7 @@
   premium: true
   chatwoot_internal: true
 - name: contact_chatwoot_support_team
-  display_name: Contact NexaDesk Support Team
+  display_name: Contact CoreChat Support Team
   enabled: true
   chatwoot_internal: true
 - name: shopify_integration
