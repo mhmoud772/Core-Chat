@@ -2,7 +2,6 @@
 // utils and composables
 import { login } from '../../api/auth';
 import { mapGetters } from 'vuex';
-import { useAlert } from 'dashboard/composables';
 import { required, email } from '@vuelidate/validators';
 import { useVuelidate } from '@vuelidate/core';
 import { SESSION_STORAGE_KEYS } from 'dashboard/constants/sessionStorage';
@@ -22,6 +21,7 @@ const ERROR_MESSAGES = {
 
 const IMPERSONATION_URL_SEARCH_KEY = 'impersonation';
 const USER_NOT_CONFIRMED_ERROR_CODE = 'user_not_confirmed';
+const RTL_LOCALES = ['ar', 'fa', 'he', 'ur'];
 
 export default {
   components: {
@@ -57,6 +57,7 @@ export default {
       mfaRequired: false,
       mfaToken: null,
       showPassword: false,
+      currentLocale: window.chatwootConfig.selectedLocale || 'en',
     };
   },
   validations() {
@@ -74,6 +75,12 @@ export default {
   },
   computed: {
     ...mapGetters({ globalConfig: 'globalConfig/get' }),
+    isRTL() {
+      return RTL_LOCALES.includes(this.currentLocale);
+    },
+    appDir() {
+      return this.isRTL ? 'rtl' : 'ltr';
+    },
     allowedLoginMethods() {
       return window.chatwootConfig.allowedLoginMethods || ['email'];
     },
@@ -97,7 +104,8 @@ export default {
     if (this.authError) {
       const messageKey = ERROR_MESSAGES[this.authError] ?? 'LOGIN.API.UNAUTH';
       const translatedMessage = this.getTranslatedMessage(messageKey);
-      useAlert(translatedMessage);
+      this.loginApi.hasErrored = true;
+      this.loginApi.message = translatedMessage;
       this.requestIdleCallbackPolyfill(() => {
         const { query } = this.$route;
         this.$router.replace({ query: { ...query, error: undefined } });
@@ -126,7 +134,7 @@ export default {
     showAlertMessage(message) {
       this.loginApi.showLoading = false;
       this.loginApi.message = message;
-      useAlert(this.loginApi.message);
+      this.loginApi.hasErrored = true;
     },
     handleImpersonation() {
       const urlParams = new URLSearchParams(window.location.search);
@@ -135,8 +143,19 @@ export default {
         SessionStorage.set(SESSION_STORAGE_KEYS.IMPERSONATION_USER, true);
       }
     },
+    switchLocale(locale) {
+      this.currentLocale = locale;
+      document.documentElement.lang = locale;
+      document.documentElement.dir = RTL_LOCALES.includes(locale)
+        ? 'rtl'
+        : 'ltr';
+      if (window.chatwootConfig) {
+        window.chatwootConfig.selectedLocale = locale;
+      }
+    },
     submitLogin() {
       this.loginApi.hasErrored = false;
+      this.loginApi.message = '';
       this.loginApi.showLoading = true;
 
       const credentials = {
@@ -175,14 +194,15 @@ export default {
             window.location = '/app/login';
           }
           this.loginApi.hasErrored = true;
-          this.showAlertMessage(
-            response?.message || this.$t('LOGIN.API.UNAUTH')
-          );
+          this.loginApi.message =
+            response?.message || this.$t('LOGIN.API.UNAUTH');
+          this.loginApi.showLoading = false;
         });
     },
     submitFormLogin() {
       if (this.v$.credentials.email.$invalid && !this.email) {
-        this.showAlertMessage(this.$t('LOGIN.EMAIL.ERROR'));
+        this.loginApi.hasErrored = true;
+        this.loginApi.message = this.$t('LOGIN.EMAIL.ERROR');
         return;
       }
 
@@ -206,6 +226,7 @@ export default {
 
 <template>
   <main
+    :dir="appDir"
     class="login-bg relative flex items-center justify-center min-h-screen overflow-hidden px-4 py-12"
   >
     <!-- Animated gradient orbs -->
@@ -216,190 +237,320 @@ export default {
     <!-- Noise texture overlay -->
     <div class="login-noise" />
 
-    <!-- Glass card -->
+    <!-- Two-column layout wrapper -->
     <div
-      class="login-card relative z-10 w-full max-w-md rounded-2xl p-8 sm:p-10"
-      :class="{ 'login-card-shake': loginApi.hasErrored }"
+      class="relative z-10 w-full max-w-5xl mx-auto flex flex-col lg:flex-row items-center gap-12"
     >
-      <!-- Logo -->
-      <div class="flex items-center justify-center mb-8 gap-2.5">
+      <!-- Left: Branding panel (hidden on small screens) -->
+      <div class="hidden lg:flex flex-col flex-1 items-start pe-8">
         <img
           :src="globalConfig.logo"
           :alt="globalConfig.installationName"
-          class="h-9 w-auto"
+          class="h-10 w-auto mb-10"
         />
-      </div>
-
-      <!-- Title -->
-      <div class="text-center mb-8">
-        <h1 class="text-2xl font-bold text-slate-900 mb-2 leading-tight">
-          {{ replaceInstallationName($t('LOGIN.TITLE')) }}
-        </h1>
-        <p class="text-sm text-slate-500 leading-relaxed">
-          {{ $t('LOGIN.SUBTITLE') }}
+        <h2 class="text-3xl font-bold text-slate-900 leading-tight mb-4">
+          {{ $t('LOGIN.BRANDING.TAGLINE') }}
+        </h2>
+        <p class="text-base text-slate-500 leading-relaxed mb-8 max-w-md">
+          {{ $t('LOGIN.BRANDING.SUBTAGLINE') }}
         </p>
-      </div>
 
-      <!-- MFA Verification Section -->
-      <div v-if="mfaRequired" class="mt-6">
-        <MfaVerification
-          :mfa-token="mfaToken"
-          @verified="handleMfaVerified"
-          @cancel="handleMfaCancel"
-        />
-      </div>
-
-      <!-- Regular Login Section -->
-      <div v-else>
-        <div v-if="!email">
-          <form class="space-y-5" @submit.prevent="submitFormLogin">
-            <!-- Email -->
-            <div>
-              <label
-                for="login-email"
-                class="block text-[13.5px] font-medium text-slate-700 mb-2"
+        <!-- Feature list -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div
+              class="flex-shrink-0 w-8 h-8 rounded-lg bg-[#000080]/10 flex items-center justify-center"
+            >
+              <svg
+                class="w-4 h-4 text-[#000080]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
               >
-                {{ $t('LOGIN.EMAIL.LABEL') }}
-              </label>
-              <input
-                id="login-email"
-                v-model="credentials.email"
-                type="email"
-                name="email_address"
-                autocomplete="email"
-                data-testid="email_input"
-                :tabindex="1"
-                required
-                :placeholder="$t('LOGIN.EMAIL.PLACEHOLDER')"
-                class="login-input w-full rounded-xl px-4 py-3 text-[14.5px]"
-                :class="[
-                  v$.credentials.email.$error ? 'login-input-error' : '',
-                ]"
-                @input="v$.credentials.email.$touch"
-              />
-              <p
-                v-if="v$.credentials.email.$error"
-                class="mt-1.5 text-xs text-red-500"
-              >
-                {{ $t('LOGIN.EMAIL.ERROR') }}
-              </p>
-            </div>
-
-            <!-- Password -->
-            <div>
-              <div class="flex items-center justify-between mb-2">
-                <label
-                  for="login-password"
-                  class="text-[13.5px] font-medium text-slate-700"
-                >
-                  {{ $t('LOGIN.PASSWORD.LABEL') }}
-                </label>
-                <router-link
-                  v-if="!globalConfig.disableUserProfileUpdate"
-                  to="auth/reset/password"
-                  class="text-[13px] text-blue-600 hover:text-blue-700 transition-colors"
-                  tabindex="4"
-                >
-                  {{ $t('LOGIN.FORGOT_PASSWORD') }}
-                </router-link>
-              </div>
-              <div class="relative">
-                <input
-                  id="login-password"
-                  v-model="credentials.password"
-                  :type="showPassword ? 'text' : 'password'"
-                  name="password"
-                  autocomplete="current-password"
-                  data-testid="password_input"
-                  required
-                  :tabindex="2"
-                  :placeholder="$t('LOGIN.PASSWORD.PLACEHOLDER')"
-                  class="login-input w-full rounded-xl px-4 py-3 pe-11 text-[14.5px]"
-                  :class="[
-                    v$.credentials.password.$error ? 'login-input-error' : '',
-                  ]"
-                  @input="v$.credentials.password.$touch"
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
                 />
-                <button
-                  type="button"
-                  class="login-toggle-pw absolute top-1/2 -translate-y-1/2 end-3 p-1 rounded-md"
-                  @click="togglePassword"
-                >
-                  <!-- Eye open -->
-                  <svg
-                    v-if="!showPassword"
-                    class="w-[18px] h-[18px]"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"
-                    />
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
-                    />
-                  </svg>
-                  <!-- Eye closed -->
-                  <svg
-                    v-else
-                    class="w-[18px] h-[18px]"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M3.98 8.223A10.477 10.477 0 0 0 1.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.451 10.451 0 0 1 12 4.5c4.756 0 8.773 3.162 10.065 7.498a10.522 10.522 0 0 1-4.293 5.774M6.228 6.228 3 3m3.228 3.228 3.65 3.65m7.894 7.894L21 21m-3.228-3.228-3.65-3.65m0 0a3 3 0 1 0-4.243-4.243m4.242 4.242L9.88 9.88"
-                    />
-                  </svg>
-                </button>
-              </div>
-              <p
-                v-if="v$.credentials.password.$error"
-                class="mt-1.5 text-xs text-red-500"
-              >
-                {{ $t('LOGIN.PASSWORD.ERROR') }}
-              </p>
+              </svg>
             </div>
-
-            <!-- Submit -->
-            <button
-              type="submit"
-              data-testid="submit_button"
-              :tabindex="3"
-              :disabled="loginApi.showLoading"
-              class="login-btn w-full rounded-xl py-3.5 text-[15px] font-semibold text-white flex items-center justify-center gap-2"
+            <span class="text-sm text-slate-600">
+              {{ $t('LOGIN.BRANDING.FEATURE_1') }}
+            </span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div
+              class="flex-shrink-0 w-8 h-8 rounded-lg bg-[#000080]/10 flex items-center justify-center"
             >
-              <div v-if="loginApi.showLoading" class="login-spinner" />
-              <span>{{ $t('LOGIN.SUBMIT') }}</span>
-            </button>
-          </form>
+              <svg
+                class="w-4 h-4 text-[#000080]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+            </div>
+            <span class="text-sm text-slate-600">
+              {{ $t('LOGIN.BRANDING.FEATURE_2') }}
+            </span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div
+              class="flex-shrink-0 w-8 h-8 rounded-lg bg-[#000080]/10 flex items-center justify-center"
+            >
+              <svg
+                class="w-4 h-4 text-[#000080]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                />
+              </svg>
+            </div>
+            <span class="text-sm text-slate-600">
+              {{ $t('LOGIN.BRANDING.FEATURE_3') }}
+            </span>
+          </div>
+        </div>
+      </div>
 
-          <!-- Signup link -->
-          <p
-            v-if="showSignupLink"
-            class="text-center mt-7 text-[13.5px] text-slate-500"
+      <!-- Right: Login card -->
+      <div
+        class="login-card w-full max-w-md rounded-2xl p-8 sm:p-10"
+        :class="{ 'login-card-shake': loginApi.hasErrored }"
+      >
+        <!-- Language switcher -->
+        <div class="flex justify-end mb-4">
+          <button
+            class="text-xs text-slate-400 hover:text-slate-600 transition-colors px-2 py-1 rounded-md hover:bg-slate-100"
+            @click="switchLocale(currentLocale === 'ar' ? 'en' : 'ar')"
           >
-            {{ $t('LOGIN.NO_ACCOUNT') }}
-            <router-link
-              to="auth/signup"
-              class="text-blue-600 hover:text-blue-700 font-medium transition-colors ms-1"
-            >
-              {{ $t('LOGIN.CREATE_NEW_ACCOUNT') }}
-            </router-link>
+            {{ currentLocale === 'ar' ? 'English' : 'عربي' }}
+          </button>
+        </div>
+
+        <!-- Logo (visible on small screens only) -->
+        <div class="flex items-center justify-center mb-8 gap-2.5 lg:hidden">
+          <img
+            :src="globalConfig.logo"
+            :alt="globalConfig.installationName"
+            class="h-9 w-auto"
+          />
+        </div>
+
+        <!-- Title -->
+        <div class="text-center mb-8">
+          <h1 class="text-2xl font-bold text-slate-900 mb-2 leading-tight">
+            {{ replaceInstallationName($t('LOGIN.TITLE')) }}
+          </h1>
+          <p class="text-sm text-slate-500 leading-relaxed">
+            {{ $t('LOGIN.SUBTITLE') }}
           </p>
         </div>
-        <div v-else class="flex items-center justify-center py-12">
-          <Spinner color-scheme="primary" size="" />
+
+        <!-- Inline error alert -->
+        <transition name="fade">
+          <div
+            v-if="loginApi.hasErrored && loginApi.message"
+            class="flex items-center gap-3 bg-red-50 border border-red-200 rounded-xl px-4 py-3 mb-6"
+          >
+            <svg
+              class="w-5 h-5 text-red-500 flex-shrink-0"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"
+              />
+            </svg>
+            <p class="text-sm text-red-600 leading-snug">
+              {{ loginApi.message }}
+            </p>
+          </div>
+        </transition>
+
+        <!-- MFA Verification Section -->
+        <div v-if="mfaRequired" class="mt-6">
+          <MfaVerification
+            :mfa-token="mfaToken"
+            @verified="handleMfaVerified"
+            @cancel="handleMfaCancel"
+          />
         </div>
+
+        <!-- Regular Login Section -->
+        <div v-else>
+          <div v-if="!email">
+            <form class="space-y-5" @submit.prevent="submitFormLogin">
+              <!-- Email -->
+              <div>
+                <label
+                  for="login-email"
+                  class="block text-[13.5px] font-medium text-slate-700 mb-2"
+                >
+                  {{ $t('LOGIN.EMAIL.LABEL') }}
+                </label>
+                <input
+                  id="login-email"
+                  v-model="credentials.email"
+                  type="email"
+                  name="email_address"
+                  autocomplete="email"
+                  data-testid="email_input"
+                  :tabindex="1"
+                  required
+                  :placeholder="$t('LOGIN.EMAIL.PLACEHOLDER')"
+                  class="login-input w-full rounded-xl px-4 py-3 text-[14.5px]"
+                  :class="[
+                    v$.credentials.email.$error ? 'login-input-error' : '',
+                  ]"
+                  @input="v$.credentials.email.$touch"
+                />
+                <p
+                  v-if="v$.credentials.email.$error"
+                  class="mt-1.5 text-xs text-red-500"
+                >
+                  {{ $t('LOGIN.EMAIL.ERROR') }}
+                </p>
+              </div>
+
+              <!-- Password -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label
+                    for="login-password"
+                    class="text-[13.5px] font-medium text-slate-700"
+                  >
+                    {{ $t('LOGIN.PASSWORD.LABEL') }}
+                  </label>
+                  <router-link
+                    v-if="!globalConfig.disableUserProfileUpdate"
+                    to="auth/reset/password"
+                    class="text-[13px] text-blue-600 hover:text-blue-700 transition-colors"
+                    tabindex="4"
+                  >
+                    {{ $t('LOGIN.FORGOT_PASSWORD') }}
+                  </router-link>
+                </div>
+                <div class="relative">
+                  <input
+                    id="login-password"
+                    v-model="credentials.password"
+                    :type="showPassword ? 'text' : 'password'"
+                    name="password"
+                    autocomplete="current-password"
+                    data-testid="password_input"
+                    required
+                    :tabindex="2"
+                    :placeholder="$t('LOGIN.PASSWORD.PLACEHOLDER')"
+                    class="login-input w-full rounded-xl px-4 py-3 pe-11 text-[14.5px]"
+                    :class="[
+                      v$.credentials.password.$error ? 'login-input-error' : '',
+                    ]"
+                    @input="v$.credentials.password.$touch"
+                  />
+                  <button
+                    type="button"
+                    class="login-toggle-pw absolute top-1/2 -translate-y-1/2 end-3 p-1 rounded-md"
+                    @click="togglePassword"
+                  >
+                    <svg
+                      v-if="!showPassword"
+                      class="w-[18px] h-[18px]"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"
+                      />
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                      />
+                    </svg>
+                    <svg
+                      v-else
+                      class="w-[18px] h-[18px]"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M3.98 8.223A10.477 10.477 0 0 0 1.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.451 10.451 0 0 1 12 4.5c4.756 0 8.773 3.162 10.065 7.498a10.522 10.522 0 0 1-4.293 5.774M6.228 6.228 3 3m3.228 3.228 3.65 3.65m7.894 7.894L21 21m-3.228-3.228-3.65-3.65m0 0a3 3 0 1 0-4.243-4.243m4.242 4.242L9.88 9.88"
+                      />
+                    </svg>
+                  </button>
+                </div>
+                <p
+                  v-if="v$.credentials.password.$error"
+                  class="mt-1.5 text-xs text-red-500"
+                >
+                  {{ $t('LOGIN.PASSWORD.ERROR') }}
+                </p>
+              </div>
+
+              <!-- Submit -->
+              <button
+                type="submit"
+                data-testid="submit_button"
+                :tabindex="3"
+                :disabled="loginApi.showLoading"
+                class="login-btn w-full rounded-xl py-3.5 text-[15px] font-semibold text-white flex items-center justify-center gap-2"
+              >
+                <div v-if="loginApi.showLoading" class="login-spinner" />
+                <span>{{ $t('LOGIN.SUBMIT') }}</span>
+              </button>
+            </form>
+
+            <!-- Signup link -->
+            <p
+              v-if="showSignupLink"
+              class="text-center mt-7 text-[13.5px] text-slate-500"
+            >
+              {{ $t('LOGIN.NO_ACCOUNT') }}
+              <router-link
+                to="auth/signup"
+                class="text-blue-600 hover:text-blue-700 font-medium transition-colors ms-1"
+              >
+                {{ $t('LOGIN.CREATE_NEW_ACCOUNT') }}
+              </router-link>
+            </p>
+          </div>
+          <div v-else class="flex items-center justify-center py-12">
+            <Spinner color-scheme="primary" size="" />
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <p class="text-center mt-8 text-xs text-slate-400">
+          {{
+            $t('LOGIN.BRANDING.COPYRIGHT', { year: new Date().getFullYear() })
+          }}
+        </p>
       </div>
     </div>
   </main>
@@ -554,6 +705,19 @@ export default {
   80% {
     transform: translateX(4px);
   }
+}
+
+/* ── Error fade transition ── */
+.fade-enter-active,
+.fade-leave-active {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(-4px);
 }
 
 /* ── Input fields ── */

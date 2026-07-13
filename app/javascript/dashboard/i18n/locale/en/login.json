@@ -27,12 +27,13 @@
     "NO_ACCOUNT": "Don't have an account?",
     "SUBMIT": "Login",
     "BRANDING": {
-      "TAGLINE": "Streamline your customer conversations.",
-      "SUBTAGLINE": "One platform, every channel.",
+      "TAGLINE": "Powerful Customer Conversations",
+      "SUBTAGLINE": "One platform, every channel. Manage customer conversations efficiently across all channels.",
       "FEATURE_1": "Multi-channel inbox management",
       "FEATURE_2": "Real-time team collaboration",
       "FEATURE_3": "Powerful analytics & automation",
-      "FOOTER": "All rights reserved."
+      "FOOTER": "All rights reserved.",
+      "COPYRIGHT": "CoreChat © {year}. All rights reserved."
     },
     "SAML": {
       "LABEL": "Login via SSO",

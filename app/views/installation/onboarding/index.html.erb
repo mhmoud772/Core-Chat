@@ -1,79 +1,193 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
   <head>
-    <title>SuperAdmin | CoreChat</title>
+    <title>CoreChat | إعداد الحساب</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <%= vite_client_tag %>
     <%= vite_javascript_tag 'superadmin' %>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
+        min-height: 100vh;
+        overflow-x: hidden;
+        background: linear-gradient(160deg, #f0f4f8 0%, #e8edf5 40%, #f8fafc 100%);
+      }
+
+      /* ── Animated gradient orbs ── */
+      .onb-orb { position: fixed; border-radius: 50%; filter: blur(80px); pointer-events: none; will-change: transform; }
+      .onb-orb-1 { width: 600px; height: 600px; background: radial-gradient(circle, rgba(0,0,128,0.08) 0%, transparent 70%); top: -10%; right: -5%; animation: onbFloat1 24s ease-in-out infinite; }
+      .onb-orb-2 { width: 500px; height: 500px; background: radial-gradient(circle, rgba(99,102,241,0.06) 0%, transparent 70%); bottom: -15%; left: -8%; animation: onbFloat2 28s ease-in-out infinite; }
+      .onb-orb-3 { width: 350px; height: 350px; background: radial-gradient(circle, rgba(59,130,246,0.05) 0%, transparent 70%); top: 50%; right: 60%; animation: onbFloat3 20s ease-in-out infinite; }
+
+      @keyframes onbFloat1 { 0%,100%{transform:translate(0,0) scale(1)} 33%{transform:translate(-60px,40px) scale(1.05)} 66%{transform:translate(30px,70px) scale(0.95)} }
+      @keyframes onbFloat2 { 0%,100%{transform:translate(0,0) scale(1)} 33%{transform:translate(50px,-30px) scale(1.08)} 66%{transform:translate(-40px,-50px) scale(0.92)} }
+      @keyframes onbFloat3 { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(40px,30px) scale(1.1)} }
+
+      /* ── Noise overlay ── */
+      .onb-noise::after { content:''; position:fixed; inset:0; opacity:0.015; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); background-size:128px 128px; pointer-events:none; z-index:1; }
+
+      /* ── Glass card ── */
+      .onb-card {
+        background: rgba(255,255,255,0.85);
+        backdrop-filter: blur(24px) saturate(1.4);
+        -webkit-backdrop-filter: blur(24px) saturate(1.4);
+        border: 1px solid rgba(0,0,0,0.06);
+        box-shadow: 0 0 0 1px rgba(255,255,255,0.5) inset, 0 25px 60px -12px rgba(0,0,0,0.12), 0 0 80px -20px rgba(0,0,128,0.06);
+        animation: onbCardReveal 0.7s cubic-bezier(0.16,1,0.3,1) forwards;
+        opacity: 0;
+      }
+      @keyframes onbCardReveal { 0%{opacity:0;transform:translateY(16px) scale(0.98)} 100%{opacity:1;transform:translateY(0) scale(1)} }
+
+      /* ── Input fields ── */
+      .onb-input {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 14.5px;
+        font-family: 'Noto Sans Arabic', system-ui, sans-serif;
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+        border-radius: 12px;
+        color: #111827;
+        direction: rtl;
+        text-align: right;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        outline: none;
+      }
+      .onb-input::placeholder { color: #9ca3af; }
+      .onb-input:focus { border-color: #000080; box-shadow: 0 0 0 3px rgba(0,0,128,0.12), 0 0 16px -4px rgba(0,0,128,0.1); background: #ffffff; }
+      .onb-input:-webkit-autofill, .onb-input:-webkit-autofill:hover, .onb-input:-webkit-autofill:focus { -webkit-text-fill-color:#111827; -webkit-box-shadow:0 0 0 1000px #ffffff inset; transition: background-color 5000s ease-in-out 0s; }
+
+      /* ── Submit button ── */
+      .onb-btn {
+        width: 100%;
+        padding: 14px;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: 'Noto Sans Arabic', system-ui, sans-serif;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        background: linear-gradient(135deg, #000080 0%, #2563eb 100%);
+        box-shadow: 0 4px 16px -2px rgba(0,0,128,0.35), 0 0 0 1px rgba(255,255,255,0.1) inset;
+        transition: all 0.2s ease;
+      }
+      .onb-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 28px -4px rgba(0,0,128,0.45), 0 0 0 1px rgba(255,255,255,0.15) inset; }
+      .onb-btn:active { transform: translateY(0); box-shadow: 0 2px 8px -2px rgba(0,0,128,0.35); }
+
+      /* ── Checkbox ── */
+      .onb-checkbox { width: 16px; height: 16px; accent-color: #000080; cursor: pointer; }
+
+      /* ── Error alert ── */
+      .onb-error { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; border-radius: 10px; padding: 12px 16px; font-size: 13.5px; }
+
+      /* ── Step indicators ── */
+      .onb-steps { display: flex; justify-content: center; gap: 8px; }
+      .onb-step { width: 8px; height: 8px; border-radius: 50%; background: #d1d5db; transition: all 0.3s ease; }
+      .onb-step.active { background: #000080; width: 24px; border-radius: 4px; }
+
+      /* ── Footer ── */
+      .onb-footer { color: #94a3b8; font-size: 12px; text-align: center; }
+    </style>
   </head>
-  <body>
-    <div class="h-full w-full antialiased">
-      <main class="flex flex-col bg-woot-25 min-h-screen w-full py-20 sm:px-6 lg:px-8 dark:bg-slate-900">
-        <section class="max-w-5xl mx-auto">
-          <img src="/brand-assets/logo.svg" alt="CoreChat" class="mx-auto h-8 w-auto block dark:hidden">
-          <img src="/brand-assets/logo_dark.svg" alt="CoreChat" class="mx-auto h-8 w-auto hidden dark:block">
-          <h2 class="mt-6 text-center text-3xl font-medium text-slate-900 dark:text-woot-50">
-            Howdy, Welcome to CoreChat 👋
-          </h2>
-        </section>
-        <section class="bg-white shadow sm:mx-auto mt-11 sm:w-full sm:max-w-lg dark:bg-slate-800 p-11 sm:shadow-lg sm:rounded-lg mb-8 mt-15">
-          <div>
-            <%= form_tag('/installation/onboarding') do %>
-            <div class="space-y-5">
-              <% if flash[:error].present? %>
-                <div class="rounded-md bg-red-500 p-4 text-white text-sm mb-5"><%= flash[:error] %></div>
-              <% end %>
+  <body class="onb-noise">
+    <!-- Animated gradient orbs -->
+    <div class="onb-orb onb-orb-1"></div>
+    <div class="onb-orb onb-orb-2"></div>
+    <div class="onb-orb onb-orb-3"></div>
 
-              <div>
-                <label for="name" class="flex justify-between text-sm font-medium leading-6 text-slate-900 dark:text-white">
-                  Name
-                </label>
-                <div class="mt-1">
-                  <%= text_field :user, :name, placeholder: "Enter your full name. eg: Bruce Wayne", required: true, class: "block w-full rounded-md border-0 px-3 py-3 appearance-none shadow-sm ring-1 ring-inset text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-woot-500 sm:text-sm sm:leading-6 outline-none dark:bg-slate-700 dark:ring-slate-600 dark:focus:ring-woot-500 ring-slate-200" %>
-                </div>
-              </div>
+    <main class="relative z-10 flex items-center justify-center min-h-screen px-4 py-12">
+      <div class="onb-card w-full max-w-md rounded-2xl p-8 sm:p-10">
 
-              <div>
-                <label for="name" class="flex justify-between text-sm font-medium leading-6 text-slate-900 dark:text-white">
-                  Company Name
-                </label>
-                <div class="mt-1">
-                  <%= text_field :user, :company, placeholder: "Enter your company name. eg: Wayne Enterprises", required: true, class: "block w-full rounded-md border-0 px-3 py-3 appearance-none shadow-sm ring-1 ring-inset text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-woot-500 sm:text-sm sm:leading-6 outline-none dark:bg-slate-700 dark:ring-slate-600 dark:focus:ring-woot-500 ring-slate-200" %>
-                </div>
-              </div>
+        <!-- Logo -->
+        <div class="flex items-center justify-center mb-8">
+          <img src="/brand-assets/logo.svg" alt="CoreChat" class="h-9 w-auto block dark:hidden">
+          <img src="/brand-assets/logo_dark.svg" alt="CoreChat" class="h-9 w-auto hidden dark:block">
+        </div>
 
-              <div>
-                <label for="name" class="flex justify-between text-sm font-medium leading-6 text-slate-900 dark:text-white">
-                  Work Email
-                </label>
-                <div class="mt-1">
-                  <%= email_field :user, :email, placeholder: "Enter your work email address. eg: bruce@wayne.enterprises", required: true, class: "block w-full rounded-md border-0 px-3 py-3 appearance-none shadow-sm ring-1 ring-inset text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-woot-500 sm:text-sm sm:leading-6 outline-none dark:bg-slate-700 dark:ring-slate-600 dark:focus:ring-woot-500 ring-slate-200" %>
-                </div>
-              </div>
+        <!-- Step indicators -->
+        <div class="onb-steps mb-6">
+          <div class="onb-step active"></div>
+          <div class="onb-step"></div>
+          <div class="onb-step"></div>
+        </div>
 
-              <div>
-                <label for="name" class="flex justify-between text-sm font-medium leading-6 text-slate-900 dark:text-white">
-                  Password
-                </label>
-                <div class="mt-1">
-                  <%= password_field :user, :password, placeholder: "Enter a password with 6 characters or more.", required: true, class: "block w-full rounded-md border-0 px-3 py-3 appearance-none shadow-sm ring-1 ring-inset text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-woot-500 sm:text-sm sm:leading-6 outline-none dark:bg-slate-700 dark:ring-slate-600 dark:focus:ring-woot-500 ring-slate-200" %>
-                </div>
-              </div>
+        <!-- Title -->
+        <div class="text-center mb-8">
+          <h1 class="text-2xl font-bold text-slate-900 mb-2 leading-tight">
+            مرحباً بك في CoreChat
+          </h1>
+          <p class="text-sm text-slate-500 leading-relaxed">
+            أنشئ حسابك كمدير نظام لبدء استخدام المنصة
+          </p>
+        </div>
 
-              <div class="text-sm text-slate-900">
-                <%= check_box_tag "subscribe_to_updates", 'true', true %>
-                <label class="ml-2" for="subscribe_to_updates">
-                  Subscribe to release notes, newsletters & product feedback surveys.
-                </label>
-              </div>
+        <!-- Form -->
+        <%= form_tag('/installation/onboarding', class: 'space-y-5') do %>
 
-              <button type="submit" class="flex items-center w-full justify-center rounded-md bg-woot-500 py-3 px-3 text-base font-medium text-white shadow-sm hover:bg-woot-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-woot-500 cursor-pointer">
-                Finish Setup
-              </button>
+          <% if flash[:error].present? %>
+            <div class="onb-error">
+              <%= flash[:error] %>
             </div>
-            <% end %>
+          <% end %>
+
+          <!-- Name -->
+          <div>
+            <label for="name" class="block text-[13.5px] font-medium text-slate-700 mb-2">
+              الاسم الكامل
+            </label>
+            <%= text_field :user, :name, placeholder: "مثال: أحمد محمد", required: true, class: "onb-input", id: "name" %>
           </div>
-        </section>
-      </main>
-    </div>
+
+          <!-- Company Name -->
+          <div>
+            <label for="company" class="block text-[13.5px] font-medium text-slate-700 mb-2">
+              اسم الشركة
+            </label>
+            <%= text_field :user, :company, placeholder: "مثال: شركة التقنية المتقدمة", required: true, class: "onb-input", id: "company" %>
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label for="email" class="block text-[13.5px] font-medium text-slate-700 mb-2">
+              البريد الإلكتروني
+            </label>
+            <%= email_field :user, :email, placeholder: "مثال: ahmad@company.com", required: true, class: "onb-input", id: "email" %>
+          </div>
+
+          <!-- Password -->
+          <div>
+            <label for="password" class="block text-[13.5px] font-medium text-slate-700 mb-2">
+              كلمة المرور
+            </label>
+            <%= password_field :user, :password, placeholder: "6 أحرف على الأقل", required: true, class: "onb-input", id: "password" %>
+          </div>
+
+          <!-- Subscribe checkbox -->
+          <div class="flex items-center gap-3 text-sm text-slate-600">
+            <%= check_box_tag "subscribe_to_updates", 'true', true, class: "onb-checkbox" %>
+            <label for="subscribe_to_updates" class="cursor-pointer">
+              اشترك في تحديثات الإصدارات والنشرات البريدية
+            </label>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="onb-btn mt-2">
+            إعداد الحساب
+          </button>
+        <% end %>
+
+        <!-- Footer -->
+        <p class="onb-footer mt-8">
+          CoreChat &copy; <%= Date.today.year %>
+        </p>
+      </div>
+    </main>
   </body>
 </html>
